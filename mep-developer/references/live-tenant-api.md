@@ -9,8 +9,10 @@ The user signs in to Platform Manager / App Studio in a browser you can drive. Y
 | Form elements | `/Develop/Form/GetComponents/<ID>?appType=Form` |
 | Service definition | `/Develop/ServiceDefinitionEditor/GetComponents?id=<ID>&appType=ServiceDefinition` |
 | Library list | the Library page grid (`/Develop/Library`); versions per promotion level are shown there |
+| Configuration values | `/Develop/AddOrEditConfigurationValue?appid=<*Globals or app ID>&readonly=false&tabid=<N>` (opening the page is a read; its Save button writes) |
+| Registered tables | `/Develop/RegisteredTables` (page; per environment) |
 
-Not useful: `/Develop/LibraryContextMenu/Download` (encrypted package). History may return 500 when called by script; ask the user to open History in the UI and read the copy's base version and check-in comments.
+Not useful: `/Develop/LibraryContextMenu/Download` (the app logic inside is encrypted; see `packages.md`). History may return 500 when called by script; ask the user to open History in the UI and read the copy's base version and check-in comments.
 
 ## Element model
 `response.FlowChartItems.elements[]`, one per element:
@@ -34,5 +36,10 @@ Fetching to a localhost listener and blob downloads can be blocked by the browse
 2. Read back in chunks of ~20-40 KB (`window.__mep.slice(i, i+N)` or a JSON string substring) through the JavaScript tool.
 3. Save the assembled output in your own workspace.
 
+## Working in the page
+- A script call is often cut off at about 45 s, but the page keeps running. Store progress on `window`, poll for it, and re-read before retrying.
+- One sign-in handles one long server job at a time. A package import or publish blocks every other page of that sign-in until it ends. Leaving the page does not cancel it.
+- In the Library, the x beside a selected item's name is **Delete**. The actions menu opens from the version number in the promotion level column.
+
 ## Safety
-GET only. Do not click Check Out, Check In, Promote, Upload, Delete or Run. Do not open user/password admin pages unless asked.
+For workflows A to E: GET only. Do not click Check Out, Check In, Promote, Upload, Delete or Run. Do not open user/password admin pages unless asked.

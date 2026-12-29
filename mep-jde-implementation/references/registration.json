@@ -1,0 +1,1268 @@
+{
+ "release": "2026.2.003",
+ "apps": {
+  "_JDE_Base_F2_Inv_Inquiry": {
+   "jdeTables": [
+    "F0006",
+    "F4100",
+    "F41001",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_PO_Receipt": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4301",
+    "F43090",
+    "F43091",
+    "F4311"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "LotNumberAssignByProcessType",
+    "dcLINKPurchaseOrderReceipts"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_Cycle_Count": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4140",
+    "F4141"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKCycleCountEntry"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_FA_Count": {
+   "jdeTables": [
+    "F0006",
+    "F0101",
+    "F1201"
+   ],
+   "functions": [
+    "dcLINKFixedAssetsConfirm"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_FA_Disposal": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F1201"
+   ],
+   "functions": [
+    "dcLINKFixedAssetInformation"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Inv_Adj_Positive": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKInventoryActivity"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_FA_Transfer": {
+   "jdeTables": [
+    "F0006",
+    "F0101",
+    "F1201"
+   ],
+   "functions": [
+    "dcLINKFixedAssetLocationTransfer"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Cycle_Count_Blind": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4140",
+    "F4141"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKCycleCountEntry"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_FA_Inquiry": {
+   "jdeTables": [
+    "F0006",
+    "F0101",
+    "F1201"
+   ],
+   "functions": [],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_FA_Create": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F0901",
+    "F1201"
+   ],
+   "functions": [
+    "dcLINKFixedAssetInformation"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_FA_Change_Owner": {
+   "jdeTables": [
+    "F0006",
+    "F0101",
+    "F1201"
+   ],
+   "functions": [
+    "dcLINKFixedAssetInformation"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Lot_Status_Update": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108"
+   ],
+   "functions": [
+    "FormatLocation",
+    "dcLINKLotStatusUpdate",
+    "dcLINKLotStatusUpdateF4108"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Inv_Adj_Negative": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKInventoryActivity"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Inv_Reclass": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetNextUniqueKeyID",
+    "GetQuantityAvailable",
+    "dcLINKInventoryReclassification"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Receipt_Routing": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4301",
+    "F43091",
+    "F43092",
+    "F4311",
+    "F43121"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "GetUDCDescriptionAllLanguages",
+    "dcLINKReceiptRouting"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Inv_Cart_Transfer": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKInventoryTransfers"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_Inv_Issues": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKInventoryActivity"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Pick_Confirmation": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4211"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKShipmentConfirmation"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Inv_Transfer": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKInventoryTransfers"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_KanbanCheckIn": {
+   "jdeTables": [
+    "F0006",
+    "F3016",
+    "F30161",
+    "F41001",
+    "F4101",
+    "F4102"
+   ],
+   "functions": [
+    "FormatLocation",
+    "dcLINKKanbanProcessing"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Ship_Confirmation": {
+   "jdeTables": [
+    "F0006",
+    "F0101",
+    "F4211"
+   ],
+   "functions": [
+    "dcLINKShipmentConfirmation"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_KanbanCheckOut": {
+   "jdeTables": [
+    "F0006",
+    "F3016",
+    "F30161",
+    "F41001",
+    "F4101",
+    "F4102"
+   ],
+   "functions": [
+    "FormatLocation",
+    "dcLINKKanbanProcessing"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_WO_Parts_Inquiry": {
+   "jdeTables": [
+    "F0006",
+    "F3111",
+    "F41001",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4801"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_WO_Completion": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4801"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "ND3N1114"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_PO_Approval": {
+   "jdeTables": [
+    "F0006",
+    "F0013",
+    "F00165",
+    "F0101",
+    "F4301",
+    "F4311",
+    "F4318",
+    "F9210",
+    "FD3N4382"
+   ],
+   "functions": [
+    "dcLINKInterfaceMOBLEF98MOQUE",
+    "dcLINKInterfacePOApproval",
+    "dcLINKMBL_POAPPROVAL_VIEWTOFILE",
+    "dcLINKMOLongText"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": [
+    "MediaObjectGet",
+    "MediaObjectGetList"
+   ]
+  },
+  "_JDE_Base_F2_WO_Time_Entry": {
+   "jdeTables": [
+    "F0006",
+    "F3112",
+    "F4801"
+   ],
+   "functions": [
+    "dcLINKWOEmployeeTimeEntry"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Warehouse_Confirm": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4611"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKWarehouseConfirmation"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_WO_Reversals": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F3111",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4801"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKInventoryTransfers",
+    "dcLINKWOInventoryIssues"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_Pack_Confirmation": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F41001",
+    "F41002",
+    "F4102",
+    "F4211"
+   ],
+   "functions": [
+    "FormatLocation",
+    "dcLINKInterfacePackConfirmation",
+    "dcLINKShipmentConfirmation"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_RMA_Returns": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4211"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKLotStatusUpdate",
+    "dcLINKShipmentConfirmation"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_Cycle_Count": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4140",
+    "F4141",
+    "F46L10",
+    "F46L11",
+    "F46L42"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKCycleCountEntry",
+    "dcLINKInterfaceDetailLPNCount"
+   ],
+   "deviceTables": [
+    "LP_CYCLE_COUNT",
+    "LP_DETAIL",
+    "LP_MASTER"
+   ],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_Inv_Adj_Neg": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "CalculateQuantitynotinLPN",
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInventoryActivity"
+   ],
+   "deviceTables": [
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_NEXTNUMBER"
+   ],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_Inv_Transfer": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4611",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInterfaceLPNTransferIssues",
+    "dcLINKInterfaceParentChildLPN",
+    "dcLINKInventoryTransfers"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_MASTER_HISTORY",
+    "LP_NEXTNUMBER",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "JDE_Base_F2_LPN_Maintenance": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46091",
+    "F46L10",
+    "F46L11",
+    "F46L99"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInterfaceParentChildLPN",
+    "dcLINKInventoryTransfers"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_MASTER_HISTORY",
+    "LP_NEXTNUMBER",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_LPN_Inv_Adj_Pos": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInterfaceParentChildLPN",
+    "dcLINKInventoryActivity"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_MASTER_HISTORY",
+    "LP_NEXTNUMBER",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_LPN_Inv_Issues": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "CalculateQuantitynotinLPN",
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInventoryActivity"
+   ],
+   "deviceTables": [
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_NEXTNUMBER"
+   ],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_Inv_Inquiry": {
+   "jdeTables": [
+    "F0006",
+    "F4100",
+    "F41001",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "LP_DETAIL",
+    "LP_MASTER",
+    "LP_NEXTNUMBER",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_LPN_Inv_Reclass": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "CalculateQuantitynotinLPN",
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetNextUniqueKeyID",
+    "GetQuantityAvailable",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInventoryReclassification"
+   ],
+   "deviceTables": [
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_NEXTNUMBER"
+   ],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_Pick_Confirm": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4211",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKShipmentConfirmation"
+   ],
+   "deviceTables": [
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_NEXTNUMBER"
+   ],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_Whse_Confirm": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4611",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKWarehouseConfirmation"
+   ],
+   "deviceTables": [
+    "LP_DETAIL",
+    "LP_MASTER",
+    "LP_NEXTNUMBER"
+   ],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_PO_Receipt": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4301",
+    "F43090",
+    "F43091",
+    "F4311",
+    "F43121",
+    "F46011",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "LotNumberAssignByProcessType",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInterfaceParentChildLPN",
+    "dcLINKPurchaseOrderReceipts"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_MASTER_HISTORY",
+    "LP_NEXTNUMBER",
+    "LP_RECEIPT_ROUTING",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_LPN_Rec_Routing": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4301",
+    "F43090",
+    "F43091",
+    "F43092",
+    "F4311",
+    "F43121",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "GetUDCDescriptionAllLanguages",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKReceiptRouting"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "LP_DETAIL",
+    "LP_MASTER",
+    "LP_MASTER_HISTORY",
+    "LP_NEXTNUMBER",
+    "LP_RECEIPT_ROUTING",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_LPN_RMA_Returns": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F0101",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4211",
+    "F46L10",
+    "F46L11"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInterfaceParentChildLPN",
+    "dcLINKInventoryTransfers",
+    "dcLINKLotStatusUpdate",
+    "dcLINKShipmentConfirmation"
+   ],
+   "deviceTables": [
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_MASTER_HISTORY",
+    "LP_NEXTNUMBER"
+   ],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_WO_Completion": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46L10",
+    "F46L11",
+    "F4801"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "ND3N1114",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInterfaceParentChildLPN"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_MASTER_HISTORY",
+    "LP_NEXTNUMBER",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_LPN_WO_Parts_Inq": {
+   "jdeTables": [
+    "F0006",
+    "F3111",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46L10",
+    "F46L11",
+    "F4801"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable"
+   ],
+   "deviceTables": [
+    "LP_DETAIL"
+   ],
+   "serviceDefinitions": []
+  },
+  "CI_Base_Reprint_Labels": {
+   "jdeTables": [
+    "F4108"
+   ],
+   "functions": [],
+   "deviceTables": [
+    "FD3N920",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  },
+  "_JDE_Base_F2_WO_Issues": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F3111",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F4801"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetQuantityAvailable",
+    "dcLINKWOInventoryIssues"
+   ],
+   "deviceTables": [],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_WO_Issues": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F3111",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46L10",
+    "F46L11",
+    "F4801"
+   ],
+   "functions": [
+    "CalculateQuantitynotinLPN",
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKWOInventoryIssues"
+   ],
+   "deviceTables": [
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_NEXTNUMBER"
+   ],
+   "serviceDefinitions": []
+  },
+  "_JDE_Base_F2_LPN_WO_Iss_Rev": {
+   "jdeTables": [
+    "F0005",
+    "F0006",
+    "F3111",
+    "F4100",
+    "F41001",
+    "F41002",
+    "F4101",
+    "F4102",
+    "F41021",
+    "F4108",
+    "F46L10",
+    "F46L11",
+    "F4801"
+   ],
+   "functions": [
+    "FormatLocation",
+    "GetDistributedNextNumber",
+    "GetQuantityAvailable",
+    "dcLINKInterfaceAddRemoveLPN",
+    "dcLINKInventoryTransfers",
+    "dcLINKWOInventoryIssues"
+   ],
+   "deviceTables": [
+    "FD3N920",
+    "LP_DETAIL",
+    "LP_DETAIL_HISTORY",
+    "LP_MASTER",
+    "LP_MASTER_HISTORY",
+    "LP_NEXTNUMBER",
+    "REPRINT_LABELS"
+   ],
+   "serviceDefinitions": [
+    "EPP_SendLabel"
+   ]
+  }
+ },
+ "all": {
+  "jdeTables": [
+   "F0005",
+   "F0006",
+   "F0013",
+   "F00165",
+   "F0101",
+   "F0901",
+   "F1201",
+   "F3016",
+   "F30161",
+   "F3111",
+   "F3112",
+   "F4100",
+   "F41001",
+   "F41002",
+   "F4101",
+   "F4102",
+   "F41021",
+   "F4108",
+   "F4140",
+   "F4141",
+   "F4211",
+   "F4301",
+   "F43090",
+   "F43091",
+   "F43092",
+   "F4311",
+   "F43121",
+   "F4318",
+   "F46011",
+   "F46091",
+   "F4611",
+   "F46L10",
+   "F46L11",
+   "F46L42",
+   "F46L99",
+   "F4801",
+   "F9210",
+   "FD3N4382"
+  ],
+  "functions": [
+   "CalculateQuantitynotinLPN",
+   "FormatLocation",
+   "GetDistributedNextNumber",
+   "GetNextUniqueKeyID",
+   "GetQuantityAvailable",
+   "GetUDCDescriptionAllLanguages",
+   "LotNumberAssignByProcessType",
+   "ND3N1114",
+   "dcLINKCycleCountEntry",
+   "dcLINKFixedAssetInformation",
+   "dcLINKFixedAssetLocationTransfer",
+   "dcLINKFixedAssetsConfirm",
+   "dcLINKInterfaceAddRemoveLPN",
+   "dcLINKInterfaceDetailLPNCount",
+   "dcLINKInterfaceLPNTransferIssues",
+   "dcLINKInterfaceMOBLEF98MOQUE",
+   "dcLINKInterfacePOApproval",
+   "dcLINKInterfacePackConfirmation",
+   "dcLINKInterfaceParentChildLPN",
+   "dcLINKInventoryActivity",
+   "dcLINKInventoryReclassification",
+   "dcLINKInventoryTransfers",
+   "dcLINKKanbanProcessing",
+   "dcLINKLotStatusUpdate",
+   "dcLINKLotStatusUpdateF4108",
+   "dcLINKMBL_POAPPROVAL_VIEWTOFILE",
+   "dcLINKMOLongText",
+   "dcLINKPurchaseOrderReceipts",
+   "dcLINKReceiptRouting",
+   "dcLINKShipmentConfirmation",
+   "dcLINKWOEmployeeTimeEntry",
+   "dcLINKWOInventoryIssues",
+   "dcLINKWarehouseConfirmation"
+  ],
+  "deviceTables": [
+   "FD3N920",
+   "LP_CYCLE_COUNT",
+   "LP_DETAIL",
+   "LP_DETAIL_HISTORY",
+   "LP_MASTER",
+   "LP_MASTER_HISTORY",
+   "LP_NEXTNUMBER",
+   "LP_RECEIPT_ROUTING",
+   "REPRINT_LABELS"
+  ],
+  "serviceDefinitions": [
+   "EPP_SendLabel",
+   "MediaObjectGet",
+   "MediaObjectGetList"
+  ]
+ }
+}
