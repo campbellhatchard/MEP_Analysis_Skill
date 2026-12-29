@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JD Edwards Mobile Apps: Guided Configuration</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+:root{--brand-navy:#243746;--brand-cyan:#00A9CE;--brand-deep-cyan:#0084A9;--surface-white:#FFFFFF;--surface-soft:#F5F7FA;--surface-tint:#CFEBF3;--border-subtle:#D9E4EE;--text-secondary:#4D627A;--border-field:#4D627A;--focus-ring:#0084A9;--status-success-text:#166534;--status-success-surface:#F1FDED;--status-warning-text:#8A4B08;--status-warning-surface:#FFF1EB;--status-danger-text:#C33A3E;--status-danger-surface:#FEEBEA;--font-sans:"Open Sans",Arial,sans-serif;--radius-field:8px;--radius-card:12px;--radius-button:14px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface-soft);color:var(--brand-navy);font:400 16px/24px var(--font-sans)}
+h1,h2,h3,p{margin:0}
+h1{font-size:32px;line-height:40px;font-weight:700;text-wrap:balance}
+h2{font-size:24px;line-height:32px;font-weight:600}
+h3{font-size:18px;line-height:26px;font-weight:600;text-wrap:balance}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus-ring);outline-offset:2px;border-radius:4px}
+.top{background:var(--surface-white);border-bottom:1px solid var(--border-subtle);position:sticky;top:0;z-index:5}
+.top .in{max-width:1200px;margin:0 auto;padding:12px 32px;display:flex;align-items:center;gap:24px}
+.top img{width:132px;height:auto;display:block;margin:6px 0}
+.top .t{flex:1;min-width:0}.top .t b{display:block}.sub{color:var(--text-secondary);font-size:14px;line-height:20px}
+.shell{max-width:1200px;margin:0 auto;padding:32px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start}
+nav{position:sticky;top:104px;max-height:calc(100vh - 128px);overflow:auto}
+nav ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+nav button{width:100%;text-align:left;background:none;border:0;border-radius:var(--radius-field);padding:10px 12px;display:flex;justify-content:space-between;gap:8px;cursor:pointer;min-height:44px;align-items:center}
+nav button:hover{background:var(--surface-tint)}
+nav button[aria-current=step]{background:var(--brand-navy);color:#fff;font-weight:600}
+nav .c{font-size:14px;color:var(--text-secondary);font-variant-numeric:tabular-nums;white-space:nowrap}
+nav button[aria-current=step] .c{color:#fff}
+main{display:flex;flex-direction:column;gap:24px;min-width:0}
+.lead{color:var(--text-secondary);max-width:68ch;margin-top:8px}
+.card{background:var(--surface-white);border:1px solid var(--border-subtle);border-radius:var(--radius-card);padding:24px}
+fieldset.card{margin:0;min-width:0}
+legend{float:left;width:100%;padding:0}legend+*{clear:both}
+.why{color:var(--text-secondary);margin-top:4px;max-width:68ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;line-height:20px;color:var(--text-secondary);margin-top:8px}
+.opts{display:grid;gap:8px;margin-top:16px}
+.opt{display:grid;grid-template-columns:24px 1fr;gap:4px 12px;border:1px solid var(--border-subtle);border-radius:var(--radius-field);padding:12px 16px;cursor:pointer;position:relative}
+.opt:hover{border-color:var(--brand-deep-cyan)}
+.opt input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--brand-navy)}
+.opt:has(input:checked){border-color:var(--brand-navy);box-shadow:inset 0 0 0 1px var(--brand-navy);background:var(--surface-soft)}
+.opt b{font-weight:600}.opt .e{grid-column:2;color:var(--text-secondary)}
+.tag{display:inline-block;font-size:14px;line-height:20px;background:var(--surface-tint);border-radius:6px;padding:0 8px;margin-left:8px;font-weight:400}
+.unsure{border-style:dashed}
+.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:16px;align-items:end}
+label.f{display:block;font-size:14px;line-height:20px;font-weight:600}
+label.f span{display:block;font-weight:400;color:var(--text-secondary)}
+input[type=text],input[type=number],input[type=date],textarea,select{width:100%;min-height:44px;border:1px solid var(--border-field);border-radius:var(--radius-field);padding:8px 12px;background:#fff;margin-top:4px;font-weight:400;font-size:16px}
+textarea{min-height:72px;resize:vertical}
+.eff{margin-top:12px;color:var(--text-secondary);max-width:68ch}
+.note{background:var(--status-warning-surface);color:var(--status-warning-text);border-radius:var(--radius-field);padding:8px 12px;margin-top:12px;font-size:14px;line-height:20px}
+.err{color:var(--status-danger-text);font-size:14px;line-height:20px;margin-top:8px}
+details{margin-top:16px;border-top:1px solid var(--border-subtle);padding-top:8px}
+summary{cursor:pointer;font-size:14px;line-height:20px;font-weight:600;padding:8px 0;min-height:36px}
+.ex{display:grid;grid-template-columns:150px 1fr 1fr auto;gap:8px;align-items:end;margin-top:8px}
+.btn{min-height:44px;border-radius:var(--radius-button);border:1px solid var(--brand-navy);background:#fff;padding:8px 20px;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--surface-tint)}.btn.p{background:var(--brand-navy);color:#fff}.btn.p:hover{background:#1b2a36}
+.btn.s{padding:6px 14px;white-space:nowrap}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.sp{justify-content:space-between}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:8px;margin-top:16px}
+.bar{height:8px;background:var(--border-subtle);border-radius:4px;overflow:hidden;width:160px}.bar i{display:block;height:100%;background:var(--brand-deep-cyan)}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:20px}th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--border-subtle);vertical-align:top}th{font-weight:600}
+.tw{overflow-x:auto;margin-top:12px}
+.st{white-space:nowrap}.ok{color:var(--status-success-text)}.wa{color:var(--status-warning-text)}
+code{font-size:14px;overflow-wrap:anywhere}
+#say{min-height:24px}
+@media(max-width:860px){.shell{grid-template-columns:minmax(0,1fr);padding:16px;gap:16px}.top{position:static}.top .in{padding:12px 16px;flex-wrap:wrap;gap:4px 16px}.top .t{order:3;flex:1 0 100%}.top img{width:120px;margin-right:auto}nav{position:static;max-height:240px;border:1px solid var(--border-subtle);border-radius:var(--radius-card);background:#fff;padding:8px}.ex{grid-template-columns:1fr}h1{font-size:28px;line-height:36px}.card{padding:16px}.bar{width:110px}}
+@media print{.top,nav,.btn,details,.noprint{display:none!important}.shell{display:block;padding:0}body{background:#fff}.card{break-inside:avoid;margin-bottom:12px}}
+</style></head><body>
+<header class="top"><div class="in"><img alt="Cloud Inventory" src="data:image/png;base64,@@LOGO@@"><div class="t"><b>JD Edwards mobile apps: guided configuration</b><span class="sub" id="who"></span></div><div><span class="sub" id="pt"></span><div class="bar"><i id="pb"></i></div></div></div></header>
+<div class="shell"><nav aria-label="Sections"><ol id="nav"></ol></nav><main id="m" tabindex="-1"></main></div>
+<script>
+const D=@@DATA@@;
+const KEY='ci-jde-guided-config';
+const blank=()=>({cust:{},apps:[],titles:{},a:{},step:0,created:new Date().toISOString()});
+let S=blank(); try{const r=localStorage.getItem(KEY); if(r) S=Object.assign(blank(),JSON.parse(r))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}; head()};
+const h=(t,p,...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p||{})){if(v==null||v===false)continue;if(a.startsWith('on'))e.addEventListener(a.slice(2),v);else if(a in e&&a!=='list'&&a!=='form')e[a]=v;else e.setAttribute(a,v)}k.flat(9).forEach(c=>c!=null&&c!==false&&e.append(c));return e};
+const A=id=>S.a[id]||(S.a[id]={});
+const byId=Object.fromEntries(D.q.map(q=>[q.id,q])), appName=Object.fromEntries(D.apps.map(a=>[a.id,a.name]));
+const scope=q=>q.apps.filter(a=>S.apps.includes(a));
+function live(q){ if(!scope(q).length) return false; for(const[k,v]of Object.entries(q.show||{})){ if(!live(byId[k])||!v.includes((S.a[k]||{}).pick)) return false } return true }
+const secs=()=>D.sections.filter(s=>D.q.some(q=>q.sec===s&&live(q)));
+const steps=()=>['Start','Apps',...secs(),'Review and download'];
+const fieldsOf=q=>q.f?(q.f.multi||[[q.els[0],q.f.label,q.f.ph||'']]):[];
+function askOf(q,a){const o=q.o&&q.o.find(o=>o[0]===a.pick);if(!o||typeof o[2]!=='object')return[];if(o[2].ask)return[[o[2].ask,o[2].label,o[2].ph]];return o[2].ask2||[]}
+function problem(q){const a=S.a[q.id]||{};if(a.unsure)return null;const need=q.f?fieldsOf(q):askOf(q,a);
+  for(const[e,l]of need){const v=(a.v||{})[e];const s=v==null?'':String(v).trim();
+    if(!s){if(q.f&&q.f.blank)continue;return 'Enter a value for “'+l+'”, or choose “Not sure yet”.'}
+    if(q.f&&q.f.type==='number'){const n=Number(s);if(!Number.isFinite(n)||q.f.min!=null&&n<q.f.min||q.f.max!=null&&n>q.f.max)return '“'+l+'” must be a number'+(q.f.max!=null?' from '+q.f.min+' to '+q.f.max:' of at least '+q.f.min)+'.';if(q.f.step>1&&n%q.f.step)return '“'+l+'” must be a multiple of '+q.f.step+'.'}}
+  return null}
+function state(q){const a=S.a[q.id];if(!a)return'open';if(a.unsure)return'unsure';if(q.o){if(!a.pick)return'open';return problem(q)?'error':'done'}
+  const f=fieldsOf(q);const any=f.some(([e])=>a.v&&a.v[e]!=null&&String(a.v[e]).trim()!=='');if(!any)return(q.f.blank&&a.touched)?'done':'open';return problem(q)?'error':'done'}
+const liveQ=()=>D.q.filter(live);
+function head(){const L=liveQ(),d=L.filter(q=>['done','unsure'].includes(state(q))).length;
+  pb.style.width=(L.length?100*d/L.length:0)+'%';pt.textContent=L.length?d+' of '+L.length+' answered':'Choose apps to begin';who.textContent=S.cust.company||'Release '+D.release;
+  const st=steps();if(S.step>=st.length)S.step=st.length-1;nav.replaceChildren(...st.map((s,i)=>{const Q=L.filter(q=>q.sec===s);return h('li',{},h('button',{type:'button','aria-current':i===S.step?'step':null,onclick:()=>go(i)},s,h('span',{className:'c'},Q.length?Q.filter(q=>['done','unsure'].includes(state(q))).length+'/'+Q.length:s==='Apps'&&S.apps.length?S.apps.length+' chosen':'')))}))}
+function go(i){S.step=i;save();draw();scrollTo(0,0);m.focus({preventScroll:true})}
+const inp=(l,obj,k,p={})=>h('label',{className:'f'},l,p.hint?h('span',{},p.hint):null,h(p.area?'textarea':'input',{type:p.area?null:(p.type||'text'),value:obj[k]??'',placeholder:p.ph?'Example: '+p.ph:'',oninput:e=>{obj[k]=e.target.value;p.after&&p.after();save()}}));
+function footer(){const n=steps().length;return h('div',{className:'row sp noprint'},S.step?h('button',{type:'button',className:'btn',onclick:()=>go(S.step-1)},'Back'):h('span'),S.step<n-1?h('button',{type:'button',className:'btn p',onclick:()=>{if(steps()[S.step]==='Apps'&&!S.apps.length){say.textContent='Choose at least one app to continue.';return}go(S.step+1)}},'Next: '+steps()[S.step+1]):null)}
+function drawStart(){const c=S.cust;const file=h('input',{type:'file',accept:'.json,application/json',onchange:async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(j.schema!==D.schema||!j.session)throw 0;S=Object.assign(blank(),j.session);save();draw();say.textContent='Loaded '+f.name+'. You can carry on where you stopped.'}catch(x){say.textContent='That file is not an answer file from this page. Nothing was changed.'}}});
+ return[h('div',{},h('h1',{},'How should your mobile apps work?'),h('p',{className:'lead'},'Answer the questions about how your sites operate. Each option says what users will see. At the end you download one answer file, which is used to configure the Mobile Enterprise Platform (MEP) apps for JD Edwards EnterpriseOne.')),
+ h('section',{className:'card'},h('h2',{},'About this session'),h('div',{className:'fields'},inp('Company',c,'company'),inp('Site or division',c,'site'),inp('Answered by',c,'contact',{hint:'Name and role'}),inp('Session led by',c,'lead'),inp('Date',c,'date',{type:'date'})),h('label',{className:'opt',style:'margin-top:16px'},h('input',{type:'checkbox',checked:!!S.cn,onchange:e=>{S.cn=e.target.checked;save()}}),h('b',{},'Show consultant notes'),h('span',{className:'e'},'Adds known product issues to the questions they affect. Leave off when a prospect is watching.'))),
+ h('section',{className:'card'},h('h2',{},'Who should be in the room'),h('p',{className:'why'},'Most questions are for operations leads. Questions marked “JDE team” need someone who knows your JD Edwards order types, statuses and versions. If nobody knows an answer, choose “Not sure yet”. The shipped setting is used and the question is listed for follow-up.'),h('p',{className:'why'},'Do not type passwords anywhere on this page. An administrator enters those directly in the platform.')),
+ h('section',{className:'card'},h('h2',{},'Continue an earlier session'),h('p',{className:'why'},'Answers are kept in this browser as you go. To move to another computer, or to change earlier answers, open a downloaded answer file.'),h('div',{className:'fields'},h('label',{className:'f'},'Answer file',file)),h('div',{className:'row',style:'margin-top:16px'},h('button',{type:'button',className:'btn',onclick:e=>{const b=e.currentTarget;if(b.dataset.c){S=blank();save();draw();say.textContent='All answers cleared.'}else{b.dataset.c=1;b.textContent='Click again to clear every answer'}}},'Start a new customer')))]}
+function drawApps(){const g=[...new Set(D.apps.map(a=>a.group))];const re=()=>{save();draw()};
+ return[h('div',{},h('h2',{},'Which activities will be done on a mobile device?'),h('p',{className:'lead'},'Choose the apps you plan to use. Only questions that affect these apps are asked. License plate versions replace the standard version of the same app where stock is tracked by plate.')),
+ ...g.map(G=>{const L=D.apps.filter(a=>a.group===G),all=L.every(a=>S.apps.includes(a.id));return h('section',{className:'card'},h('div',{className:'row sp'},h('h3',{},G),h('button',{type:'button',className:'btn s','aria-label':(all?'Clear ':'Choose all ')+G,onclick:()=>{S.apps=all?S.apps.filter(x=>!L.some(a=>a.id===x)):[...new Set([...S.apps,...L.map(a=>a.id)])];re()}},all?'Clear':'Choose all')),
+  h('div',{className:'apps'},L.map(a=>h('label',{className:'opt'},h('input',{type:'checkbox',checked:S.apps.includes(a.id),onchange:e=>{S.apps=e.target.checked?[...S.apps,a.id]:S.apps.filter(x=>x!==a.id);save()}}),h('b',{},a.name),h('span',{className:'e'},a.desc)))))}),
+ h('section',{className:'card'},h('h3',{},'Do you call any of these by another name?'),h('p',{className:'why'},'The name appears at the top of the app. Leave blank to keep the standard name.'),S.apps.length?h('div',{className:'fields'},S.apps.map(id=>inp(appName[id],S.titles,id))):h('p',{className:'why'},'Choose apps first, then come back to this step.'))]}
+function card(q){const a=A(q.id),name='q_'+q.id,box=h('fieldset',{className:'card'});const upd=()=>{a.touched=true;save();err()};const er=h('p',{className:'err',role:'alert'});const err=()=>{er.textContent=state(q)==='error'?'⚠ '+problem(q):''};
+ const redraw=()=>{save();const L=D.q.filter(x=>x.sec===q.sec&&live(x)).map(x=>x.id).join();if(L!==box.parentNode?.dataset?.l){draw();document.getElementById(name)?.querySelector('input:checked')?.focus({preventScroll:true})}else{const n=card(q);box.replaceWith(n);n.querySelector('input:checked')?.focus({preventScroll:true})}};
+ box.id=name;const sc=scope(q);
+ box.append(h('legend',{},h('h3',{},q.q)));if(q.why)box.append(h('p',{className:'why'},q.why));
+ box.append(h('div',{className:'meta'},h('span',{},'Best answered by: '+q.who),h('span',{title:sc.map(x=>appName[x]).join(', ')},'Affects: '+(sc.length>4?sc.length+' of your chosen apps':sc.map(x=>appName[x]).join(', ')))));
+ const flds=(L,type)=>h('div',{className:'fields'},L.map(([e,l,ph])=>h('label',{className:'f'},l,h('span',{},'Shipped setting: '+(D.def[e]||'blank')),h('input',{type:type==='number'?'number':'text',min:q.f?.min,max:q.f?.max,step:q.f?.step||'any',value:(a.v||{})[e]??'',autocomplete:'off',oninput:ev=>{(a.v=a.v||{})[e]=ev.target.value;a.unsure=false;const u=box.querySelector('.unsure input');if(u&&q.f)u.checked=false;a.touched=true;save()},onblur:upd}))));
+ const uns=h('label',{className:'opt unsure'},h('input',{type:q.f?'checkbox':'radio',name,checked:!!a.unsure,onchange:e=>{a.unsure=e.target.checked;if(q.o)a.pick=null;redraw()}}),h('b',{},'Not sure yet'),h('span',{className:'e'},'The shipped setting is used for now and the question is listed for follow-up.'));
+ if(q.o){box.append(h('div',{className:'opts'},q.o.map(o=>h('label',{className:'opt'},h('input',{type:'radio',name,checked:a.pick===o[0],onchange:()=>{a.pick=o[0];a.unsure=false;a.touched=true;redraw()}}),h('b',{},o[0],o[3]?h('span',{className:'tag'},'Shipped setting'):null),h('span',{className:'e'},o[1]))),uns));const k=askOf(q,a);if(k.length)box.append(flds(k))}
+ else{box.append(flds(fieldsOf(q),q.f.type),h('p',{className:'eff'},'Effect: '+q.f.eff),h('div',{className:'row',style:'margin-top:12px'},h('button',{type:'button',className:'btn s',onclick:()=>{a.v={};fieldsOf(q).forEach(([e])=>a.v[e]=D.def[e]);a.unsure=false;a.touched=true;redraw()}},'Fill in the shipped values')),h('div',{className:'opts'},uns))}
+ box.append(er);if(q.note)box.append(h('p',{className:'note'},'Note: '+q.note));if(q.flag&&S.cn)box.append(h('p',{className:'note'},'Consultant note: '+q.flag));
+ const scopes=[q.lvl.includes('User')?'User':null,q.lvl.includes('OrganizationalUnit')?'Site or organizational unit':null,q.perApp?'App':null].filter(Boolean);
+ const ex=a.ex=a.ex||[];
+ const d=h('details',{open:!!(ex.length||a.note)},h('summary',{},'Notes'+(scopes.length?' and exceptions':'')),inp('Notes',a,'note',{area:1}));
+ if(scopes.length){const list=h('div');const dl=()=>list.replaceChildren(...ex.map((x,i)=>h('div',{className:'ex'},h('label',{className:'f'},'Applies to',h('select',{onchange:e=>{x.type=e.target.value;save()}},scopes.map(s=>h('option',{selected:x.type===s},s)))),inp('Which one',x,'who'),inp('Answer for them',x,'answer'),h('button',{type:'button',className:'btn s',onclick:()=>{ex.splice(i,1);save();dl()}},'Remove'))));dl();d.append(h('p',{className:'why',style:'margin-top:12px'},'This setting can differ by '+scopes.join(', ').toLowerCase()+'.'),list,h('button',{type:'button',className:'btn s',style:'margin-top:12px',onclick:()=>{ex.push({type:scopes[0]});save();dl()}},'Add an exception'))}
+ box.append(d);err();return box}
+function drawSec(s){const L=D.q.filter(q=>q.sec===s&&live(q));const w=h('div',{style:'display:flex;flex-direction:column;gap:24px'});w.dataset.l=L.map(q=>q.id).join();w.append(...L.map(card));
+ return[h('div',{className:'row sp'},h('div',{},h('h2',{},s),h('p',{className:'lead'},D.intro[s]||'')),h('button',{type:'button',className:'btn noprint',onclick:()=>{for(let n=0;n<4;n++)D.q.filter(q=>q.sec===s&&live(q)).forEach(q=>{if(state(q)!=='open')return;const a=A(q.id);if(q.o){const o=q.o.find(o=>o[3]);if(o){a.pick=o[0];a.accepted=true;askOf(q,a).forEach(([e])=>(a.v=a.v||{})[e]=D.def[e])}}else{a.v={};fieldsOf(q).forEach(([e])=>a.v[e]=D.def[e]);a.accepted=true;a.touched=true}});save();draw();const r=D.q.filter(q=>q.sec===s&&live(q)&&state(q)==='open').length;say.textContent=r?r+' question(s) still need your answer because the shipped setting is empty or unusable.':'Unanswered questions now use the shipped settings.'}},'Use shipped settings for the rest')),w]}
+function settingsOf(q){const a=S.a[q.id]||{},st=state(q),r={};if(st==='open'||st==='unsure'||st==='error')return r;
+ if(q.f){fieldsOf(q).forEach(([e])=>{r[e]=String((a.v||{})[e]??'').trim()});return r}
+ const v=q.o.find(o=>o[0]===a.pick)[2];if(typeof v==='object'){for(const[k,x]of Object.entries(v))if(!['ask','ask2','label','ph','mirror'].includes(k))r[k]=x;askOf(q,a).forEach(([e])=>r[e]=String((a.v||{})[e]??'').trim());for(const[k,x]of Object.entries(v.mirror||{}))r[k]=r[x]}else r[q.els[0]]=v;return r}
+function shown(q){const a=S.a[q.id]||{},st=state(q);if(st==='open')return'';if(st==='unsure')return'Not sure yet';const f=(q.f?fieldsOf(q):askOf(q,a)).map(([e,l])=>l+': '+(((a.v||{})[e])||'blank')).join('; ');return[a.pick,f].filter(Boolean).join('. ')}
+function out(){const L=liveQ(),settings=[],open=[];
+ const answers=L.map(q=>{const a=S.a[q.id]||{},st=state(q),set=settingsOf(q);
+  Object.entries(set).forEach(([e,v])=>settings.push({element:e,value:v,shippedValue:D.def[e],changed:String(v).trim()!==D.def[e],level:D.meta[e][0],perEnvironment:!!D.meta[e][1],perApp:!!D.meta[e][2],question:q.id}));
+  if(st!=='done')open.push({question:q.id,text:q.q,owner:q.who,reason:st==='unsure'?'Not sure yet':st==='error'?problem(q):'Not answered',elements:q.els});
+  return{id:q.id,section:q.sec,question:q.q,status:st==='done'?(a.accepted?'shipped setting accepted':'answered'):st==='unsure'?'not sure':st==='error'?'incomplete':'not answered',answer:shown(q),settings:set,exceptions:(a.ex||[]).filter(x=>x.who||x.answer),note:a.note||'',apps:scope(q),...(q.flag?{implementationNote:q.flag}:{})}});
+ return{schema:D.schema,schemaVersion:1,release:D.release,generated:new Date().toISOString(),customer:S.cust,apps:S.apps.map(id=>{const p=D.apps.find(a=>a.id===id),t=(S.titles[id]||'').trim();return{id,name:p.name,title:t||(p.title?'Text('+p.title+')':p.name),customTitle:!!t,helpFile:p.help?'RepositoryFile("'+p.help+'")':''}}),settings,answers,openItems:open,developmentRequests:D.notasked.filter(x=>(S.dev||[]).includes(x)),enteredByAdministrator:D.secrets,session:S}}
+function dl(name,text,type){const u=URL.createObjectURL(new Blob([text],{type}));const x=h('a',{href:u,download:name});document.body.append(x);x.click();x.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+function drawReview(){const R=out(),slug=(S.cust.company||'customer').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').toLowerCase()||'customer';const fn='jde-config-answers-'+slug+'-'+new Date().toISOString().slice(0,10)+'.json';const bad=R.openItems.length;
+ const ex=R.answers.reduce((n,a)=>n+a.exceptions.length,0);
+ return[h('div',{},h('h2',{},'Review and download'),h('p',{className:'lead'},R.apps.length+' apps chosen. '+(R.answers.length-bad)+' of '+R.answers.length+' questions answered, which sets '+R.settings.length+' configuration values. '+R.settings.filter(s=>s.changed).length+' differ from the shipped settings.'+(ex?' '+ex+' exception(s) recorded.':''))),
+ h('section',{className:'card'},h('h3',{},'Answer file'),h('p',{className:'why'},bad?bad+' question(s) are still open. You can download now. Open questions keep their shipped setting and are listed in the file for follow-up.':'Every question has an answer.'),h('div',{className:'row noprint',style:'margin-top:16px'},h('button',{type:'button',className:'btn p',onclick:()=>{dl(fn,JSON.stringify(out(),null,1),'application/json');say.textContent='Downloaded '+fn+'. Add it to the project thread to have the apps configured.'}},'Download answer file'),h('button',{type:'button',className:'btn',onclick:()=>print()},'Print this summary'))),
+ bad?h('section',{className:'card'},h('h3',{},'Still open'),h('div',{className:'tw'},h('table',{},h('thead',{},h('tr',{},['Question','Best answered by','Status',''].map(x=>h('th',{},x)))),h('tbody',{},R.openItems.map(o=>h('tr',{},h('td',{},o.text),h('td',{},o.owner),h('td',{className:'wa'},'⚠ '+o.reason),h('td',{},h('button',{type:'button',className:'btn s',onclick:()=>{go(steps().indexOf(byId[o.question].sec));document.getElementById('q_'+o.question)?.scrollIntoView({block:'center'})}},'Answer'))))))) ):null,
+ h('section',{className:'card'},h('h3',{},'Do you need any of these?'),h('p',{className:'why'},'The standard apps have no working setting for these. Tick what matters and it is listed in the answer file as a development request.'),h('div',{className:'opts'},D.notasked.map(x=>h('label',{className:'opt'},h('input',{type:'checkbox',checked:(S.dev||[]).includes(x),onchange:e=>{S.dev=(S.dev||[]).filter(y=>y!==x);if(e.target.checked)S.dev.push(x);save()}}),h('b',{},x))))),
+ ...secs().map(s=>h('section',{className:'card'},h('h3',{},s),h('div',{className:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{style:'width:45%'},'Question'),h('th',{},'Answer'))),h('tbody',{},R.answers.filter(a=>a.section===s).map(a=>h('tr',{},h('td',{},a.question),h('td',{},a.answer||'Not answered',a.exceptions.map(x=>h('div',{className:'sub'},x.type+' '+(x.who||'')+': '+(x.answer||''))),a.note?h('div',{className:'sub'},'Note: '+a.note):null))))))))]}
+function draw(){const s=steps()[S.step]||'Start';m.replaceChildren(...(s==='Start'?drawStart():s==='Apps'?drawApps():s==='Review and download'?drawReview():drawSec(s)).filter(Boolean),h('p',{id:'say',role:'status',className:'ok'}),footer());head()}
+draw();
+</script></body></html>

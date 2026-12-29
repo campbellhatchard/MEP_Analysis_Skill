@@ -1,0 +1,6300 @@
+{
+ "schema": "ci-mep-jde-config-answers",
+ "schemaVersion": 1,
+ "release": "JDE E1 base apps 2026.2.003 on F2 v3.9",
+ "generated": "2026-12-29T19:07:34.792Z",
+ "customer": {
+  "company": "TEST ONLY - Sample answers"
+ },
+ "apps": [
+  {
+   "id": "_JDE_Base_F2_Inv_Inquiry",
+   "name": "Inventory Inquiry",
+   "title": "TEST Inventory Inquiry",
+   "customTitle": true,
+   "helpFile": "RepositoryFile(\"HELP_InvInquiry\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Inv_Adj_Positive",
+   "name": "Inventory Adjustment, Positive",
+   "title": "Text(26353)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvAdjPositive\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Inv_Adj_Negative",
+   "name": "Inventory Adjustment, Negative",
+   "title": "Text(26340)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvAdjNegative\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Inv_Issues",
+   "name": "Inventory Issues",
+   "title": "Text(01215)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvIssues\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Inv_Transfer",
+   "name": "Inventory Transfer",
+   "title": "Text(01217)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvTransfer\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Inv_Cart_Transfer",
+   "name": "Inventory Cart Transfer",
+   "title": "Text(10697)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvTransfer\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Inv_Reclass",
+   "name": "Inventory Reclassification",
+   "title": "Text(01216)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvReclass\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Lot_Status_Update",
+   "name": "Lot Status Update",
+   "title": "Text(10600)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_LotStatusUpdate\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Cycle_Count",
+   "name": "Cycle Count",
+   "title": "Text(01218)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_CycleCount\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Cycle_Count_Blind",
+   "name": "Cycle Count, Non Directed",
+   "title": "Text(10701)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_CycleCount\")"
+  },
+  {
+   "id": "_JDE_Base_F2_PO_Receipt",
+   "name": "Purchase Order Receipt",
+   "title": "Text(02661)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_POReceipt\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Receipt_Routing",
+   "name": "Receipt Routing",
+   "title": "Text(10602)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_ReceiptRouting\")"
+  },
+  {
+   "id": "_JDE_Base_F2_PO_Approval",
+   "name": "Purchase Order Approval",
+   "title": "Text(26148)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_POApproval\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Pick_Confirmation",
+   "name": "Pick Confirmation",
+   "title": "Text(01201)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_PickConfirm\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Pack_Confirmation",
+   "name": "Pack Confirmation",
+   "title": "Text(10601)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_PackConfirm\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Ship_Confirmation",
+   "name": "Ship Confirmation",
+   "title": "Text(40145)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_ShipConfirm\")"
+  },
+  {
+   "id": "_JDE_Base_F2_RMA_Returns",
+   "name": "Customer Returns",
+   "title": "Text(10605)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_RMAReturns\")"
+  },
+  {
+   "id": "_JDE_Base_F2_Warehouse_Confirm",
+   "name": "Warehouse Confirmation",
+   "title": "Text(10603)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WarehouseConfirm\")"
+  },
+  {
+   "id": "_JDE_Base_F2_WO_Issues",
+   "name": "Work Order Issues",
+   "title": "Text(01228)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WOIssue\")"
+  },
+  {
+   "id": "_JDE_Base_F2_WO_Completion",
+   "name": "Work Order Completion",
+   "title": "Text(01229)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WOCompletion\")"
+  },
+  {
+   "id": "_JDE_Base_F2_WO_Reversals",
+   "name": "Work Order Issue Reversal",
+   "title": "Text(10699)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WOReversal\")"
+  },
+  {
+   "id": "_JDE_Base_F2_WO_Time_Entry",
+   "name": "Work Order Time Entry",
+   "title": "Text(10698)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WOTimeEntry\")"
+  },
+  {
+   "id": "_JDE_Base_F2_WO_Parts_Inquiry",
+   "name": "Work Order Parts Inquiry",
+   "title": "Text(10700)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WOPartsInquiry\")"
+  },
+  {
+   "id": "_JDE_Base_F2_KanbanCheckOut",
+   "name": "Kanban Check Out",
+   "title": "Text(01227)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_KanbanCheckOut\")"
+  },
+  {
+   "id": "_JDE_Base_F2_KanbanCheckIn",
+   "name": "Kanban Check In",
+   "title": "Text(01226)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_KanbanCheckIn\")"
+  },
+  {
+   "id": "_JDE_Base_F2_FA_Inquiry",
+   "name": "Fixed Asset Inquiry",
+   "title": "Text(10705)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_FAInquiry\")"
+  },
+  {
+   "id": "_JDE_Base_F2_FA_Count",
+   "name": "Fixed Asset Count",
+   "title": "Text(10702)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_FACount\")"
+  },
+  {
+   "id": "_JDE_Base_F2_FA_Create",
+   "name": "Fixed Asset Create",
+   "title": "Text(10703)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_FACreate\")"
+  },
+  {
+   "id": "_JDE_Base_F2_FA_Transfer",
+   "name": "Fixed Asset Transfer",
+   "title": "Text(10706)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_FATransfer\")"
+  },
+  {
+   "id": "_JDE_Base_F2_FA_Change_Owner",
+   "name": "Fixed Asset Change Owner",
+   "title": "Text(10707)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_FAChangeOwner\")"
+  },
+  {
+   "id": "_JDE_Base_F2_FA_Disposal",
+   "name": "Fixed Asset Disposal",
+   "title": "Text(10704)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_FADisposal\")"
+  },
+  {
+   "id": "JDE_Base_F2_LPN_Maintenance",
+   "name": "License Plate Maintenance",
+   "title": "Text(10740)",
+   "customTitle": false,
+   "helpFile": ""
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Inv_Inquiry",
+   "name": "LPN Inventory Inquiry",
+   "title": "Text(10727)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvInquiry\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+   "name": "LPN Adjustment, Positive",
+   "title": "Text(10726)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvAdjPositive\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+   "name": "LPN Adjustment, Negative",
+   "title": "Text(10725)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvAdjNegative\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Inv_Issues",
+   "name": "LPN Inventory Issues",
+   "title": "Text(10728)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvIssues\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Inv_Transfer",
+   "name": "LPN Inventory Transfer",
+   "title": "Text(10730)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvTransfer\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Inv_Reclass",
+   "name": "LPN Reclassification",
+   "title": "Text(10729)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_InvReclass\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Cycle_Count",
+   "name": "LPN Cycle Count",
+   "title": "Text(10724)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_CycleCount\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_PO_Receipt",
+   "name": "LPN Purchase Order Receipt",
+   "title": "Text(10732)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_POReceipt\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Rec_Routing",
+   "name": "LPN Receipt Routing",
+   "title": "Text(10733)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_ReceiptRouting\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Pick_Confirm",
+   "name": "LPN Pick Confirmation",
+   "title": "Text(10731)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_PickConfirm\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_RMA_Returns",
+   "name": "LPN Customer Returns",
+   "title": "Text(10734)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_RMAReturns\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_Whse_Confirm",
+   "name": "LPN Warehouse Confirmation",
+   "title": "Text(10735)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WarehouseConfirm\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_WO_Issues",
+   "name": "LPN Work Order Issues",
+   "title": "Text(10738)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WOIssue\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_WO_Completion",
+   "name": "LPN Work Order Completion",
+   "title": "Text(10736)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WOCompletion\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_WO_Iss_Rev",
+   "name": "LPN Work Order Issue Reversal",
+   "title": "Text(10737)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WOReversal\")"
+  },
+  {
+   "id": "_JDE_Base_F2_LPN_WO_Parts_Inq",
+   "name": "LPN Work Order Parts Inquiry",
+   "title": "Text(10739)",
+   "customTitle": false,
+   "helpFile": "RepositoryFile(\"HELP_WOPartsInquiry\")"
+  },
+  {
+   "id": "CI_Base_Reprint_Labels",
+   "name": "Label Reprint",
+   "title": "Label Reprint",
+   "customTitle": false,
+   "helpFile": ""
+  }
+ ],
+ "settings": [
+  {
+   "element": "JDE_BRANCH",
+   "value": "30",
+   "shippedValue": "30",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "branch"
+  },
+  {
+   "element": "JDE_BP_PROCESSING_FLAG",
+   "value": "B",
+   "shippedValue": "F",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "branch_prompt"
+  },
+  {
+   "element": "JDE_Branch_Type_1",
+   "value": " ",
+   "shippedValue": "",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "branch_type"
+  },
+  {
+   "element": "JDE_Transaction_UserID",
+   "value": "",
+   "shippedValue": "",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "txn_user"
+  },
+  {
+   "element": "JDE_AB_NUMBER",
+   "value": "1001",
+   "shippedValue": "1001",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "ab_number"
+  },
+  {
+   "element": "USER_DATE_MASK",
+   "value": "MM/DD/YYYY",
+   "shippedValue": "MM/DD/YYYY",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "date_mask"
+  },
+  {
+   "element": "JDE_Allow_Formatted_Locations",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "loc_format_in"
+  },
+  {
+   "element": "JDE_Display_Formatted_Location",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "loc_format_out"
+  },
+  {
+   "element": "JDE_REASONCODE_PROMPT",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "reason"
+  },
+  {
+   "element": "JDE_INV_IA_SY",
+   "value": "42",
+   "shippedValue": "42",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "reason_udc"
+  },
+  {
+   "element": "JDE_INV_IA_RT",
+   "value": "42",
+   "shippedValue": "42",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "reason_udc"
+  },
+  {
+   "element": "JDE_TREX_PROMPT",
+   "value": "Y",
+   "shippedValue": "N",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "explain"
+  },
+  {
+   "element": "JDE_COST_PROMPT",
+   "value": "N",
+   "shippedValue": "N",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "cost"
+  },
+  {
+   "element": "APP_ReviewTransaction",
+   "value": "Y",
+   "shippedValue": "N",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "review"
+  },
+  {
+   "element": "APP_Show_Transaction_Success",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "success"
+  },
+  {
+   "element": "JDE_SHOW_TRANSACTION_SUCCESS",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "success"
+  },
+  {
+   "element": "APP_MessageTypeDefault",
+   "value": "D",
+   "shippedValue": "U",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "msgstyle"
+  },
+  {
+   "element": "APP_Retain_Values_On_Back",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "back"
+  },
+  {
+   "element": "APP_List_Return_To_Prompt",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "listreturn"
+  },
+  {
+   "element": "APP_Prompt_Search_Options",
+   "value": "A",
+   "shippedValue": "A",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "searchopt"
+  },
+  {
+   "element": "APP_List_Data_Filtering",
+   "value": "Y",
+   "shippedValue": "N",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "listfilter"
+  },
+  {
+   "element": "APP_Show_List_Select_Header",
+   "value": "N",
+   "shippedValue": "N",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "listheader"
+  },
+  {
+   "element": "APP_Show_Record_Count_Warning",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "bigcount"
+  },
+  {
+   "element": "APP_RecordCount_Warn_Threshold",
+   "value": "100",
+   "shippedValue": "100",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "bigcount_n"
+  },
+  {
+   "element": "FASTG2_AllowCameraBarcodeScan",
+   "value": "1",
+   "shippedValue": "0",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "camera"
+  },
+  {
+   "element": "FASTG2_Theme",
+   "value": "D",
+   "shippedValue": "D",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": true,
+   "question": "theme"
+  },
+  {
+   "element": "FASTG2_AppFontSize",
+   "value": "DEFAULT",
+   "shippedValue": "DEFAULT",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": true,
+   "question": "textsize"
+  },
+  {
+   "element": "FASTG2_PresetScreenSizes",
+   "value": "R",
+   "shippedValue": "R",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": true,
+   "question": "screenlayout"
+  },
+  {
+   "element": "FASTG2_AllowUserAppSettings",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "usersettings"
+  },
+  {
+   "element": "FASTG2_AdminOnlyAppSettings",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "usersettings"
+  },
+  {
+   "element": "FASTG2_AllowUserLogoffInApp",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "logoff"
+  },
+  {
+   "element": "FASTG2_ConfirmOnExit",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": true,
+   "question": "exitconfirm"
+  },
+  {
+   "element": "FASTG2_AutoOnlineCheck",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": true,
+   "question": "onlinecheck"
+  },
+  {
+   "element": "FASTG2_NotificationSound",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "sound"
+  },
+  {
+   "element": "FASTG2_UseCustomerLogo",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "logo"
+  },
+  {
+   "element": "APP_Quantity_Formatting",
+   "value": "#########0.00",
+   "shippedValue": "#########0",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "fmt_qty"
+  },
+  {
+   "element": "APP_Price_Formatting",
+   "value": "#########0.00",
+   "shippedValue": "#########0.00",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "fmt_price"
+  },
+  {
+   "element": "MISC_WHOLE",
+   "value": "6",
+   "shippedValue": "6",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "entrylimits"
+  },
+  {
+   "element": "MISC_DECIMALS",
+   "value": "4",
+   "shippedValue": "4",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "entrylimits"
+  },
+  {
+   "element": "JDE_QTY_DECIMALS",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "divisors"
+  },
+  {
+   "element": "JDE_COST_DECIMALS",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "divisors"
+  },
+  {
+   "element": "JDE_LINE_DECIMALS",
+   "value": "1000",
+   "shippedValue": "1000",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "divisors"
+  },
+  {
+   "element": "LPN_ProcessingFlag",
+   "value": "1",
+   "shippedValue": "0",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_on"
+  },
+  {
+   "element": "LPN_JDEProcess",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_store"
+  },
+  {
+   "element": "LPN_AllowLooseStock",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_loose"
+  },
+  {
+   "element": "LPN_AllowPartialProcessing",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_partial"
+  },
+  {
+   "element": "LPN_ProcessRoutingByLP",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_rrby"
+  },
+  {
+   "element": "LPN_AutoGenLPN",
+   "value": "1",
+   "shippedValue": "0",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_auto"
+  },
+  {
+   "element": "LPN_ChildLPNPrefix",
+   "value": "CILPN",
+   "shippedValue": "CILPN",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_format"
+  },
+  {
+   "element": "LPN_LPPrefix",
+   "value": "CILPN",
+   "shippedValue": "CILPN",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_format"
+  },
+  {
+   "element": "LPN_LocationScanRequired",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_scanloc"
+  },
+  {
+   "element": "LPN_ShowLPNMenu",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_menu"
+  },
+  {
+   "element": "LPN_ShowAddToLPNMessage",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_addmsg"
+  },
+  {
+   "element": "LPN_AllowRemoveItemDetail",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_remove"
+  },
+  {
+   "element": "LPN_AllowParentChildLPN",
+   "value": "1",
+   "shippedValue": "0",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_parent"
+  },
+  {
+   "element": "LPN_ParentLPNFlag",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_parentonly"
+  },
+  {
+   "element": "LPN_ConfirmCreateParent",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_parentconf"
+  },
+  {
+   "element": "LPN_ParentLPNPrefix",
+   "value": "CILPN",
+   "shippedValue": "CILPN",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_parentprefix"
+  },
+  {
+   "element": "LPN_CycleCountByParentLPN",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_ccparent"
+  },
+  {
+   "element": "LPN_ForceLPNDetailsCC",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": true,
+   "question": "lpn_ccdetail"
+  },
+  {
+   "element": "LPN_ShowHistoryErrors",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lpn_errs"
+  },
+  {
+   "element": "APP_Allow_Zero_Qty_Inquiry",
+   "value": "N",
+   "shippedValue": "N",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": true,
+   "question": "inq_zero"
+  },
+  {
+   "element": "JDE_IA_AV_CHK_TYPE",
+   "value": "H",
+   "shippedValue": "H",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "av_adj"
+  },
+  {
+   "element": "JDE_II_AV_CHK_TYPE",
+   "value": "H",
+   "shippedValue": "H",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "av_issue"
+  },
+  {
+   "element": "JDE_IT_AV_CHK_TYPE",
+   "value": "A",
+   "shippedValue": "A",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "av_xfer"
+  },
+  {
+   "element": "JDE_RECLASS_CHG_ITEM",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "reclass_item"
+  },
+  {
+   "element": "ALLOW_LOT_MASTER_UPDATE",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "lotmaster"
+  },
+  {
+   "element": "JDE_INVADJ_NEGATIVE_VERSION",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "inv_versions"
+  },
+  {
+   "element": "JDE_ND3N4114DW",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "inv_versions"
+  },
+  {
+   "element": "JDE_INV_ISSUE_VERSION",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "inv_versions"
+  },
+  {
+   "element": "JDE_VERS_P4113_IT",
+   "value": "DSI0001",
+   "shippedValue": "DSI0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "inv_versions"
+  },
+  {
+   "element": "JDE_INV_RECLASS_VERSION",
+   "value": "DSI0001",
+   "shippedValue": "DSI0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "inv_versions"
+  },
+  {
+   "element": "JDE_P4108_VERSION",
+   "value": "DSI0001",
+   "shippedValue": "DSI0001",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "inv_versions"
+  },
+  {
+   "element": "JDE_CC_RECOUNT",
+   "value": "N",
+   "shippedValue": "Y",
+   "changed": true,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "cc_recount"
+  },
+  {
+   "element": "JDE_CC_STATUSFROM",
+   "value": "20",
+   "shippedValue": "20",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "cc_status"
+  },
+  {
+   "element": "JDE_CC_STATUSTO",
+   "value": "30",
+   "shippedValue": "30",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "cc_status"
+  },
+  {
+   "element": "JDE_CC_PJCCCD",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "cc_extra"
+  },
+  {
+   "element": "JDE_ND3N4141",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "cc_version"
+  },
+  {
+   "element": "JDE_PO_ALLOW_OVER_RECV",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_over"
+  },
+  {
+   "element": "JDE_PO_UNDER_RECV_OPTION",
+   "value": "P",
+   "shippedValue": "1",
+   "changed": true,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_under"
+  },
+  {
+   "element": "JDE_PO_PROMPT_RECV_LOCN",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_loc_prompt"
+  },
+  {
+   "element": "JDE_PO_RECV_LOCN",
+   "value": "RECV",
+   "shippedValue": "RECV",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_loc"
+  },
+  {
+   "element": "JDE_PO_DCTO_01",
+   "value": "OP",
+   "shippedValue": "OP",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_types"
+  },
+  {
+   "element": "JDE_PO_DCTO_02",
+   "value": "OM",
+   "shippedValue": "OM",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_types"
+  },
+  {
+   "element": "JDE_PO_DCTO_03",
+   "value": "OT",
+   "shippedValue": "OT",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_types"
+  },
+  {
+   "element": "JDE_PO_NXTR_1",
+   "value": "280",
+   "shippedValue": "280",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_status"
+  },
+  {
+   "element": "JDE_PO_NXTR_2",
+   "value": "400",
+   "shippedValue": "400",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_status"
+  },
+  {
+   "element": "JDE_PO_NXTR_3",
+   "value": "400",
+   "shippedValue": "400",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_status"
+  },
+  {
+   "element": "JDE_PO_COMPANY",
+   "value": "00001",
+   "shippedValue": "00001",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_company"
+  },
+  {
+   "element": "JDE_PO_01_VERSION",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_version"
+  },
+  {
+   "element": "JDE_PO_02_VERSION",
+   "value": "KRB0006",
+   "shippedValue": "KRB0006",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "po_version"
+  },
+  {
+   "element": "JDE_PO_REC_ROUTE_CHANGE_LOCN",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "rr_loc"
+  },
+  {
+   "element": "JDE_PO_REC_ROUTE_MOV_VERSION",
+   "value": "DSI0001",
+   "shippedValue": "DSI0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "rr_setup"
+  },
+  {
+   "element": "JDE_POA_PO_TYPE",
+   "value": "OP",
+   "shippedValue": "OP",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "poa"
+  },
+  {
+   "element": "JDE_POA_APPROVAL_STATUS",
+   "value": "2N",
+   "shippedValue": "2N",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "poa"
+  },
+  {
+   "element": "ND3N4381PO",
+   "value": "ZJDE0002",
+   "shippedValue": "ZJDE0002",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "poa"
+  },
+  {
+   "element": "ND3N4381RQ",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "poa"
+  },
+  {
+   "element": "JDE_POA_NUM_FRMT",
+   "value": "#0.00",
+   "shippedValue": "#0.00",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "poa_fmt"
+  },
+  {
+   "element": "JDE_POA_NUM_FRMT_WIN",
+   "value": "#,##0.00",
+   "shippedValue": "#,##0.00",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "poa_fmt"
+  },
+  {
+   "element": "JDE_DOMAIN",
+   "value": "",
+   "shippedValue": "",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "poa_ws"
+  },
+  {
+   "element": "JDE_WS_VERSION",
+   "value": "",
+   "shippedValue": "",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "poa_ws"
+  },
+  {
+   "element": "JDE_ORDERTYPE_01",
+   "value": "SO",
+   "shippedValue": "SO",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "so_types"
+  },
+  {
+   "element": "JDE_ORDERTYPE_02",
+   "value": "S4",
+   "shippedValue": "S4",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "so_types"
+  },
+  {
+   "element": "JDE_ORDERTYPE_03",
+   "value": "ST",
+   "shippedValue": "ST",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "so_types"
+  },
+  {
+   "element": "JDE_ORDERTYPE_04",
+   "value": "",
+   "shippedValue": "",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "so_types"
+  },
+  {
+   "element": "JDE_ORDERTYPE_05",
+   "value": "",
+   "shippedValue": "",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "so_types"
+  },
+  {
+   "element": "JDE_PICKCONFIRM_PROCESSBY",
+   "value": "",
+   "shippedValue": "",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pick_by"
+  },
+  {
+   "element": "JDE_ALLOW_OVER_PICK",
+   "value": "0",
+   "shippedValue": "1",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pick_over"
+  },
+  {
+   "element": "ALLOW_PARTIAL_LINE_SPLIT",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pick_split"
+  },
+  {
+   "element": "CONFIRM_OVERRIDE_LOCATION",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pick_loc_conf"
+  },
+  {
+   "element": "CONFIRM_OVERRIDE_LOT",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pick_lot_conf"
+  },
+  {
+   "element": "VAL_SELL_BY_DATE",
+   "value": "1",
+   "shippedValue": "0",
+   "changed": true,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "pick_sellby"
+  },
+  {
+   "element": "VAL_BEST_BEFORE_DATE",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "pick_bestby"
+  },
+  {
+   "element": "JDE_PICK_ORDERSTATUS",
+   "value": "545",
+   "shippedValue": "545",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pick_jde"
+  },
+  {
+   "element": "JDE_PICK_LOADSTATUSFROM",
+   "value": "30",
+   "shippedValue": "30",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pick_jde"
+  },
+  {
+   "element": "JDE_PICK_LOADSTATUSTO",
+   "value": "50",
+   "shippedValue": "50",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pick_jde"
+  },
+  {
+   "element": "JDE_PICK_VERSION",
+   "value": "DSI0003",
+   "shippedValue": "DSI0003",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pick_jde"
+  },
+  {
+   "element": "JDE_PACKCONFIRM_PROCESSBY",
+   "value": "",
+   "shippedValue": "",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_by"
+  },
+  {
+   "element": "JDE_PACK_PACK_SSCC_Option",
+   "value": "2",
+   "shippedValue": "2",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_carton"
+  },
+  {
+   "element": "JDE_PACK_TARE_SSCC_Option",
+   "value": "2",
+   "shippedValue": "2",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_pallet"
+  },
+  {
+   "element": "JDE_PACK_ND3N4205_CALL",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_status"
+  },
+  {
+   "element": "JDE_PACK_ND3N4216_CALL",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_detail"
+  },
+  {
+   "element": "JDE_PACK_STATUSFROM",
+   "value": "555",
+   "shippedValue": "555",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_jde"
+  },
+  {
+   "element": "JDE_PACK_STATUSTO",
+   "value": "555",
+   "shippedValue": "555",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_jde"
+  },
+  {
+   "element": "JDE_PACK_ORDERSTATUS",
+   "value": "550",
+   "shippedValue": "550",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_jde"
+  },
+  {
+   "element": "JDE_PACK_VERSION",
+   "value": "DSI0005",
+   "shippedValue": "DSI0005",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_jde"
+  },
+  {
+   "element": "JDE_PACK_VER_ND3N4216",
+   "value": "DSI0002",
+   "shippedValue": "DSI0002",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "pack_jde"
+  },
+  {
+   "element": "JDE_SHIPCONFIRM_PROCESSBY",
+   "value": "",
+   "shippedValue": "",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "ship_by"
+  },
+  {
+   "element": "JDE_SHIP_ORDERSTATUS",
+   "value": "560",
+   "shippedValue": "560",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "ship_jde"
+  },
+  {
+   "element": "JDE_SHIP_CONFIRM_VERSION",
+   "value": "DSI0007",
+   "shippedValue": "DSI0007",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "ship_jde"
+  },
+  {
+   "element": "JDE_RMAORDERTYPE_01",
+   "value": "CO",
+   "shippedValue": "CO",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "rma_types"
+  },
+  {
+   "element": "JDE_RMAORDERTYPE_02",
+   "value": "C1",
+   "shippedValue": "C1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "rma_types"
+  },
+  {
+   "element": "JDE_RMAORDERTYPE_03",
+   "value": "C2",
+   "shippedValue": "C2",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "rma_types"
+  },
+  {
+   "element": "JDE_RMATYPE_01",
+   "value": "CO",
+   "shippedValue": "CO",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "rma_types"
+  },
+  {
+   "element": "JDE_RMA_NXTR",
+   "value": "580",
+   "shippedValue": "580",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "rma_jde"
+  },
+  {
+   "element": "JDE_VERS_P4205_RMA",
+   "value": "DSI0010",
+   "shippedValue": "DSI0010",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "rma_jde"
+  },
+  {
+   "element": "LPN_RMA_LOCN",
+   "value": "RETURN",
+   "shippedValue": "RETURN",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "rma_loc"
+  },
+  {
+   "element": "JDE_WHS_PICK_LIST_ALL",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "whs_listall"
+  },
+  {
+   "element": "JDE_WHS_SELECTBY_LPN",
+   "value": "0",
+   "shippedValue": "0",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "whs_lpn"
+  },
+  {
+   "element": "_JDE_WHS_STATUS",
+   "value": "340",
+   "shippedValue": "340",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "whs_jde"
+  },
+  {
+   "element": "JDE_P4617_Pick_Version",
+   "value": "ZJDE0002",
+   "shippedValue": "ZJDE0002",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "whs_jde"
+  },
+  {
+   "element": "JDE_P4617_Putaway_Version",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "whs_jde"
+  },
+  {
+   "element": "JDE_P4617_Replen_Version",
+   "value": "ZJDE0003",
+   "shippedValue": "ZJDE0003",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "whs_jde"
+  },
+  {
+   "element": "JDE_WO_UnplannedIssueFlag",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_unplanned"
+  },
+  {
+   "element": "JDE_WO_Completion_Allow_Scrap",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "wo_scrap"
+  },
+  {
+   "element": "JDE_WO_Completion_Scrap_Reason",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "wo_scrap_reason"
+  },
+  {
+   "element": "JDE_MFG_WC_STATUSMIN",
+   "value": "40",
+   "shippedValue": "40",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_status"
+  },
+  {
+   "element": "JDE_MFG_WC_STATUSMAX",
+   "value": "95",
+   "shippedValue": "95",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_status"
+  },
+  {
+   "element": "JDE_MFG_WI_STATUSMIN",
+   "value": "40",
+   "shippedValue": "40",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_status"
+  },
+  {
+   "element": "JDE_MFG_WT_STATUSMIN",
+   "value": "40",
+   "shippedValue": "40",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_status"
+  },
+  {
+   "element": "JDE_MFG_WT_STATUSMAX",
+   "value": "45",
+   "shippedValue": "45",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_status"
+  },
+  {
+   "element": "JDE_MFG_WI_VERSION",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_versions"
+  },
+  {
+   "element": "JDE_MFG_WI_REVERSE_VERSION",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_versions"
+  },
+  {
+   "element": "JDE_MFG_WC_VERSION",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_versions"
+  },
+  {
+   "element": "JDE_MFG_WT_VERSION",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "wo_versions"
+  },
+  {
+   "element": "JDE_Kanban_Consumption_Version",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "kanban_v"
+  },
+  {
+   "element": "JDE_Kanban_Supply_Version",
+   "value": "ZJDE0002",
+   "shippedValue": "ZJDE0002",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "kanban_v"
+  },
+  {
+   "element": "FA_PROMPT_TYPE",
+   "value": "U",
+   "shippedValue": "U",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "fa_prompt"
+  },
+  {
+   "element": "JDE_ND3N1201_VERS",
+   "value": "ZJDE0001",
+   "shippedValue": "ZJDE0001",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "fa_version"
+  },
+  {
+   "element": "APP_Print_Label_Flag",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "print_on"
+  },
+  {
+   "element": "APP_Default_Printing_Setup",
+   "value": "W",
+   "shippedValue": "N",
+   "changed": true,
+   "level": "OrganizationalUnit",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "print_on"
+  },
+  {
+   "element": "JDE_Print_Label",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "print_on"
+  },
+  {
+   "element": "ITEM_LABEL",
+   "value": "ITEM",
+   "shippedValue": "ITEM",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "print_labels"
+  },
+  {
+   "element": "LPN_LABEL",
+   "value": "CIBASE_LPN_LABEL_6X4",
+   "shippedValue": "CIBASE_LPN_LABEL_6X4",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "print_labels"
+  },
+  {
+   "element": "PO_RECEIPT_LABEL",
+   "value": "POLABEL",
+   "shippedValue": "POLABEL",
+   "changed": false,
+   "level": "OrganizationalUnit",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "print_labels"
+  },
+  {
+   "element": "PRINT_Default_Printer",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "print_default"
+  },
+  {
+   "element": "PRINT_Default_NumOfPrints",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "print_default"
+  },
+  {
+   "element": "APP_Show_Printing_Success",
+   "value": "Y",
+   "shippedValue": "Y",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "print_ok"
+  },
+  {
+   "element": "PRINT_Save_for_Reprint",
+   "value": "N",
+   "shippedValue": "N",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": true,
+   "perApp": true,
+   "question": "print_save"
+  },
+  {
+   "element": "EPP_DFLT_SITE",
+   "value": "defaultSite",
+   "shippedValue": "defaultSite",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "print_server"
+  },
+  {
+   "element": "EPP_LABEL_FOLDER",
+   "value": "NA",
+   "shippedValue": "NA",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "print_server"
+  },
+  {
+   "element": "EPP_DOMAIN",
+   "value": "",
+   "shippedValue": "",
+   "changed": false,
+   "level": "User",
+   "perEnvironment": true,
+   "perApp": false,
+   "question": "print_server"
+  },
+  {
+   "element": "PRINT_Table_Insert_Wait_Time",
+   "value": "1",
+   "shippedValue": "1",
+   "changed": false,
+   "level": "SystemOnly",
+   "perEnvironment": false,
+   "perApp": false,
+   "question": "print_server"
+  }
+ ],
+ "answers": [
+  {
+   "id": "branch",
+   "section": "General",
+   "question": "Which branch/plant should appear by default when a user opens an app?",
+   "status": "shipped setting accepted",
+   "answer": "Default branch/plant (JDE MCU): 30",
+   "settings": {
+    "JDE_BRANCH": "30"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "branch_prompt",
+   "section": "General",
+   "question": "When should the app ask the user for a branch/plant?",
+   "status": "answered",
+   "answer": "Ask for both",
+   "settings": {
+    "JDE_BP_PROCESSING_FLAG": "B"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "branch_type",
+   "section": "General",
+   "question": "Should users only see certain types of branch/plant?",
+   "status": "answered",
+   "answer": "No, show all branches",
+   "settings": {
+    "JDE_Branch_Type_1": " "
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "txn_user",
+   "section": "General",
+   "question": "Whose name should appear on transactions in JDE?",
+   "status": "answered",
+   "answer": "The JDE connection user",
+   "settings": {
+    "JDE_Transaction_UserID": ""
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "ab_number",
+   "section": "General",
+   "question": "What JDE address book number should be used by default?",
+   "status": "shipped setting accepted",
+   "answer": "Address book number: 1001",
+   "settings": {
+    "JDE_AB_NUMBER": "1001"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal"
+   ]
+  },
+  {
+   "id": "date_mask",
+   "section": "General",
+   "question": "How should dates be shown and typed?",
+   "status": "shipped setting accepted",
+   "answer": "MM/DD/YYYY (US)",
+   "settings": {
+    "USER_DATE_MASK": "MM/DD/YYYY"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "loc_format_in",
+   "section": "General",
+   "question": "Do your location labels include separators, such as A-01-02?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_Allow_Formatted_Locations": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev"
+   ]
+  },
+  {
+   "id": "loc_format_out",
+   "section": "General",
+   "question": "Should the app display locations with separators?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "JDE_Display_Formatted_Location": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "reason",
+   "section": "General",
+   "question": "Should users give a reason code for stock changes?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_REASONCODE_PROMPT": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Reclass"
+   ]
+  },
+  {
+   "id": "reason_udc",
+   "section": "General",
+   "question": "Which JDE list holds your reason codes?",
+   "status": "shipped setting accepted",
+   "answer": "System code: 42; Code type: 42",
+   "settings": {
+    "JDE_INV_IA_SY": "42",
+    "JDE_INV_IA_RT": "42"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Reclass"
+   ]
+  },
+  {
+   "id": "explain",
+   "section": "General",
+   "question": "Should users be able to type an explanation on a transaction?",
+   "status": "answered",
+   "answer": "Yes",
+   "settings": {
+    "JDE_TREX_PROMPT": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Issues"
+   ]
+  },
+  {
+   "id": "cost",
+   "section": "General",
+   "question": "Should users enter a unit cost when they adjust stock?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "JDE_COST_PROMPT": "N"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Issues"
+   ]
+  },
+  {
+   "id": "review",
+   "section": "Screen behaviour",
+   "question": "Should users see a summary to check before a transaction posts?",
+   "status": "answered",
+   "answer": "Yes",
+   "settings": {
+    "APP_ReviewTransaction": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "success",
+   "section": "Screen behaviour",
+   "question": "Should the app confirm each successful transaction?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "APP_Show_Transaction_Success": "Y",
+    "JDE_SHOW_TRANSACTION_SUCCESS": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "msgstyle",
+   "section": "Screen behaviour",
+   "question": "How should messages appear?",
+   "status": "answered",
+   "answer": "Pop-up box",
+   "settings": {
+    "APP_MessageTypeDefault": "D"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "back",
+   "section": "Screen behaviour",
+   "question": "When a user presses Back, should their earlier entry still be there?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "APP_Retain_Values_On_Back": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "listreturn",
+   "section": "Screen behaviour",
+   "question": "After picking from a lookup list, what should happen?",
+   "status": "shipped setting accepted",
+   "answer": "Return to the field so the user can confirm",
+   "settings": {
+    "APP_List_Return_To_Prompt": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ],
+   "implementationNote": "Known product issue in this release: Kanban check-in and check-out each checks for a value this setting never stores, so the choice may not take effect there until the app is corrected."
+  },
+  {
+   "id": "searchopt",
+   "section": "Screen behaviour",
+   "question": "How should users open a lookup list?",
+   "status": "shipped setting accepted",
+   "answer": "Search icon and button",
+   "settings": {
+    "APP_Prompt_Search_Options": "A"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "listfilter",
+   "section": "Screen behaviour",
+   "question": "Should users be able to filter long lists?",
+   "status": "answered",
+   "answer": "Yes",
+   "settings": {
+    "APP_List_Data_Filtering": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "listheader",
+   "section": "Screen behaviour",
+   "question": "Should lists show an instruction such as 'Select Item'?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "APP_Show_List_Select_Header": "N"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "bigcount",
+   "section": "Screen behaviour",
+   "question": "Should the app warn users before it loads a very long list?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "APP_Show_Record_Count_Warning": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "bigcount_n",
+   "section": "Screen behaviour",
+   "question": "How many records should trigger that warning?",
+   "status": "shipped setting accepted",
+   "answer": "Records (20 to 500, in tens): 100",
+   "settings": {
+    "APP_RecordCount_Warn_Threshold": "100"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "camera",
+   "section": "Devices and sign-in",
+   "question": "Will anyone scan with a phone or tablet camera instead of a scanner?",
+   "status": "answered",
+   "answer": "Yes",
+   "settings": {
+    "FASTG2_AllowCameraBarcodeScan": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "theme",
+   "section": "Devices and sign-in",
+   "question": "Which screen colours suit your lighting?",
+   "status": "shipped setting accepted",
+   "answer": "Default theme",
+   "settings": {
+    "FASTG2_Theme": "D"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "textsize",
+   "section": "Devices and sign-in",
+   "question": "How large should text be?",
+   "status": "shipped setting accepted",
+   "answer": "Standard",
+   "settings": {
+    "FASTG2_AppFontSize": "DEFAULT"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "screenlayout",
+   "section": "Devices and sign-in",
+   "question": "How large should buttons and fields be?",
+   "status": "shipped setting accepted",
+   "answer": "Suggested",
+   "settings": {
+    "FASTG2_PresetScreenSizes": "R"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "usersettings",
+   "section": "Devices and sign-in",
+   "question": "May users change display settings themselves?",
+   "status": "shipped setting accepted",
+   "answer": "Yes, everyone",
+   "settings": {
+    "FASTG2_AllowUserAppSettings": "1",
+    "FASTG2_AdminOnlyAppSettings": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "logoff",
+   "section": "Devices and sign-in",
+   "question": "Can users sign out from inside an app?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "FASTG2_AllowUserLogoffInApp": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "exitconfirm",
+   "section": "Devices and sign-in",
+   "question": "Should the app ask 'are you sure?' when a user exits?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "FASTG2_ConfirmOnExit": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "onlinecheck",
+   "section": "Devices and sign-in",
+   "question": "Should the app keep checking its connection?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "FASTG2_AutoOnlineCheck": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "sound",
+   "section": "Devices and sign-in",
+   "question": "Should the app play a sound with messages?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "FASTG2_NotificationSound": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "logo",
+   "section": "Devices and sign-in",
+   "question": "Should your company logo appear in the apps?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "FASTG2_UseCustomerLogo": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "fmt_qty",
+   "section": "Quantities and decimals",
+   "question": "How many decimals should quantities show?",
+   "status": "answered",
+   "answer": "2 decimals",
+   "settings": {
+    "APP_Quantity_Formatting": "#########0.00"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "JDE_Base_F2_LPN_Maintenance"
+   ]
+  },
+  {
+   "id": "fmt_price",
+   "section": "Quantities and decimals",
+   "question": "How many decimals should prices show in PO approval?",
+   "status": "shipped setting accepted",
+   "answer": "2 decimals",
+   "settings": {
+    "APP_Price_Formatting": "#########0.00"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Approval"
+   ]
+  },
+  {
+   "id": "entrylimits",
+   "section": "Quantities and decimals",
+   "question": "What is the largest quantity a user should be able to type?",
+   "status": "shipped setting accepted",
+   "answer": "Digits before the decimal point (0 to 6): 6; Digits after the decimal point (0 to 6): 4",
+   "settings": {
+    "MISC_WHOLE": "6",
+    "MISC_DECIMALS": "4"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_WO_Issues"
+   ]
+  },
+  {
+   "id": "divisors",
+   "section": "Quantities and decimals",
+   "question": "How does JDE store decimals for these values?",
+   "status": "shipped setting accepted",
+   "answer": "Quantity divisor (1 = no decimals, 100 = 2 decimals): 1; Cost divisor (10000 = 4 decimals): 1; Order line divisor (1000 is standard): 1000",
+   "settings": {
+    "JDE_QTY_DECIMALS": "1",
+    "JDE_COST_DECIMALS": "1",
+    "JDE_LINE_DECIMALS": "1000"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_KanbanCheckOut",
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal",
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "lpn_on",
+   "section": "License plates",
+   "question": "Do you track stock by license plate, for example one label for a whole pallet?",
+   "status": "answered",
+   "answer": "Yes",
+   "settings": {
+    "LPN_ProcessingFlag": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ],
+   "implementationNote": "Known product issue in this release: License plate inventory issue checks for a value this setting never stores, so the choice may not take effect there until the app is corrected."
+  },
+  {
+   "id": "lpn_store",
+   "section": "License plates",
+   "question": "Where are license plates held?",
+   "status": "shipped setting accepted",
+   "answer": "In JDE license plate tables",
+   "settings": {
+    "LPN_JDEProcess": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ],
+   "implementationNote": "Known product issue in this release: two shared lookups (serial search and plate quantity by location) check for a value this setting never stores."
+  },
+  {
+   "id": "lpn_loose",
+   "section": "License plates",
+   "question": "Can the same location hold both plated and loose stock?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "LPN_AllowLooseStock": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "lpn_partial",
+   "section": "License plates",
+   "question": "In receipt routing, can part of a plate be moved?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "LPN_AllowPartialProcessing": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_Rec_Routing"
+   ]
+  },
+  {
+   "id": "lpn_rrby",
+   "section": "License plates",
+   "question": "Should receipt routing be done by license plate?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "LPN_ProcessRoutingByLP": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_RMA_Returns"
+   ]
+  },
+  {
+   "id": "lpn_auto",
+   "section": "License plates",
+   "question": "Who creates new license plate numbers?",
+   "status": "answered",
+   "answer": "The system",
+   "settings": {
+    "LPN_AutoGenLPN": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_WO_Completion"
+   ]
+  },
+  {
+   "id": "lpn_format",
+   "section": "License plates",
+   "question": "What prefix should plate numbers have?",
+   "status": "shipped setting accepted",
+   "answer": "Plate prefix: CILPN; Prefix used in positive adjustments: CILPN",
+   "settings": {
+    "LPN_ChildLPNPrefix": "CILPN",
+    "LPN_LPPrefix": "CILPN"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "lpn_scanloc",
+   "section": "License plates",
+   "question": "After scanning a plate, must the user also scan its location?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "LPN_LocationScanRequired": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Transfer"
+   ]
+  },
+  {
+   "id": "lpn_menu",
+   "section": "License plates",
+   "question": "Should the license plate menu be shown inside the apps?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "LPN_ShowLPNMenu": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion"
+   ],
+   "implementationNote": "Known product issue in this release: the transfer, positive adjustment and work order issue reversal apps for license plates each checks for a value this setting never stores, so the choice may not take effect there until the app is corrected."
+  },
+  {
+   "id": "lpn_addmsg",
+   "section": "License plates",
+   "question": "Should the app offer to add loose stock to a plate?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "LPN_ShowAddToLPNMessage": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "JDE_Base_F2_LPN_Maintenance"
+   ]
+  },
+  {
+   "id": "lpn_remove",
+   "section": "License plates",
+   "question": "Can users take items off a plate?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "LPN_AllowRemoveItemDetail": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "JDE_Base_F2_LPN_Maintenance"
+   ]
+  },
+  {
+   "id": "lpn_parent",
+   "section": "License plates",
+   "question": "Do you stack plates inside plates, for example cartons on a pallet that each have a label?",
+   "status": "answered",
+   "answer": "Yes",
+   "settings": {
+    "LPN_AllowParentChildLPN": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "lpn_parentonly",
+   "section": "License plates",
+   "question": "Should the apps work only with the parent plate?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "LPN_ParentLPNFlag": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion"
+   ],
+   "implementationNote": "Known product issue in this release: License plate transfer and work order issue reversal each checks for a value this setting never stores, so the choice may not take effect there until the app is corrected."
+  },
+  {
+   "id": "lpn_parentconf",
+   "section": "License plates",
+   "question": "Should users see a screen when a parent plate is created?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "LPN_ConfirmCreateParent": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_WO_Completion"
+   ],
+   "implementationNote": "Known product issue in this release: License plate work order completion checks for a value this setting never stores, so the choice may not take effect there until the app is corrected."
+  },
+  {
+   "id": "lpn_parentprefix",
+   "section": "License plates",
+   "question": "What prefix should parent plates have?",
+   "status": "shipped setting accepted",
+   "answer": "Parent prefix: CILPN",
+   "settings": {
+    "LPN_ParentLPNPrefix": "CILPN"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "lpn_ccparent",
+   "section": "License plates",
+   "question": "When counting, do you count by parent plate or by each child plate?",
+   "status": "shipped setting accepted",
+   "answer": "Parent plate",
+   "settings": {
+    "LPN_CycleCountByParentLPN": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_Cycle_Count"
+   ]
+  },
+  {
+   "id": "lpn_ccdetail",
+   "section": "License plates",
+   "question": "When counting a plate, must the user confirm its contents?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "LPN_ForceLPNDetailsCC": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_Cycle_Count"
+   ]
+  },
+  {
+   "id": "lpn_errs",
+   "section": "License plates",
+   "question": "Should users see an error if license plate history could not be saved?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "LPN_ShowHistoryErrors": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "JDE_Base_F2_LPN_Maintenance",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass",
+    "_JDE_Base_F2_LPN_Cycle_Count",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_LPN_RMA_Returns",
+    "_JDE_Base_F2_LPN_Whse_Confirm",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "inq_zero",
+   "section": "Inventory",
+   "question": "Should inquiries list locations with zero stock?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "APP_Allow_Zero_Qty_Inquiry": "N"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Inquiry"
+   ]
+  },
+  {
+   "id": "av_adj",
+   "section": "Inventory",
+   "question": "When an adjustment takes stock out, what is the limit?",
+   "status": "shipped setting accepted",
+   "answer": "On-hand quantity",
+   "settings": {
+    "JDE_IA_AV_CHK_TYPE": "H"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer"
+   ]
+  },
+  {
+   "id": "av_issue",
+   "section": "Inventory",
+   "question": "When issuing stock, what is the limit?",
+   "status": "shipped setting accepted",
+   "answer": "On-hand quantity",
+   "settings": {
+    "JDE_II_AV_CHK_TYPE": "H"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Issues"
+   ]
+  },
+  {
+   "id": "av_xfer",
+   "section": "Inventory",
+   "question": "When transferring stock, what is the limit?",
+   "status": "shipped setting accepted",
+   "answer": "Available quantity",
+   "settings": {
+    "JDE_IT_AV_CHK_TYPE": "A"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer"
+   ]
+  },
+  {
+   "id": "reclass_item",
+   "section": "Inventory",
+   "question": "Can a reclassification change the item number, or only the lot or grade?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_RECLASS_CHG_ITEM": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_Inv_Reclass"
+   ]
+  },
+  {
+   "id": "lotmaster",
+   "section": "Inventory",
+   "question": "May warehouse users update lot details, such as expiry date?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "ALLOW_LOT_MASTER_UPDATE": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Lot_Status_Update"
+   ]
+  },
+  {
+   "id": "inv_versions",
+   "section": "Inventory",
+   "question": "Which JDE versions should inventory transactions use?",
+   "status": "shipped setting accepted",
+   "answer": "Adjustment, negative: ZJDE0001; Adjustment, positive: ZJDE0001; Issue: ZJDE0001; Transfer: DSI0001; Reclassification: DSI0001; Lot status update: DSI0001",
+   "settings": {
+    "JDE_INVADJ_NEGATIVE_VERSION": "ZJDE0001",
+    "JDE_ND3N4114DW": "ZJDE0001",
+    "JDE_INV_ISSUE_VERSION": "ZJDE0001",
+    "JDE_VERS_P4113_IT": "DSI0001",
+    "JDE_INV_RECLASS_VERSION": "DSI0001",
+    "JDE_P4108_VERSION": "DSI0001"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Adj_Positive",
+    "_JDE_Base_F2_Inv_Adj_Negative",
+    "_JDE_Base_F2_Inv_Issues",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Reclass",
+    "_JDE_Base_F2_Lot_Status_Update",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+    "_JDE_Base_F2_LPN_Inv_Issues",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_Inv_Reclass"
+   ]
+  },
+  {
+   "id": "cc_recount",
+   "section": "Cycle counting",
+   "question": "If a count does not match JDE, should the user be asked to count again?",
+   "status": "answered",
+   "answer": "No",
+   "settings": {
+    "JDE_CC_RECOUNT": "N"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_LPN_Cycle_Count"
+   ]
+  },
+  {
+   "id": "cc_status",
+   "section": "Cycle counting",
+   "question": "Which cycle count statuses are ready to be counted on the device?",
+   "status": "shipped setting accepted",
+   "answer": "From status: 20; To status: 30",
+   "settings": {
+    "JDE_CC_STATUSFROM": "20",
+    "JDE_CC_STATUSTO": "30"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_LPN_Cycle_Count"
+   ]
+  },
+  {
+   "id": "cc_extra",
+   "section": "Cycle counting",
+   "question": "Is there another count detail status that should be included?",
+   "status": "shipped setting accepted",
+   "answer": "Additional code: 1",
+   "settings": {
+    "JDE_CC_PJCCCD": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_LPN_Cycle_Count"
+   ]
+  },
+  {
+   "id": "cc_version",
+   "section": "Cycle counting",
+   "question": "Which JDE version should cycle count entry use?",
+   "status": "shipped setting accepted",
+   "answer": "Version: ZJDE0001",
+   "settings": {
+    "JDE_ND3N4141": "ZJDE0001"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Cycle_Count",
+    "_JDE_Base_F2_Cycle_Count_Blind",
+    "_JDE_Base_F2_LPN_Cycle_Count"
+   ]
+  },
+  {
+   "id": "po_over",
+   "section": "Purchasing and receiving",
+   "question": "Can receivers take in more than was ordered?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_PO_ALLOW_OVER_RECV": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_LPN_PO_Receipt"
+   ]
+  },
+  {
+   "id": "po_under",
+   "section": "Purchasing and receiving",
+   "question": "If less than the ordered quantity arrives, what should happen to the rest of the line?",
+   "status": "answered",
+   "answer": "Ask the receiver",
+   "settings": {
+    "JDE_PO_UNDER_RECV_OPTION": "P"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_LPN_PO_Receipt"
+   ]
+  },
+  {
+   "id": "po_loc_prompt",
+   "section": "Purchasing and receiving",
+   "question": "Should receivers choose where received goods are placed?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_PO_PROMPT_RECV_LOCN": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_LPN_PO_Receipt"
+   ]
+  },
+  {
+   "id": "po_loc",
+   "section": "Purchasing and receiving",
+   "question": "What is the default receiving location?",
+   "status": "shipped setting accepted",
+   "answer": "Receiving location: RECV",
+   "settings": {
+    "JDE_PO_RECV_LOCN": "RECV"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_LPN_PO_Receipt"
+   ]
+  },
+  {
+   "id": "po_types",
+   "section": "Purchasing and receiving",
+   "question": "Which purchase order types can be received on the device?",
+   "status": "shipped setting accepted",
+   "answer": "Type 1: OP; Type 2: OM; Type 3: OT",
+   "settings": {
+    "JDE_PO_DCTO_01": "OP",
+    "JDE_PO_DCTO_02": "OM",
+    "JDE_PO_DCTO_03": "OT"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing"
+   ]
+  },
+  {
+   "id": "po_status",
+   "section": "Purchasing and receiving",
+   "question": "Which next statuses mean a purchase order line is ready to receive?",
+   "status": "shipped setting accepted",
+   "answer": "Status 1: 280; Status 2: 400; Status 3: 400",
+   "settings": {
+    "JDE_PO_NXTR_1": "280",
+    "JDE_PO_NXTR_2": "400",
+    "JDE_PO_NXTR_3": "400"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing"
+   ]
+  },
+  {
+   "id": "po_company",
+   "section": "Purchasing and receiving",
+   "question": "Which JDE company do purchase orders belong to?",
+   "status": "shipped setting accepted",
+   "answer": "Order company: 00001",
+   "settings": {
+    "JDE_PO_COMPANY": "00001"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_PO_Approval",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing"
+   ]
+  },
+  {
+   "id": "po_version",
+   "section": "Purchasing and receiving",
+   "question": "Which JDE versions should PO receipt use?",
+   "status": "shipped setting accepted",
+   "answer": "PO receipt: ZJDE0001; PO receipt with license plates: KRB0006",
+   "settings": {
+    "JDE_PO_01_VERSION": "ZJDE0001",
+    "JDE_PO_02_VERSION": "KRB0006"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_LPN_PO_Receipt"
+   ]
+  },
+  {
+   "id": "rr_loc",
+   "section": "Receipt routing",
+   "question": "When moving goods through receipt routing, can the user change the location?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_PO_REC_ROUTE_CHANGE_LOCN": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_LPN_Rec_Routing"
+   ]
+  },
+  {
+   "id": "rr_setup",
+   "section": "Receipt routing",
+   "question": "Which JDE version should receipt routing moves use?",
+   "status": "shipped setting accepted",
+   "answer": "Movement version: DSI0001",
+   "settings": {
+    "JDE_PO_REC_ROUTE_MOV_VERSION": "DSI0001"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Receipt_Routing",
+    "_JDE_Base_F2_LPN_Rec_Routing"
+   ]
+  },
+  {
+   "id": "poa",
+   "section": "PO approval",
+   "question": "How are purchase orders approved in JDE?",
+   "status": "shipped setting accepted",
+   "answer": "Order type to approve: OP; Status that means waiting for approval: 2N; Approval version, purchase orders: ZJDE0002; Approval version, requisitions: ZJDE0001",
+   "settings": {
+    "JDE_POA_PO_TYPE": "OP",
+    "JDE_POA_APPROVAL_STATUS": "2N",
+    "ND3N4381PO": "ZJDE0002",
+    "ND3N4381RQ": "ZJDE0001"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Approval"
+   ]
+  },
+  {
+   "id": "poa_fmt",
+   "section": "PO approval",
+   "question": "How should amounts show in PO Approval?",
+   "status": "shipped setting accepted",
+   "answer": "2 decimals",
+   "settings": {
+    "JDE_POA_NUM_FRMT": "#0.00",
+    "JDE_POA_NUM_FRMT_WIN": "#,##0.00"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Approval"
+   ]
+  },
+  {
+   "id": "poa_ws",
+   "section": "PO approval",
+   "question": "Should approvers be able to open attachments held in JDE?",
+   "status": "answered",
+   "answer": "No",
+   "settings": {
+    "JDE_DOMAIN": "",
+    "JDE_WS_VERSION": ""
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_PO_Approval"
+   ]
+  },
+  {
+   "id": "so_types",
+   "section": "Picking",
+   "question": "Which sales order types are picked, packed and shipped on the device?",
+   "status": "shipped setting accepted",
+   "answer": "Type 1: SO; Type 2: S4; Type 3: ST; Type 4: blank; Type 5: blank",
+   "settings": {
+    "JDE_ORDERTYPE_01": "SO",
+    "JDE_ORDERTYPE_02": "S4",
+    "JDE_ORDERTYPE_03": "ST",
+    "JDE_ORDERTYPE_04": "",
+    "JDE_ORDERTYPE_05": ""
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_Pack_Confirmation",
+    "_JDE_Base_F2_Ship_Confirmation",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_LPN_Whse_Confirm"
+   ]
+  },
+  {
+   "id": "pick_by",
+   "section": "Picking",
+   "question": "How do pickers identify the work to pick?",
+   "status": "shipped setting accepted",
+   "answer": "Let the user choose",
+   "settings": {
+    "JDE_PICKCONFIRM_PROCESSBY": ""
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_LPN_Pick_Confirm",
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_LPN_Whse_Confirm"
+   ]
+  },
+  {
+   "id": "pick_over",
+   "section": "Picking",
+   "question": "Can a picker pick more than was ordered?",
+   "status": "answered",
+   "answer": "No",
+   "settings": {
+    "JDE_ALLOW_OVER_PICK": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_LPN_Pick_Confirm"
+   ]
+  },
+  {
+   "id": "pick_split",
+   "section": "Picking",
+   "question": "Can one order line be picked from more than one lot or location?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "ALLOW_PARTIAL_LINE_SPLIT": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_LPN_Pick_Confirm"
+   ]
+  },
+  {
+   "id": "pick_loc_conf",
+   "section": "Picking",
+   "question": "If a picker uses a different location from the one suggested, should they confirm it?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "CONFIRM_OVERRIDE_LOCATION": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_LPN_Pick_Confirm"
+   ]
+  },
+  {
+   "id": "pick_lot_conf",
+   "section": "Picking",
+   "question": "If a picker uses a different lot from the one suggested, should they confirm it?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "CONFIRM_OVERRIDE_LOT": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_LPN_Pick_Confirm"
+   ]
+  },
+  {
+   "id": "pick_sellby",
+   "section": "Picking",
+   "question": "Should the app check the sell-by date when a lot is picked?",
+   "status": "answered",
+   "answer": "Yes",
+   "settings": {
+    "VAL_SELL_BY_DATE": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_LPN_Pick_Confirm"
+   ]
+  },
+  {
+   "id": "pick_bestby",
+   "section": "Picking",
+   "question": "Should the app check the best-before date when a lot is picked?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "VAL_BEST_BEFORE_DATE": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_LPN_Pick_Confirm"
+   ]
+  },
+  {
+   "id": "pick_jde",
+   "section": "Picking",
+   "question": "Which JDE statuses and version control picking?",
+   "status": "shipped setting accepted",
+   "answer": "Order line next status for picking: 545; Load status from: 30; Load status to: 50; Pick confirm version: DSI0003",
+   "settings": {
+    "JDE_PICK_ORDERSTATUS": "545",
+    "JDE_PICK_LOADSTATUSFROM": "30",
+    "JDE_PICK_LOADSTATUSTO": "50",
+    "JDE_PICK_VERSION": "DSI0003"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pick_Confirmation",
+    "_JDE_Base_F2_LPN_Pick_Confirm"
+   ]
+  },
+  {
+   "id": "pack_by",
+   "section": "Packing",
+   "question": "How do packers identify the work to pack?",
+   "status": "shipped setting accepted",
+   "answer": "Let the user choose",
+   "settings": {
+    "JDE_PACKCONFIRM_PROCESSBY": ""
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pack_Confirmation"
+   ]
+  },
+  {
+   "id": "pack_carton",
+   "section": "Packing",
+   "question": "How should carton (pack) SSCC numbers be assigned?",
+   "status": "shipped setting accepted",
+   "answer": "Scan or type it",
+   "settings": {
+    "JDE_PACK_PACK_SSCC_Option": "2"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pack_Confirmation"
+   ]
+  },
+  {
+   "id": "pack_pallet",
+   "section": "Packing",
+   "question": "How should pallet (tare) SSCC numbers be assigned?",
+   "status": "shipped setting accepted",
+   "answer": "Scan or type it",
+   "settings": {
+    "JDE_PACK_TARE_SSCC_Option": "2"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pack_Confirmation"
+   ]
+  },
+  {
+   "id": "pack_status",
+   "section": "Packing",
+   "question": "Should packing move the sales order line on to its next status in JDE?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_PACK_ND3N4205_CALL": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pack_Confirmation"
+   ]
+  },
+  {
+   "id": "pack_detail",
+   "section": "Packing",
+   "question": "Should packing create carton and pallet detail in JDE?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_PACK_ND3N4216_CALL": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pack_Confirmation"
+   ]
+  },
+  {
+   "id": "pack_jde",
+   "section": "Packing",
+   "question": "Which JDE statuses and versions control packing?",
+   "status": "shipped setting accepted",
+   "answer": "Line status from: 555; Line status to: 555; Order line next status: 550; Pack confirm version (P4205): DSI0005; Pack detail version (P4216): DSI0002",
+   "settings": {
+    "JDE_PACK_STATUSFROM": "555",
+    "JDE_PACK_STATUSTO": "555",
+    "JDE_PACK_ORDERSTATUS": "550",
+    "JDE_PACK_VERSION": "DSI0005",
+    "JDE_PACK_VER_ND3N4216": "DSI0002"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Pack_Confirmation"
+   ]
+  },
+  {
+   "id": "ship_by",
+   "section": "Shipping",
+   "question": "How do shippers identify the work to ship?",
+   "status": "shipped setting accepted",
+   "answer": "Let the user choose",
+   "settings": {
+    "JDE_SHIPCONFIRM_PROCESSBY": ""
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Ship_Confirmation"
+   ]
+  },
+  {
+   "id": "ship_jde",
+   "section": "Shipping",
+   "question": "Which JDE status and version control ship confirmation?",
+   "status": "shipped setting accepted",
+   "answer": "Order line next status: 560; Ship confirm version: DSI0007",
+   "settings": {
+    "JDE_SHIP_ORDERSTATUS": "560",
+    "JDE_SHIP_CONFIRM_VERSION": "DSI0007"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Ship_Confirmation"
+   ]
+  },
+  {
+   "id": "rma_types",
+   "section": "Customer returns",
+   "question": "Which return order types are received on the device?",
+   "status": "shipped setting accepted",
+   "answer": "Type 1: CO; Type 2: C1; Type 3: C2; Default return type: CO",
+   "settings": {
+    "JDE_RMAORDERTYPE_01": "CO",
+    "JDE_RMAORDERTYPE_02": "C1",
+    "JDE_RMAORDERTYPE_03": "C2",
+    "JDE_RMATYPE_01": "CO"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_LPN_RMA_Returns"
+   ]
+  },
+  {
+   "id": "rma_jde",
+   "section": "Customer returns",
+   "question": "Which JDE statuses and version control returns?",
+   "status": "shipped setting accepted",
+   "answer": "Valid next status: 580; Returns receipt version: DSI0010",
+   "settings": {
+    "JDE_RMA_NXTR": "580",
+    "JDE_VERS_P4205_RMA": "DSI0010"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_RMA_Returns",
+    "_JDE_Base_F2_LPN_RMA_Returns"
+   ]
+  },
+  {
+   "id": "rma_loc",
+   "section": "Customer returns",
+   "question": "Where should returned goods on license plates be placed?",
+   "status": "shipped setting accepted",
+   "answer": "Returns location: RETURN",
+   "settings": {
+    "LPN_RMA_LOCN": "RETURN"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_RMA_Returns"
+   ]
+  },
+  {
+   "id": "whs_listall",
+   "section": "Directed warehouse moves",
+   "question": "Should users see every open warehouse suggestion, or look one up?",
+   "status": "shipped setting accepted",
+   "answer": "Look up a specific one",
+   "settings": {
+    "JDE_WHS_PICK_LIST_ALL": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_LPN_Whse_Confirm"
+   ]
+  },
+  {
+   "id": "whs_lpn",
+   "section": "Directed warehouse moves",
+   "question": "For license plate moves, should users see all open picks or choose by order, shipment or load?",
+   "status": "shipped setting accepted",
+   "answer": "Choose by order, shipment or load",
+   "settings": {
+    "JDE_WHS_SELECTBY_LPN": "0"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_LPN_Whse_Confirm"
+   ]
+  },
+  {
+   "id": "whs_jde",
+   "section": "Directed warehouse moves",
+   "question": "Which JDE status and versions control warehouse confirmation?",
+   "status": "shipped setting accepted",
+   "answer": "Suggestion status: 340; Pick version: ZJDE0002; Putaway version: ZJDE0001; Replenishment version: ZJDE0003",
+   "settings": {
+    "_JDE_WHS_STATUS": "340",
+    "JDE_P4617_Pick_Version": "ZJDE0002",
+    "JDE_P4617_Putaway_Version": "ZJDE0001",
+    "JDE_P4617_Replen_Version": "ZJDE0003"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Warehouse_Confirm",
+    "_JDE_Base_F2_LPN_Whse_Confirm"
+   ]
+  },
+  {
+   "id": "wo_unplanned",
+   "section": "Manufacturing",
+   "question": "Can users issue a component that is not on the work order parts list?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_WO_UnplannedIssueFlag": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Issues"
+   ]
+  },
+  {
+   "id": "wo_scrap",
+   "section": "Manufacturing",
+   "question": "Should operators record scrap when completing a work order?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_WO_Completion_Allow_Scrap": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Completion"
+   ]
+  },
+  {
+   "id": "wo_scrap_reason",
+   "section": "Manufacturing",
+   "question": "Should they give a reason for the scrap?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "JDE_WO_Completion_Scrap_Reason": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Completion"
+   ]
+  },
+  {
+   "id": "wo_status",
+   "section": "Manufacturing",
+   "question": "Which work order statuses allow each activity?",
+   "status": "shipped setting accepted",
+   "answer": "Completion, lowest: 40; Completion, highest: 95; Issue, lowest: 40; Time entry, lowest: 40; Time entry, highest: 45",
+   "settings": {
+    "JDE_MFG_WC_STATUSMIN": "40",
+    "JDE_MFG_WC_STATUSMAX": "95",
+    "JDE_MFG_WI_STATUSMIN": "40",
+    "JDE_MFG_WT_STATUSMIN": "40",
+    "JDE_MFG_WT_STATUSMAX": "45"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "wo_versions",
+   "section": "Manufacturing",
+   "question": "Which JDE versions should work order transactions use?",
+   "status": "shipped setting accepted",
+   "answer": "Issue: ZJDE0001; Issue reversal: ZJDE0001; Completion: ZJDE0001; Time entry: ZJDE0001",
+   "settings": {
+    "JDE_MFG_WI_VERSION": "ZJDE0001",
+    "JDE_MFG_WI_REVERSE_VERSION": "ZJDE0001",
+    "JDE_MFG_WC_VERSION": "ZJDE0001",
+    "JDE_MFG_WT_VERSION": "ZJDE0001"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_WO_Issues",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_WO_Reversals",
+    "_JDE_Base_F2_WO_Time_Entry",
+    "_JDE_Base_F2_WO_Parts_Inquiry",
+    "_JDE_Base_F2_LPN_WO_Issues",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "_JDE_Base_F2_LPN_WO_Parts_Inq"
+   ]
+  },
+  {
+   "id": "kanban_v",
+   "section": "Kanban",
+   "question": "Which JDE versions should kanban use?",
+   "status": "shipped setting accepted",
+   "answer": "Check out (consumption): ZJDE0001; Check in (supply): ZJDE0002",
+   "settings": {
+    "JDE_Kanban_Consumption_Version": "ZJDE0001",
+    "JDE_Kanban_Supply_Version": "ZJDE0002"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_KanbanCheckIn",
+    "_JDE_Base_F2_KanbanCheckOut"
+   ]
+  },
+  {
+   "id": "fa_prompt",
+   "section": "Fixed assets",
+   "question": "How do people identify an asset?",
+   "status": "shipped setting accepted",
+   "answer": "Unit or tag number",
+   "settings": {
+    "FA_PROMPT_TYPE": "U"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_FA_Inquiry",
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal"
+   ]
+  },
+  {
+   "id": "fa_version",
+   "section": "Fixed assets",
+   "question": "Which JDE version should asset updates use?",
+   "status": "shipped setting accepted",
+   "answer": "Version: ZJDE0001",
+   "settings": {
+    "JDE_ND3N1201_VERS": "ZJDE0001"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_FA_Count",
+    "_JDE_Base_F2_FA_Create",
+    "_JDE_Base_F2_FA_Transfer",
+    "_JDE_Base_F2_FA_Change_Owner",
+    "_JDE_Base_F2_FA_Disposal"
+   ]
+  },
+  {
+   "id": "print_on",
+   "section": "Labels and printing",
+   "question": "Should the apps print labels?",
+   "status": "answered",
+   "answer": "Yes, through the Enterprise Printing Platform",
+   "settings": {
+    "APP_Print_Label_Flag": "Y",
+    "APP_Default_Printing_Setup": "W",
+    "JDE_Print_Label": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "JDE_Base_F2_LPN_Maintenance",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "print_labels",
+   "section": "Labels and printing",
+   "question": "Which label templates should be used?",
+   "status": "shipped setting accepted",
+   "answer": "Item label: ITEM; License plate label: CIBASE_LPN_LABEL_6X4; PO receipt label: POLABEL",
+   "settings": {
+    "ITEM_LABEL": "ITEM",
+    "LPN_LABEL": "CIBASE_LPN_LABEL_6X4",
+    "PO_RECEIPT_LABEL": "POLABEL"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "JDE_Base_F2_LPN_Maintenance",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "print_default",
+   "section": "Labels and printing",
+   "question": "Which printer and how many copies should be the default?",
+   "status": "shipped setting accepted",
+   "answer": "Default printer name: 1; Copies: 1",
+   "settings": {
+    "PRINT_Default_Printer": "1",
+    "PRINT_Default_NumOfPrints": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "JDE_Base_F2_LPN_Maintenance",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "print_ok",
+   "section": "Labels and printing",
+   "question": "Should the app confirm that a label was sent to print?",
+   "status": "shipped setting accepted",
+   "answer": "Yes",
+   "settings": {
+    "APP_Show_Printing_Success": "Y"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "JDE_Base_F2_LPN_Maintenance",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "print_save",
+   "section": "Labels and printing",
+   "question": "Should printed labels be kept so they can be printed again?",
+   "status": "shipped setting accepted",
+   "answer": "No",
+   "settings": {
+    "PRINT_Save_for_Reprint": "N"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "JDE_Base_F2_LPN_Maintenance",
+    "CI_Base_Reprint_Labels"
+   ]
+  },
+  {
+   "id": "print_server",
+   "section": "Labels and printing",
+   "question": "How does the platform reach the print server?",
+   "status": "shipped setting accepted",
+   "answer": "Printer site: defaultSite; Label folder: NA; Domain: blank; Wait time when saving a print record: 1",
+   "settings": {
+    "EPP_DFLT_SITE": "defaultSite",
+    "EPP_LABEL_FOLDER": "NA",
+    "EPP_DOMAIN": "",
+    "PRINT_Table_Insert_Wait_Time": "1"
+   },
+   "exceptions": [],
+   "note": "",
+   "apps": [
+    "_JDE_Base_F2_Inv_Cart_Transfer",
+    "_JDE_Base_F2_Inv_Transfer",
+    "_JDE_Base_F2_PO_Receipt",
+    "_JDE_Base_F2_WO_Completion",
+    "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+    "_JDE_Base_F2_LPN_Inv_Inquiry",
+    "_JDE_Base_F2_LPN_Inv_Transfer",
+    "_JDE_Base_F2_LPN_PO_Receipt",
+    "_JDE_Base_F2_LPN_Rec_Routing",
+    "_JDE_Base_F2_LPN_WO_Completion",
+    "_JDE_Base_F2_LPN_WO_Iss_Rev",
+    "JDE_Base_F2_LPN_Maintenance",
+    "CI_Base_Reprint_Labels"
+   ]
+  }
+ ],
+ "openItems": [],
+ "developmentRequests": [],
+ "enteredByAdministrator": [
+  "JDE_WS_USERID",
+  "JDE_WS_PW",
+  "EPP_USERNAME",
+  "EPP_PASSWORD"
+ ],
+ "session": {
+  "cust": {
+   "company": "TEST ONLY - Sample answers"
+  },
+  "apps": [
+   "_JDE_Base_F2_Inv_Inquiry",
+   "_JDE_Base_F2_Inv_Adj_Positive",
+   "_JDE_Base_F2_Inv_Adj_Negative",
+   "_JDE_Base_F2_Inv_Issues",
+   "_JDE_Base_F2_Inv_Transfer",
+   "_JDE_Base_F2_Inv_Cart_Transfer",
+   "_JDE_Base_F2_Inv_Reclass",
+   "_JDE_Base_F2_Lot_Status_Update",
+   "_JDE_Base_F2_Cycle_Count",
+   "_JDE_Base_F2_Cycle_Count_Blind",
+   "_JDE_Base_F2_PO_Receipt",
+   "_JDE_Base_F2_Receipt_Routing",
+   "_JDE_Base_F2_PO_Approval",
+   "_JDE_Base_F2_Pick_Confirmation",
+   "_JDE_Base_F2_Pack_Confirmation",
+   "_JDE_Base_F2_Ship_Confirmation",
+   "_JDE_Base_F2_RMA_Returns",
+   "_JDE_Base_F2_Warehouse_Confirm",
+   "_JDE_Base_F2_WO_Issues",
+   "_JDE_Base_F2_WO_Completion",
+   "_JDE_Base_F2_WO_Reversals",
+   "_JDE_Base_F2_WO_Time_Entry",
+   "_JDE_Base_F2_WO_Parts_Inquiry",
+   "_JDE_Base_F2_KanbanCheckOut",
+   "_JDE_Base_F2_KanbanCheckIn",
+   "_JDE_Base_F2_FA_Inquiry",
+   "_JDE_Base_F2_FA_Count",
+   "_JDE_Base_F2_FA_Create",
+   "_JDE_Base_F2_FA_Transfer",
+   "_JDE_Base_F2_FA_Change_Owner",
+   "_JDE_Base_F2_FA_Disposal",
+   "JDE_Base_F2_LPN_Maintenance",
+   "_JDE_Base_F2_LPN_Inv_Inquiry",
+   "_JDE_Base_F2_LPN_Inv_Adj_Pos",
+   "_JDE_Base_F2_LPN_Inv_Adj_Neg",
+   "_JDE_Base_F2_LPN_Inv_Issues",
+   "_JDE_Base_F2_LPN_Inv_Transfer",
+   "_JDE_Base_F2_LPN_Inv_Reclass",
+   "_JDE_Base_F2_LPN_Cycle_Count",
+   "_JDE_Base_F2_LPN_PO_Receipt",
+   "_JDE_Base_F2_LPN_Rec_Routing",
+   "_JDE_Base_F2_LPN_Pick_Confirm",
+   "_JDE_Base_F2_LPN_RMA_Returns",
+   "_JDE_Base_F2_LPN_Whse_Confirm",
+   "_JDE_Base_F2_LPN_WO_Issues",
+   "_JDE_Base_F2_LPN_WO_Completion",
+   "_JDE_Base_F2_LPN_WO_Iss_Rev",
+   "_JDE_Base_F2_LPN_WO_Parts_Inq",
+   "CI_Base_Reprint_Labels"
+  ],
+  "titles": {
+   "_JDE_Base_F2_Inv_Inquiry": "TEST Inventory Inquiry"
+  },
+  "a": {
+   "branch": {
+    "ex": [],
+    "v": {
+     "JDE_BRANCH": "30"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "branch_prompt": {
+    "ex": [],
+    "pick": "Ask for both",
+    "unsure": false,
+    "touched": true
+   },
+   "branch_type": {
+    "ex": [],
+    "pick": "No, show all branches",
+    "unsure": false,
+    "touched": true
+   },
+   "txn_user": {
+    "ex": [],
+    "pick": "The JDE connection user",
+    "unsure": false,
+    "touched": true
+   },
+   "ab_number": {
+    "ex": [],
+    "v": {
+     "JDE_AB_NUMBER": "1001"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "date_mask": {
+    "ex": [],
+    "pick": "MM/DD/YYYY (US)",
+    "accepted": true
+   },
+   "loc_format_in": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "loc_format_out": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "reason": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "explain": {
+    "ex": [],
+    "pick": "Yes",
+    "unsure": false,
+    "touched": true
+   },
+   "cost": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "reason_udc": {
+    "v": {
+     "JDE_INV_IA_SY": "42",
+     "JDE_INV_IA_RT": "42"
+    },
+    "accepted": true,
+    "touched": true,
+    "ex": []
+   },
+   "review": {
+    "ex": [],
+    "pick": "Yes",
+    "unsure": false,
+    "touched": true
+   },
+   "success": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "msgstyle": {
+    "ex": [],
+    "pick": "Pop-up box",
+    "unsure": false,
+    "touched": true
+   },
+   "back": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "listreturn": {
+    "ex": [],
+    "pick": "Return to the field so the user can confirm",
+    "accepted": true
+   },
+   "searchopt": {
+    "ex": [],
+    "pick": "Search icon and button",
+    "accepted": true
+   },
+   "listfilter": {
+    "ex": [],
+    "pick": "Yes",
+    "unsure": false,
+    "touched": true
+   },
+   "listheader": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "bigcount": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "bigcount_n": {
+    "v": {
+     "APP_RecordCount_Warn_Threshold": "100"
+    },
+    "accepted": true,
+    "touched": true,
+    "ex": []
+   },
+   "camera": {
+    "ex": [],
+    "pick": "Yes",
+    "unsure": false,
+    "touched": true
+   },
+   "theme": {
+    "ex": [],
+    "pick": "Default theme",
+    "accepted": true
+   },
+   "textsize": {
+    "ex": [],
+    "pick": "Standard",
+    "accepted": true
+   },
+   "screenlayout": {
+    "ex": [],
+    "pick": "Suggested",
+    "accepted": true
+   },
+   "usersettings": {
+    "ex": [],
+    "pick": "Yes, everyone",
+    "accepted": true
+   },
+   "logoff": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "exitconfirm": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "onlinecheck": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "sound": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "logo": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "fmt_qty": {
+    "ex": [],
+    "pick": "2 decimals",
+    "unsure": false,
+    "touched": true
+   },
+   "fmt_price": {
+    "ex": [],
+    "pick": "2 decimals",
+    "accepted": true
+   },
+   "entrylimits": {
+    "ex": [],
+    "v": {
+     "MISC_WHOLE": "6",
+     "MISC_DECIMALS": "4"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "divisors": {
+    "ex": [],
+    "v": {
+     "JDE_QTY_DECIMALS": "1",
+     "JDE_COST_DECIMALS": "1",
+     "JDE_LINE_DECIMALS": "1000"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "lpn_on": {
+    "ex": [],
+    "pick": "Yes",
+    "unsure": false,
+    "touched": true
+   },
+   "lpn_store": {
+    "ex": [],
+    "pick": "In JDE license plate tables",
+    "accepted": true
+   },
+   "lpn_loose": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "lpn_partial": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "lpn_rrby": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "lpn_auto": {
+    "ex": [],
+    "pick": "The system",
+    "unsure": false,
+    "touched": true
+   },
+   "lpn_format": {
+    "ex": [],
+    "v": {
+     "LPN_ChildLPNPrefix": "CILPN",
+     "LPN_LPPrefix": "CILPN"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "lpn_scanloc": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "lpn_menu": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "lpn_addmsg": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "lpn_remove": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "lpn_parent": {
+    "ex": [],
+    "pick": "Yes",
+    "unsure": false,
+    "touched": true
+   },
+   "lpn_ccdetail": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "lpn_errs": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "lpn_parentonly": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "lpn_parentconf": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "lpn_parentprefix": {
+    "ex": [],
+    "v": {
+     "LPN_ParentLPNPrefix": "CILPN"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "lpn_ccparent": {
+    "ex": [],
+    "pick": "Parent plate",
+    "accepted": true
+   },
+   "inq_zero": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "av_adj": {
+    "ex": [],
+    "pick": "On-hand quantity",
+    "accepted": true
+   },
+   "av_issue": {
+    "ex": [],
+    "pick": "On-hand quantity",
+    "accepted": true
+   },
+   "av_xfer": {
+    "ex": [],
+    "pick": "Available quantity",
+    "accepted": true
+   },
+   "reclass_item": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "lotmaster": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "inv_versions": {
+    "ex": [],
+    "v": {
+     "JDE_INVADJ_NEGATIVE_VERSION": "ZJDE0001",
+     "JDE_ND3N4114DW": "ZJDE0001",
+     "JDE_INV_ISSUE_VERSION": "ZJDE0001",
+     "JDE_VERS_P4113_IT": "DSI0001",
+     "JDE_INV_RECLASS_VERSION": "DSI0001",
+     "JDE_P4108_VERSION": "DSI0001"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "cc_recount": {
+    "ex": [],
+    "pick": "No",
+    "unsure": false,
+    "touched": true
+   },
+   "cc_status": {
+    "ex": [],
+    "v": {
+     "JDE_CC_STATUSFROM": "20",
+     "JDE_CC_STATUSTO": "30"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "cc_extra": {
+    "ex": [],
+    "v": {
+     "JDE_CC_PJCCCD": "1"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "cc_version": {
+    "ex": [],
+    "v": {
+     "JDE_ND3N4141": "ZJDE0001"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "po_over": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "po_under": {
+    "ex": [],
+    "pick": "Ask the receiver",
+    "unsure": false,
+    "touched": true
+   },
+   "po_loc_prompt": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "po_loc": {
+    "ex": [],
+    "v": {
+     "JDE_PO_RECV_LOCN": "RECV"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "po_types": {
+    "ex": [],
+    "v": {
+     "JDE_PO_DCTO_01": "OP",
+     "JDE_PO_DCTO_02": "OM",
+     "JDE_PO_DCTO_03": "OT"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "po_status": {
+    "ex": [],
+    "v": {
+     "JDE_PO_NXTR_1": "280",
+     "JDE_PO_NXTR_2": "400",
+     "JDE_PO_NXTR_3": "400"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "po_company": {
+    "ex": [],
+    "v": {
+     "JDE_PO_COMPANY": "00001"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "po_version": {
+    "ex": [],
+    "v": {
+     "JDE_PO_01_VERSION": "ZJDE0001",
+     "JDE_PO_02_VERSION": "KRB0006"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "rr_loc": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "rr_setup": {
+    "ex": [],
+    "v": {
+     "JDE_PO_REC_ROUTE_MOV_VERSION": "DSI0001"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "poa": {
+    "ex": [],
+    "v": {
+     "JDE_POA_PO_TYPE": "OP",
+     "JDE_POA_APPROVAL_STATUS": "2N",
+     "ND3N4381PO": "ZJDE0002",
+     "ND3N4381RQ": "ZJDE0001"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "poa_fmt": {
+    "ex": [],
+    "pick": "2 decimals",
+    "accepted": true
+   },
+   "poa_ws": {
+    "ex": [],
+    "pick": "No",
+    "unsure": false,
+    "touched": true
+   },
+   "so_types": {
+    "ex": [],
+    "v": {
+     "JDE_ORDERTYPE_01": "SO",
+     "JDE_ORDERTYPE_02": "S4",
+     "JDE_ORDERTYPE_03": "ST",
+     "JDE_ORDERTYPE_04": "",
+     "JDE_ORDERTYPE_05": ""
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "pick_by": {
+    "ex": [],
+    "pick": "Let the user choose",
+    "accepted": true
+   },
+   "pick_over": {
+    "ex": [],
+    "pick": "No",
+    "unsure": false,
+    "touched": true
+   },
+   "pick_split": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "pick_loc_conf": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "pick_lot_conf": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "pick_sellby": {
+    "ex": [],
+    "pick": "Yes",
+    "unsure": false,
+    "touched": true
+   },
+   "pick_bestby": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "pick_jde": {
+    "ex": [],
+    "v": {
+     "JDE_PICK_ORDERSTATUS": "545",
+     "JDE_PICK_LOADSTATUSFROM": "30",
+     "JDE_PICK_LOADSTATUSTO": "50",
+     "JDE_PICK_VERSION": "DSI0003"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "pack_by": {
+    "ex": [],
+    "pick": "Let the user choose",
+    "accepted": true
+   },
+   "pack_carton": {
+    "ex": [],
+    "pick": "Scan or type it",
+    "accepted": true
+   },
+   "pack_pallet": {
+    "ex": [],
+    "pick": "Scan or type it",
+    "accepted": true
+   },
+   "pack_status": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "pack_detail": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "pack_jde": {
+    "ex": [],
+    "v": {
+     "JDE_PACK_STATUSFROM": "555",
+     "JDE_PACK_STATUSTO": "555",
+     "JDE_PACK_ORDERSTATUS": "550",
+     "JDE_PACK_VERSION": "DSI0005",
+     "JDE_PACK_VER_ND3N4216": "DSI0002"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "ship_by": {
+    "ex": [],
+    "pick": "Let the user choose",
+    "accepted": true
+   },
+   "ship_jde": {
+    "ex": [],
+    "v": {
+     "JDE_SHIP_ORDERSTATUS": "560",
+     "JDE_SHIP_CONFIRM_VERSION": "DSI0007"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "rma_types": {
+    "ex": [],
+    "v": {
+     "JDE_RMAORDERTYPE_01": "CO",
+     "JDE_RMAORDERTYPE_02": "C1",
+     "JDE_RMAORDERTYPE_03": "C2",
+     "JDE_RMATYPE_01": "CO"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "rma_jde": {
+    "ex": [],
+    "v": {
+     "JDE_RMA_NXTR": "580",
+     "JDE_VERS_P4205_RMA": "DSI0010"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "rma_loc": {
+    "ex": [],
+    "v": {
+     "LPN_RMA_LOCN": "RETURN"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "whs_listall": {
+    "ex": [],
+    "pick": "Look up a specific one",
+    "accepted": true
+   },
+   "whs_lpn": {
+    "ex": [],
+    "pick": "Choose by order, shipment or load",
+    "accepted": true
+   },
+   "whs_jde": {
+    "ex": [],
+    "v": {
+     "_JDE_WHS_STATUS": "340",
+     "JDE_P4617_Pick_Version": "ZJDE0002",
+     "JDE_P4617_Putaway_Version": "ZJDE0001",
+     "JDE_P4617_Replen_Version": "ZJDE0003"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "wo_unplanned": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "wo_scrap": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "wo_status": {
+    "ex": [],
+    "v": {
+     "JDE_MFG_WC_STATUSMIN": "40",
+     "JDE_MFG_WC_STATUSMAX": "95",
+     "JDE_MFG_WI_STATUSMIN": "40",
+     "JDE_MFG_WT_STATUSMIN": "40",
+     "JDE_MFG_WT_STATUSMAX": "45"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "wo_versions": {
+    "ex": [],
+    "v": {
+     "JDE_MFG_WI_VERSION": "ZJDE0001",
+     "JDE_MFG_WI_REVERSE_VERSION": "ZJDE0001",
+     "JDE_MFG_WC_VERSION": "ZJDE0001",
+     "JDE_MFG_WT_VERSION": "ZJDE0001"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "wo_scrap_reason": {
+    "pick": "Yes",
+    "accepted": true,
+    "ex": []
+   },
+   "kanban_v": {
+    "ex": [],
+    "v": {
+     "JDE_Kanban_Consumption_Version": "ZJDE0001",
+     "JDE_Kanban_Supply_Version": "ZJDE0002"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "fa_prompt": {
+    "ex": [],
+    "pick": "Unit or tag number",
+    "accepted": true
+   },
+   "fa_version": {
+    "ex": [],
+    "v": {
+     "JDE_ND3N1201_VERS": "ZJDE0001"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "print_on": {
+    "ex": [],
+    "pick": "Yes, through the Enterprise Printing Platform",
+    "unsure": false,
+    "touched": true
+   },
+   "print_labels": {
+    "ex": [],
+    "v": {
+     "ITEM_LABEL": "ITEM",
+     "LPN_LABEL": "CIBASE_LPN_LABEL_6X4",
+     "PO_RECEIPT_LABEL": "POLABEL"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "print_default": {
+    "ex": [],
+    "v": {
+     "PRINT_Default_Printer": "1",
+     "PRINT_Default_NumOfPrints": "1"
+    },
+    "accepted": true,
+    "touched": true
+   },
+   "print_ok": {
+    "ex": [],
+    "pick": "Yes",
+    "accepted": true
+   },
+   "print_save": {
+    "ex": [],
+    "pick": "No",
+    "accepted": true
+   },
+   "print_server": {
+    "ex": [],
+    "v": {
+     "EPP_DFLT_SITE": "defaultSite",
+     "EPP_LABEL_FOLDER": "NA",
+     "EPP_DOMAIN": "",
+     "PRINT_Table_Insert_Wait_Time": "1"
+    },
+    "accepted": true,
+    "touched": true
+   }
+  },
+  "step": 21,
+  "created": "2026-12-29T19:07:30.240Z"
+ }
+}

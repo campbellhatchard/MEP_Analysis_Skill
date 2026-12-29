@@ -1,0 +1,6109 @@
+{
+"ALLOW_LOT_MASTER_UPDATE": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "1",
+"desc": "Allow partial - order line split",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "This configuration element determines if lot master update is activated and displayed as a menu option",
+"id": "ALLOW_LOT_MASTER_UPDATE",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"ALLOW_PARTIAL_LINE_SPLIT": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "1",
+"desc": "Allow Partial - Order Line Split",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "This configuration element allows a user to split order line quantites (Default = 1/ON)",
+"id": "ALLOW_PARTIAL_LINE_SPLIT",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"APP_Allow_Zero_Qty_Inquiry": {
+"app": true,
+"cat": "F2 Application Admin Options",
+"default": "N",
+"desc": "Allow Zero Qty Inquiries",
+"env": false,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Allow Zero Qty in Inquiries - (When set to Y (YES), this will show Items with zero quantities in Inquiries - Default is off - N (NO))",
+"id": "APP_Allow_Zero_Qty_Inquiry",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "4"
+},
+"APP_Cost_Formatting": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "#########0.00",
+"desc": "Cost Formatting",
+"env": true,
+"extra": {},
+"help": "Cost Formatting",
+"id": "APP_Cost_Formatting",
+"level": "SystemOnly",
+"opts": [
+[
+"#########0",
+"#########0"
+],
+[
+"#########0.0",
+"#########0.0"
+],
+[
+"#########0.00",
+"#########0.00"
+],
+[
+"#########0.000",
+"#########0.000"
+],
+[
+"#########0.0000",
+"#########0.0000"
+]
+],
+"type": "Dropdown",
+"version": "4"
+},
+"APP_Default_Printing_Setup": {
+"app": false,
+"cat": "PRINTING",
+"default": "N",
+"desc": "Default Printing Setup",
+"env": true,
+"extra": {},
+"help": "Default Printing Method Setup (Default = No Printing) \nEPP Web Service Printing - If using EPP this will enable web service printing in Base Applications\nFD3N920 Table Insert Printing - This method uses the FD3N920 table method and the printing agent, which works for many different printing software.\nOther - This would be a custom method",
+"id": "APP_Default_Printing_Setup",
+"level": "OrganizationalUnit",
+"opts": [
+[
+"No Printing",
+"N"
+],
+[
+"EPP Web Service Printing",
+"W"
+],
+[
+"FD3N920 Table Insert Printing",
+"T"
+],
+[
+"Other",
+"O"
+]
+],
+"type": "Dropdown",
+"version": "3"
+},
+"APP_List_Data_Filtering": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "N",
+"desc": "List Data Filtering",
+"env": false,
+"extra": {},
+"help": "List Data Filtering",
+"id": "APP_List_Data_Filtering",
+"level": "SystemOnly",
+"opts": [
+[
+"Enabled",
+"Y"
+],
+[
+"Disabled",
+"N"
+]
+],
+"type": "Dropdown",
+"version": "12"
+},
+"APP_List_Return_To_Prompt": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Return to Prompt after List Selection",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Return to Prompt after List Selection (Default = 1 (ON))",
+"id": "APP_List_Return_To_Prompt",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"APP_MessageTypeDefault": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "U",
+"desc": "Application Message Type Default",
+"env": false,
+"extra": {},
+"help": "Application Message Type Default (Default = U - UI Message Screen)",
+"id": "APP_MessageTypeDefault",
+"level": "SystemOnly",
+"opts": [
+[
+"UI Message Screen",
+"U"
+],
+[
+"Dialog Message Box",
+"D"
+]
+],
+"type": "Dropdown",
+"version": "2"
+},
+"APP_Price_Formatting": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "#########0.00",
+"desc": "Price Formatting",
+"env": true,
+"extra": {},
+"help": "Price Formatting",
+"id": "APP_Price_Formatting",
+"level": "SystemOnly",
+"opts": [
+[
+"#########0",
+"#########0"
+],
+[
+"#########0.0",
+"#########0.0"
+],
+[
+"#########0.00",
+"#########0.00"
+],
+[
+"#########0.000",
+"#########0.000"
+],
+[
+"#########0.0000",
+"#########0.0000"
+]
+],
+"type": "Dropdown",
+"version": "2"
+},
+"APP_Print_Label_Flag": {
+"app": true,
+"cat": "PRINTING",
+"default": "Y",
+"desc": "APP - Print Label Flag",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "APP - Print Label Flag",
+"id": "APP_Print_Label_Flag",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"APP_Prompt_Search_Options": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "A",
+"desc": "Prompt Search Options",
+"env": false,
+"extra": {},
+"help": "Prompt Search Options - Show Search Icon and Button / Show Search Icon Only / Show Search Button Only (Default - Show Search Icon and Button (A) )",
+"id": "APP_Prompt_Search_Options",
+"level": "SystemOnly",
+"opts": [
+[
+"Show Search Icon and Button",
+"A"
+],
+[
+"Show Search Icon Only",
+"I"
+],
+[
+"Show Search Button Only",
+"B"
+]
+],
+"type": "Dropdown",
+"version": "2"
+},
+"APP_Quantity_Formatting": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "#########0",
+"desc": "Quantity Formatting",
+"env": true,
+"extra": {},
+"help": "Quantity Formatting",
+"id": "APP_Quantity_Formatting",
+"level": "SystemOnly",
+"opts": [
+[
+"#########0",
+"#########0"
+],
+[
+"#########0.0",
+"#########0.0"
+],
+[
+"#########0.00",
+"#########0.00"
+],
+[
+"#########0.000",
+"#########0.000"
+],
+[
+"#########0.0000",
+"#########0.0000"
+]
+],
+"type": "Dropdown",
+"version": "4"
+},
+"APP_RecordCount_Warn_Threshold": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "100",
+"desc": "Large Record Count Warning Threshold",
+"env": false,
+"extra": {},
+"help": "Large Record Count Warning Threshold",
+"id": "APP_RecordCount_Warn_Threshold",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "3"
+},
+"APP_Retain_Values_On_Back": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "Y",
+"desc": "Retain Prompt Values on Back Press",
+"env": false,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "When back is pressed, show previously entered values as the default value. (Default = Y Yes)",
+"id": "APP_Retain_Values_On_Back",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"APP_ReviewTransaction": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "N",
+"desc": "Review Transaction Prior to Processing",
+"env": false,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Review Transaction Prior to Processing (Default = N No)",
+"id": "APP_ReviewTransaction",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"APP_Show_List_Select_Header": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "N",
+"desc": "Show List Select Search Text (example: Select Item)",
+"env": false,
+"extra": {},
+"help": "Show List Select Search Text - Example: Select Item Number",
+"id": "APP_Show_List_Select_Header",
+"level": "SystemOnly",
+"opts": [
+[
+"Enabled",
+"Y"
+],
+[
+"Disabled",
+"N"
+]
+],
+"type": "Dropdown",
+"version": "3"
+},
+"APP_Show_Printing_Success": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "Y",
+"desc": "Show Printing Success",
+"env": false,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Show Printing Success Screen",
+"id": "APP_Show_Printing_Success",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"APP_Show_Record_Count_Warning": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "Y",
+"desc": "Show Large Record Count Warning",
+"env": false,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Show Large Record Count Warning",
+"id": "APP_Show_Record_Count_Warning",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"APP_Show_Transaction_Success": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "Y",
+"desc": "Show Transaction Success",
+"env": false,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Show Transaction Success Screen",
+"id": "APP_Show_Transaction_Success",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"CONFIRM_OVERRIDE_LOCATION": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "1",
+"desc": "Confirm Override Location",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "This configuration element determines whether confirmation is required to override the proposed location",
+"id": "CONFIRM_OVERRIDE_LOCATION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"CONFIRM_OVERRIDE_LOT": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "1",
+"desc": "Confirm Override Lot",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "This configuration element determines whether confirmation is required to override the proposed lot number",
+"id": "CONFIRM_OVERRIDE_LOT",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"EPP_DFLT_SITE": {
+"app": false,
+"cat": "PRINTING",
+"default": "defaultSite",
+"desc": "EPP_DFLT_SITE",
+"env": true,
+"extra": {},
+"help": "EPP default printer site.",
+"id": "EPP_DFLT_SITE",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "1"
+},
+"EPP_DOMAIN": {
+"app": false,
+"cat": "PRINTING",
+"default": "Default Text",
+"desc": "EPP_PASSWORD",
+"env": true,
+"extra": {},
+"help": "EPP Domain",
+"id": "EPP_DOMAIN",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"EPP_LABEL_FOLDER": {
+"app": false,
+"cat": "PRINTING",
+"default": "NA",
+"desc": "EPP Label Folder",
+"env": false,
+"extra": {},
+"help": "EPP Label Folder",
+"id": "EPP_LABEL_FOLDER",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"EPP_PASSWORD": {
+"app": false,
+"cat": "PRINTING",
+"default": "Default Text",
+"desc": "EPP_PASSWORD",
+"env": true,
+"extra": {},
+"help": "EPP_PASSWORD",
+"id": "EPP_PASSWORD",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "1"
+},
+"EPP_USERNAME": {
+"app": false,
+"cat": "PRINTING",
+"default": "Default Text",
+"desc": "EPP_USERNAME",
+"env": true,
+"extra": {},
+"help": "EPP_USERNAME",
+"id": "EPP_USERNAME",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "1"
+},
+"FASTG2_AILogo": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_F2Logo_Light\")",
+"desc": "Advanced Inventory Logo (Default Theme)",
+"env": true,
+"extra": {},
+"help": "Advanced Inventory Logo (Default Theme)\nThis Logo will display on a dark background, so it should be light in color to display correctly.\nThis is the customer logo that displays at the top of all applications.",
+"id": "FASTG2_AILogo",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "RepositorySelector",
+"version": "7"
+},
+"FASTG2_AILogo_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_F2Logo_Dark\")",
+"desc": "Advanced Inventory Logo (Light Theme)",
+"env": true,
+"extra": {},
+"help": "Advanced Inventory Logo (Light Theme)\nThis Logo will display on a light background, so it should be dark in color to display correctly.\nThis is the customer logo that displays at the top of all applications.",
+"id": "FASTG2_AILogo_Lt",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "RepositorySelector",
+"version": "6"
+},
+"FASTG2_AdminOnlyAppSettings": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "Admin Only App Settings",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Admin Only App Settings (Default = 1/ON)",
+"id": "FASTG2_AdminOnlyAppSettings",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"FASTG2_AllowCameraBarcodeScan": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "Allow Barcode Scan by Camera",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Allow Barcode Scanning Using Device Camera (Default = 0 - Off)",
+"id": "FASTG2_AllowCameraBarcodeScan",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "27"
+},
+"FASTG2_AllowUserAppSettings": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Allow User to Modify App Settings",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Allow User to Modify App Settings (Default = 1/ON)",
+"id": "FASTG2_AllowUserAppSettings",
+"level": "User",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"FASTG2_AllowUserLogoffInApp": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Allow User Logoff in App",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Allow User Logoff in App (Default = 1 - ON)",
+"id": "FASTG2_AllowUserLogoffInApp",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_AlwaysReturnInputValue": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "Always Return Input Values",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Always Return Input Values\n\nWhen enabled, on all input templates, if a button or menu is clicked or list row selected, the value in the input prompt will be returned in the Return Value variable. \n\nWhen disabled, the input prompt value will only return in the Return Value variable when enter or next pressed.",
+"id": "FASTG2_AlwaysReturnInputValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "11"
+},
+"FASTG2_AppBackgroundColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#ffffff",
+"desc": "Application Background Color",
+"env": false,
+"extra": {},
+"help": "Application Background Color (Default = #FFFFFF)",
+"id": "FASTG2_AppBackgroundColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_AppDividerLineColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#B2B2B2",
+"desc": "Application Divider Line Color",
+"env": false,
+"extra": {},
+"help": "Application Divider Line Color (Default = \"#b2b2b2\")",
+"id": "FASTG2_AppDividerLineColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_AppDividerLineWidth": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "1",
+"desc": "Application Divider Line Width",
+"env": false,
+"extra": {},
+"help": "Application Divider Line Width (Default = 1)",
+"id": "FASTG2_AppDividerLineWidth",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "14"
+},
+"FASTG2_AppExitToMenu": {
+"app": true,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "Replace Application Exit Icon with Exit to Menu Icon",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Replace Application Exit Icon with Exit to Menu Icon",
+"id": "FASTG2_AppExitToMenu",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "6"
+},
+"FASTG2_AppFontSize": {
+"app": true,
+"cat": "Application Font Sizes",
+"default": "DEFAULT",
+"desc": "Application Font Sizes",
+"env": false,
+"extra": {},
+"help": "Application Font Sizes (Default = DEFAULT)",
+"id": "FASTG2_AppFontSize",
+"level": "User",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "13"
+},
+"FASTG2_AppHelpConfig": {
+"app": true,
+"cat": "F2 Application Admin Options",
+"default": "A",
+"desc": "Application Help Configuration",
+"env": true,
+"extra": {},
+"help": "Application Help Configuration\nDefault = App Defined (A)\nUse Help File (F)\nUse Help Link (L)",
+"id": "FASTG2_AppHelpConfig",
+"level": "OrganizationalUnit",
+"opts": [
+[
+"Use Help File",
+"F"
+],
+[
+"Use Help Link",
+"L"
+],
+[
+"App Defined",
+"A"
+]
+],
+"type": "Dropdown",
+"version": "8"
+},
+"FASTG2_AppHelpFile": {
+"app": true,
+"cat": "F2 Application Admin Options",
+"default": "RepositoryFile(\"ApplicationHelpFile\")",
+"desc": "Application Help File",
+"env": true,
+"extra": {},
+"help": "Application Help File",
+"id": "FASTG2_AppHelpFile",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "RepositorySelector",
+"version": "8"
+},
+"FASTG2_AppHelpLink": {
+"app": true,
+"cat": "F2 Application Admin Options",
+"default": " ",
+"desc": "Application Help Link",
+"env": true,
+"extra": {},
+"help": "Application Help Link (must use https:// for web links)",
+"id": "FASTG2_AppHelpLink",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "8"
+},
+"FASTG2_AppLoadingIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_LoadingIcon\")",
+"desc": "Application Loading Icon",
+"env": false,
+"extra": {},
+"help": "Application Loading Icon (Default = RepositoryFile(\"FASTG2_LoadingIcon\"))",
+"id": "FASTG2_AppLoadingIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "13"
+},
+"FASTG2_AppMessageTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "App Message Text Color",
+"env": false,
+"extra": {},
+"help": "App Message Text Color (Default = \"#292B2C\")",
+"id": "FASTG2_AppMessageTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "14"
+},
+"FASTG2_AppMessageTextColor_Lt": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "App Message Text Color - Light Theme",
+"env": false,
+"extra": {},
+"help": "App Message Text Color - Light Theme (Default = \"#292B2C\")",
+"id": "FASTG2_AppMessageTextColor_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "13"
+},
+"FASTG2_ApplicationTitle": {
+"app": true,
+"cat": "F2 Application Admin Options",
+"default": "APPLICATION TITLE",
+"desc": "Application Title",
+"env": true,
+"extra": {},
+"help": "Application Title",
+"id": "FASTG2_ApplicationTitle",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_AutoOnlineCheck": {
+"app": true,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "Enables Automatic Online Checking",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Enables Automatic Online Checking - Checks connection to the server and updates online/offline status based on frequency defined (Default = 0 OFF) ",
+"id": "FASTG2_AutoOnlineCheck",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "13"
+},
+"FASTG2_BackIconRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".5",
+"desc": "Back Icon Ratio",
+"env": false,
+"extra": {},
+"help": "Back Icon Ratio - (This is the ratio of the Title Section that the Back Icon will size to.  For example if default is .5 that means the Back Icon in the app will take up 50% of the height of the Title Section.)",
+"id": "FASTG2_BackIconRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_ButtonColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#0275D8",
+"desc": "Button Color",
+"env": false,
+"extra": {},
+"help": "Button Color (Default = #0275D8)",
+"id": "FASTG2_ButtonColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_ButtonHeightRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".05",
+"desc": "Button Height Ratio",
+"env": false,
+"extra": {},
+"help": "Button Height Ratio - (This is the ratio of the screen height that the buttons will size to.  For example if default is .05 that means the buttons in the app will take up 5% of the height of the total screen.)",
+"id": "FASTG2_ButtonHeightRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_ButtonJustification": {
+"app": true,
+"cat": "Application Positioning",
+"default": "Span",
+"desc": "Screen Button Justification",
+"env": false,
+"extra": {},
+"help": "On Screen Button Justification (Default = Span)",
+"id": "FASTG2_ButtonJustification",
+"level": "User",
+"opts": [
+[
+"Left",
+"Left"
+],
+[
+"Center",
+"Center"
+],
+[
+"Right",
+"Right"
+],
+[
+"Span (Only in Portrait)",
+"Span"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_ButtonMaxHeight": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "40",
+"desc": "Button Max Height",
+"env": false,
+"extra": {},
+"help": "Button Max Height (Default = 40)",
+"id": "FASTG2_ButtonMaxHeight",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_ButtonMaxWidth": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "250",
+"desc": "Button Max Width",
+"env": false,
+"extra": {},
+"help": "Button Max Width (Default = 250)",
+"id": "FASTG2_ButtonMaxWidth",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_ButtonSpace": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "5",
+"desc": "Button Space",
+"env": false,
+"extra": {},
+"help": "Button Space (Default = 5)",
+"id": "FASTG2_ButtonSpace",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_ButtonTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#ffffff",
+"desc": "Button Text Color",
+"env": false,
+"extra": {},
+"help": "Button Text Color (Default = #ffffff)",
+"id": "FASTG2_ButtonTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_ButtonUserScale": {
+"app": true,
+"cat": "Application Custom Sizes",
+"default": "DEFAULT",
+"desc": "Button Screen Size",
+"env": false,
+"extra": {},
+"help": "Button Screen Size (Default = Default)",
+"id": "FASTG2_ButtonUserScale",
+"level": "User",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_ClickToCopy": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Click to Copy",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Click to Copy (Default = 1 / On) - Click Data Title and Data fields to allow you to select and copy to clipboard.",
+"id": "FASTG2_ClickToCopy",
+"level": "User",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_ClickToCopyIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_DuplicateIcon_100_1F303C\")",
+"desc": "Click to Copy Icon",
+"env": false,
+"extra": {},
+"help": "Click to Copy Icon (Default = RepositoryFile(\"FASTG2_DuplicateIcon_100_1F303C\"))",
+"id": "FASTG2_ClickToCopyIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_ConfirmOnExit": {
+"app": true,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Confirmation on Exit",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Confirm on Exit (Default = 1 ON)",
+"id": "FASTG2_ConfirmOnExit",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "24"
+},
+"FASTG2_CustomIcon_WA": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "Custom Icons (Workaround) - Only enable if seeing a Red X on custom icons.",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Custom Icons (Workaround) - Only enable if seeing a Red X on custom icons.",
+"id": "FASTG2_CustomIcon_WA",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "6"
+},
+"FASTG2_DataHeightRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".035",
+"desc": "Data Height Ratio",
+"env": false,
+"extra": {},
+"help": "Data Height Ratio - (This is the ratio of the screen height that the Data will size to.  For example if default is .035 that means the data in the app will take up 3.5% of the height of the total screen.)",
+"id": "FASTG2_DataHeightRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_DataTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "Data Text Color",
+"env": false,
+"extra": {},
+"help": "Data Text Color (Default = #292B2C)",
+"id": "FASTG2_DataTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_DataTitleHeightRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".03",
+"desc": "Data Title Height Ratio",
+"env": false,
+"extra": {},
+"help": "Data Title Height Ratio - (This is the ratio of the screen height that the Data Titles will size to.  For example if default is .03 that means the data titles in the app will take up 3% of the height of the total screen.)",
+"id": "FASTG2_DataTitleHeightRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_DataTitleSpace": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "1",
+"desc": "Data Title Space",
+"env": false,
+"extra": {},
+"help": "Data Title Space (Default = 1)",
+"id": "FASTG2_DataTitleSpace",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_DataTitleTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#00A9CC",
+"desc": "Data Title Text Color",
+"env": false,
+"extra": {},
+"help": "Data Title Text Color (Default = #00A9CC)",
+"id": "FASTG2_DataTitleTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_DataTitleUserScale": {
+"app": true,
+"cat": "Application Custom Sizes",
+"default": "DEFAULT",
+"desc": "Data Title Screen Size",
+"env": false,
+"extra": {},
+"help": "Data Title Screen Size (Default = Default)",
+"id": "FASTG2_DataTitleUserScale",
+"level": "User",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_DataUserScale": {
+"app": true,
+"cat": "Application Custom Sizes",
+"default": "DEFAULT",
+"desc": "Data Screen Size",
+"env": false,
+"extra": {},
+"help": "Data Screen Size (Default = Default)",
+"id": "FASTG2_DataUserScale",
+"level": "User",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_DebuggingDetail": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "2",
+"desc": "Debugging Detail",
+"env": true,
+"extra": {},
+"help": "Template Debugging Detail Level",
+"id": "FASTG2_DebuggingDetail",
+"level": "User",
+"opts": [
+[
+"Return Values and Performance Info",
+"1"
+],
+[
+"Return Values Only",
+"2"
+]
+],
+"type": "Dropdown",
+"version": "11"
+},
+"FASTG2_DefaultFontSize_Android": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "14",
+"desc": "Deault Font Size - Android",
+"env": false,
+"extra": {},
+"help": "Default Font Size - Android (Default = 14)",
+"id": "FASTG2_DefaultFontSize_Android",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_DefaultFontSize_HTML5": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "14",
+"desc": "Default Font Size - HTML5",
+"env": false,
+"extra": {},
+"help": "Default Font Size - HTML5 (Default = 14)",
+"id": "FASTG2_DefaultFontSize_HTML5",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_DefaultFontSize_Windows": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "12",
+"desc": "Default Font Size - Windows",
+"env": false,
+"extra": {},
+"help": "Default Font Size - Windows (Default = 12)",
+"id": "FASTG2_DefaultFontSize_Windows",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_DefaultFontSize_iOS": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "14",
+"desc": "Default Font Size - iOS",
+"env": false,
+"extra": {},
+"help": "Default Font Size - iOS (Default = 14)",
+"id": "FASTG2_DefaultFontSize_iOS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_DeviceMoveScreenBtns": {
+"app": true,
+"cat": "Application Positioning",
+"default": "Off",
+"desc": "Move Screen Buttons Based on Device Config",
+"env": false,
+"extra": {
+"offvalue": "\"Off\"",
+"onvalue": "\"On\""
+},
+"help": "Move Screen Buttons up Based on Device Configuration - Such as navigation bars or rounded screen corners (Default = Off)",
+"id": "FASTG2_DeviceMoveScreenBtns",
+"level": "User",
+"opts": [],
+"type": "Switch",
+"version": "4"
+},
+"FASTG2_DeviceMoveScreenBtnsRat": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".05",
+"desc": "Screen Ratio to Move Screen Btns when Configured",
+"env": false,
+"extra": {},
+"help": "Screen Ratio to Move Buttons when Device Move Screen Buttons User Option is ON (Default = .05 5%)",
+"id": "FASTG2_DeviceMoveScreenBtnsRat",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"FASTG2_DispMsgImageHeightRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".1",
+"desc": "Display Message Image Ratio",
+"env": false,
+"extra": {},
+"help": "Display Message Image Ratio (Default = .1)",
+"id": "FASTG2_DispMsgImageHeightRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "16"
+},
+"FASTG2_ExitIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_ExitIcon_150_B3F0FE\")",
+"desc": "Exit Icon (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Exit Icon (Default = RepositoryFile(\"FASTG2_ExitIcon_150_B3F0FE\")) - (Default Theme)",
+"id": "FASTG2_ExitIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_ExitIcon_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_Exit_150_1F303C\")",
+"desc": "Exit Icon (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Exit Icon (Light Theme)",
+"id": "FASTG2_ExitIcon_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_ExitToMenuIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_ExitToMenu_150_B3F0FE\")",
+"desc": "Exit to Menu Icon (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Exit to Menu Icon (Default = RepositoryFile(\"FASTG2_ExitToMenu_150_B3F0FE\")) (Default Theme)",
+"id": "FASTG2_ExitToMenuIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "6"
+},
+"FASTG2_ExitToMenuIcon_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_ExitToMenu_150_1F303C\")",
+"desc": "Exit to Menu Icon (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Exit To Menu Icon Lt (Default = RepositoryFile(\"FASTG2_ExitToMenu_150_1F303C\")) (Light Theme)",
+"id": "FASTG2_ExitToMenuIcon_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "6"
+},
+"FASTG2_FilterClearIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_FilterClearIcon_50_E25151\")",
+"desc": "Filter Clear Icon",
+"env": false,
+"extra": {},
+"help": "Filter Clear Icon (Default = RepositoryFile(\"FASTG2_FilterClearIcon_50_E25151\"))",
+"id": "FASTG2_FilterClearIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_FilterIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_FilterIcon_50_202223\")",
+"desc": "Filter Icon",
+"env": false,
+"extra": {},
+"help": "Filter Icon (Default = RepositoryFile(\"FASTG2_FilterIcon_50_202223\"))",
+"id": "FASTG2_FilterIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_FontSizeDefaultValue": {
+"app": false,
+"cat": "Application Font Sizes",
+"default": "0",
+"desc": "Font Size Default Value",
+"env": false,
+"extra": {},
+"help": "Font Size Default Value (Default = 0)",
+"id": "FASTG2_FontSizeDefaultValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_FontSizeLargeValue": {
+"app": false,
+"cat": "Application Font Sizes",
+"default": "2",
+"desc": "Font Size Large Value",
+"env": false,
+"extra": {},
+"help": "Font Size Large Value (Default = 2)",
+"id": "FASTG2_FontSizeLargeValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_FontSizeLargestValue": {
+"app": false,
+"cat": "Application Font Sizes",
+"default": "4",
+"desc": "Font Size Largest Value",
+"env": false,
+"extra": {},
+"help": "Font Size Largest Value (Default = 4)",
+"id": "FASTG2_FontSizeLargestValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_FontSizeSmallValue": {
+"app": false,
+"cat": "Application Font Sizes",
+"default": "-2",
+"desc": "Font Size Small Value",
+"env": false,
+"extra": {},
+"help": "Font Size Small Value (Default = -2)",
+"id": "FASTG2_FontSizeSmallValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_FontSizeSmallestValue": {
+"app": false,
+"cat": "Application Font Sizes",
+"default": "-4",
+"desc": "Font Size Smallest Value",
+"env": false,
+"extra": {},
+"help": "Font Size Smallest Value (Default = -4)",
+"id": "FASTG2_FontSizeSmallestValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_FunctionKeyNav": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Function Key Navigation",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Function Key Navigation (Default = 1 On)\n",
+"id": "FASTG2_FunctionKeyNav",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_HeaderJustification": {
+"app": true,
+"cat": "Application Positioning",
+"default": "Left",
+"desc": "Header Justification",
+"env": false,
+"extra": {},
+"help": "Header Justification (Default = Left)",
+"id": "FASTG2_HeaderJustification",
+"level": "User",
+"opts": [
+[
+"Left",
+"Left"
+],
+[
+"Center",
+"Center"
+],
+[
+"Right",
+"Right"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_HeaderLabelHeightRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".05",
+"desc": "Header Labels Height Ratio",
+"env": false,
+"extra": {},
+"help": "Header Label Height Ratio - (This is the ratio of the screen height that the Header Labels will size to.  For example if default is .05 that means the header labels in the app will take up 5% of the height of the total screen.)",
+"id": "FASTG2_HeaderLabelHeightRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_HeaderTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "Header Text Color",
+"env": false,
+"extra": {},
+"help": "Header Text Color (Default = #292B2C)",
+"id": "FASTG2_HeaderTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_HeaderUserScale": {
+"app": true,
+"cat": "Application Custom Sizes",
+"default": "DEFAULT",
+"desc": "Header Screen Size",
+"env": false,
+"extra": {},
+"help": "Header Screen Size (Default = Default)",
+"id": "FASTG2_HeaderUserScale",
+"level": "User",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_HelpIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_HelpIcon_150_1F303C\")",
+"desc": "Help Icon",
+"env": false,
+"extra": {},
+"help": "Help Icon (Default = RepositoryFile(\"FASTG2_HelpIcon_150_1F303C\"))",
+"id": "FASTG2_HelpIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_HelpIconDisabled": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_HelpIcon_150_E5E5E5\")",
+"desc": "Help Icon - Disabled",
+"env": false,
+"extra": {},
+"help": "Help Icon - Disabled (Default = \"RepositoryFile(\"FASTG2_HelpIcon_150_E5E5E5\"))",
+"id": "FASTG2_HelpIconDisabled",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_InfoLabel_DataLength_L": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "150",
+"desc": "Info Label - Data Text Length - Landscape",
+"env": false,
+"extra": {},
+"help": "Info Label - Data Text Length - Landscape",
+"id": "FASTG2_InfoLabel_DataLength_L",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_InfoLabel_DataLength_P": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "80",
+"desc": "Info Label - Data Text Length - Portrait",
+"env": false,
+"extra": {},
+"help": "Info Label - Data Text Length - Portrait",
+"id": "FASTG2_InfoLabel_DataLength_P",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_InfoSplit_DataLength_L": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "60",
+"desc": "Info Split Label - Data Text Length - Landscape",
+"env": false,
+"extra": {},
+"help": "Info Split Label - Data Text Length - Landscape",
+"id": "FASTG2_InfoSplit_DataLength_L",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_InfoSplit_DataLength_P": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "25",
+"desc": "Info Split Label - Data Text Length - Portrait",
+"env": false,
+"extra": {},
+"help": "Info Split Label - Data Text Length - Portrait",
+"id": "FASTG2_InfoSplit_DataLength_P",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_InfoSplit_TitleLength_L": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "60",
+"desc": "Info Split Label - Title Text Length - Landscape",
+"env": false,
+"extra": {},
+"help": "Info Split Label - Title Text Length - Landscape",
+"id": "FASTG2_InfoSplit_TitleLength_L",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_InfoSplit_TitleLength_P": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "25",
+"desc": "Info Split Label - Title Text Length - Portrait",
+"env": false,
+"extra": {},
+"help": "Info Split Label - Title Text Length - Portrait",
+"id": "FASTG2_InfoSplit_TitleLength_P",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_ListBodyTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "List Body Text Color",
+"env": false,
+"extra": {},
+"help": "List Body Text Color (Default = #292B2C)",
+"id": "FASTG2_ListBodyTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_ListSpacing": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "6",
+"desc": "List Data Spacing",
+"env": false,
+"extra": {},
+"help": "List Data Row Spacing (Default = 6)",
+"id": "FASTG2_ListSpacing",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "14"
+},
+"FASTG2_ListTopTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "List Top Text Color",
+"env": false,
+"extra": {},
+"help": "List Top Text Color (Default = #292B2C)",
+"id": "FASTG2_ListTopTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_LoadingBackgroundColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#253746",
+"desc": "Loading Background Color",
+"env": false,
+"extra": {},
+"help": "Loading Background Color (Default = \"#253746\")",
+"id": "FASTG2_LoadingBackgroundColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "14"
+},
+"FASTG2_Logo": {
+"app": false,
+"cat": "F2 Application Logo",
+"default": "RepositoryFile(\"FASTG2_F2Logo_Light\")",
+"desc": "Customer Logo (Default Theme)",
+"env": true,
+"extra": {},
+"help": "Customer Logo (Default Theme)\nThis Logo will display on a dark background, so it should be light in color to display correctly.\nThis is the customer logo that displays at the top of all applications.",
+"id": "FASTG2_Logo",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_LogoSecMenuCloseIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_MenuClose_100_White\")",
+"desc": "Logo Menu Close Icon (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Menu Close Icon (Default = RepositoryFile(\"FASTG2_MenuClose_100_White\")) - (Default Theme)",
+"id": "FASTG2_LogoSecMenuCloseIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_LogoSecMenuCloseIcon_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_MenuClose_100_1F303C\")",
+"desc": "Logo Menu Close Icon (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Menu Close Icon (Light Theme)",
+"id": "FASTG2_LogoSecMenuCloseIcon_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_LogoSecMenuIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_Menu_100_White\")",
+"desc": "Logo Section Menu Icon (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Menu Icon (Default = RepositoryFile(\"FASTG2_Menu_100_White\")) - (Default Theme)",
+"id": "FASTG2_LogoSecMenuIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_LogoSecMenuIcon_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_Menu_100_1F303C\")",
+"desc": "Menu Icon (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Menu Icon (Light Theme)",
+"id": "FASTG2_LogoSecMenuIcon_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_LogoSecMenuNotIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_MenuNotification_100_White\")",
+"desc": "Menu Notification Icon (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Menu with Notification Icon (Default = RepositoryFile(\"FASTG2_MenuNotification_100_White\"))- (Default Theme)",
+"id": "FASTG2_LogoSecMenuNotIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_LogoSecMenuNotIcon_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_MenuNotification_100_1F303C\")",
+"desc": "Menu Notification Icon (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Menu with Notification Icon (Light Theme)",
+"id": "FASTG2_LogoSecMenuNotIcon_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_LogoSectionBackColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#253746",
+"desc": "Logo Section Background Color (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Logo Section Background Color (Default: #253746) - (Default Theme)",
+"id": "FASTG2_LogoSectionBackColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_LogoSectionBackColor_Lt": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#FFFFFF",
+"desc": "Logo Section Background Color (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Logo Section Background Color (Light Theme)",
+"id": "FASTG2_LogoSectionBackColor_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_Logo_Lt": {
+"app": false,
+"cat": "F2 Application Logo",
+"default": "RepositoryFile(\"FASTG2_F2Logo_Dark\")",
+"desc": "Customer Logo (Light Theme)",
+"env": true,
+"extra": {},
+"help": "Customer Logo (Light Theme)\nThis Logo will display on a light background, so it should be dark in color to display correctly.\nThis is the customer logo that displays at the top of all applications.",
+"id": "FASTG2_Logo_Lt",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_MenuBackColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#ffffff",
+"desc": "Menu Back Color",
+"env": false,
+"extra": {},
+"help": "Menu Back Color (Default = #FFFFFF)",
+"id": "FASTG2_MenuBackColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_MenuIconRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".5",
+"desc": "Menu Icon Ratio",
+"env": false,
+"extra": {},
+"help": "Menu Icon Ratio - (This is the ratio of the Menu Option that the Menu Icon will size to.  For example if default is .5 that means the Menu Icon in the app will take up 50% of the height of the Menu Option.)",
+"id": "FASTG2_MenuIconRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_MenuOptionDefaultIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_ObjectIcon_50_202223\")",
+"desc": "Menu Option Default Icon",
+"env": false,
+"extra": {},
+"help": "Menu Option Default Icon (Default = RepositoryFile(\"FASTG2_ObjectIcon_50_202223\"))",
+"id": "FASTG2_MenuOptionDefaultIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_MenuOptionHeightRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".065",
+"desc": "Menu Option Height Ratio",
+"env": false,
+"extra": {},
+"help": "Menu Option Height Ratio - (This is the ratio of the screen height that the Menu Options will size to.  For example if default is .065 that means the Menu Options in the app will take up 6.5% of the height of the total screen.)",
+"id": "FASTG2_MenuOptionHeightRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_MenuSectionBackColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#B3F0FE",
+"desc": "Menu Section Background Color",
+"env": false,
+"extra": {},
+"help": "Menu Section Background Color (Default = #B3FOFE)\n",
+"id": "FASTG2_MenuSectionBackColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_MenuSectionDefaultIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_CheckListIcon_50_202223\")",
+"desc": "Menu Section Default Icon",
+"env": false,
+"extra": {},
+"help": "Menu Section Default Icon (Default = RepositoryFile(\"FASTG2_CheckListIcon_50_202223\"))",
+"id": "FASTG2_MenuSectionDefaultIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_MenuSysSpanIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_SpanIcon_150_White\")",
+"desc": "Menu System Span Icon - Portrait (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Menu System Span Icon - Portrait Only (Default = RepositoryFile(\"FASTG2_SpanIcon_150_White\")) - (Default Theme)",
+"id": "FASTG2_MenuSysSpanIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_MenuSysSpanIcon_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_SpanIcon_150_1F303C\")",
+"desc": "Menu System Span Icon - Portrait (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Menu System Span Icon - Portrait (Light Theme)",
+"id": "FASTG2_MenuSysSpanIcon_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_MenuSysSplitIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_SplitIcon_150_White\")",
+"desc": "Menu System Split Icon - Portrait (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Menu System Split Icon - Portrait Only (Default = RepositoryFile(\"FASTG2_SplitIcon_150_White\")) - (Default Theme)",
+"id": "FASTG2_MenuSysSplitIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_MenuSysSplitIcon_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_SplitIcon_150_1F303C\")",
+"desc": "Menu System Split Icon - Portrait (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Menu System Split Icon - Portrait (Light Theme)",
+"id": "FASTG2_MenuSysSplitIcon_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_MenuTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "Menu Text Color",
+"env": false,
+"extra": {},
+"help": "Menu Text Color (Default = \"#292B2C\")\n",
+"id": "FASTG2_MenuTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_MenuTitleDefaultIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_ListIcon_50_202223\")",
+"desc": "Menu Title Default Icon",
+"env": false,
+"extra": {},
+"help": "Menu Title Default Icon (Default = RepositoryFile(\"FASTG2_ListIcon_50_202223\"))\"\n",
+"id": "FASTG2_MenuTitleDefaultIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_MenuUserScale": {
+"app": true,
+"cat": "Application Custom Sizes",
+"default": "DEFAULT",
+"desc": "Menu Screen Size",
+"env": false,
+"extra": {},
+"help": "Menu Screen Size (Default = Default)",
+"id": "FASTG2_MenuUserScale",
+"level": "User",
+"opts": [
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_MessageIcon_Error": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_MsgIcon_ERROR\")",
+"desc": "Message Icon - Error",
+"env": false,
+"extra": {},
+"help": "Message Icon - Error (Default = RepositoryFile(\"FASTG2_MsgIcon_ERROR\"))",
+"id": "FASTG2_MessageIcon_Error",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "9"
+},
+"FASTG2_MessageIcon_Info": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_MsgIcon_INFO\")",
+"desc": "Message Icon - Info",
+"env": false,
+"extra": {},
+"help": "Message Icon - Info (Default = RepositoryFile(\"FASTG2_MsgIcon_INFO\"))",
+"id": "FASTG2_MessageIcon_Info",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "9"
+},
+"FASTG2_MessageIcon_Success": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_MsgIcon_SUCCESS\")",
+"desc": "Message Icon - Success",
+"env": false,
+"extra": {},
+"help": "Message Icon - Success (Default = RepositoryFile(\"FASTG2_MsgIcon_SUCCESS\"))",
+"id": "FASTG2_MessageIcon_Success",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "9"
+},
+"FASTG2_ModalBorderColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#EFAD2B",
+"desc": "App Modal Border Color",
+"env": false,
+"extra": {},
+"help": "App Modal Border Color",
+"id": "FASTG2_ModalBorderColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_NextIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_RightArrow_50_1F303C\")",
+"desc": "Next Icon",
+"env": false,
+"extra": {},
+"help": "Next Icon (Default = RepositoryFile(\"FASTG2_RightArrow_50_1F303C\"))",
+"id": "FASTG2_NextIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_NextIconRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".5",
+"desc": "Next Icon Ratio",
+"env": false,
+"extra": {},
+"help": "Next Icon Ratio - (This is the ratio of the prompt that the Next Icon will size to.  For example if default is .5 that means the Next Icon in the app will take up 50% of the height of the prompt.)",
+"id": "FASTG2_NextIconRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_NotificationSound": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "Notification Sound",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Notification Sound (Default = 0 Off)",
+"id": "FASTG2_NotificationSound",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_OfflineAttemptReconnect": {
+"app": true,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "If Offline Attempt Reconnect",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "If Offline - Attempt to Reconnect (Default = 1 ON)",
+"id": "FASTG2_OfflineAttemptReconnect",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_OnlineCheckFrequency": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "120",
+"desc": "Online Check Frequency (Seconds)",
+"env": false,
+"extra": {},
+"help": "Frequency to Check Online Status - Seconds (Default = 120)",
+"id": "FASTG2_OnlineCheckFrequency",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "14"
+},
+"FASTG2_PresetScreenSizes": {
+"app": true,
+"cat": "Application Preset Sizes",
+"default": "R",
+"desc": "Preset Screen Sizes",
+"env": false,
+"extra": {},
+"help": "Preset Screen Sizes (Default = Suggested)",
+"id": "FASTG2_PresetScreenSizes",
+"level": "User",
+"opts": [
+[
+"Custom",
+"C"
+],
+[
+"Larger",
+"L2"
+],
+[
+"Large",
+"L1"
+],
+[
+"Small",
+"S"
+],
+[
+"Suggested",
+"R"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_PrimaryTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "Primary Text Color",
+"env": false,
+"extra": {},
+"help": "Primary Text Color (Default = #292B2C)",
+"id": "FASTG2_PrimaryTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_PromptHeightRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".05",
+"desc": "Prompt Height Ratio",
+"env": false,
+"extra": {},
+"help": "Prompt Height Ratio - (This is the ratio of the screen height that prompt will size to.  For example if default is .05 that means the prompt in the app will take up 5% of the height of the total screen.)",
+"id": "FASTG2_PromptHeightRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_PromptHintTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#b2b2b2",
+"desc": "Prompt Hint Text Color",
+"env": false,
+"extra": {},
+"help": "Prompt Hint Text Color (Default = #b2b2b2)",
+"id": "FASTG2_PromptHintTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "3"
+},
+"FASTG2_PromptJustification": {
+"app": true,
+"cat": "Application Positioning",
+"default": "Center",
+"desc": "Prompt Justification",
+"env": false,
+"extra": {},
+"help": "Prompt Justification (Default = Center)",
+"id": "FASTG2_PromptJustification",
+"level": "User",
+"opts": [
+[
+"Left",
+"Left"
+],
+[
+"Center",
+"Center"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_PromptMaxHeight": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "40",
+"desc": "Prompt Max Height",
+"env": false,
+"extra": {},
+"help": "Prompt Max Height (Default = 40)",
+"id": "FASTG2_PromptMaxHeight",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_PromptMaxWidth": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "450",
+"desc": "Prompt Max Width",
+"env": false,
+"extra": {},
+"help": "Prompt Max Width (Default = 450)",
+"id": "FASTG2_PromptMaxWidth",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_PromptTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "Prompt Text Color",
+"env": false,
+"extra": {},
+"help": "Prompt Text Color (Default = #292B2C)",
+"id": "FASTG2_PromptTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_PromptTitleHeightRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".05",
+"desc": "Prompt Title Height Ratio",
+"env": false,
+"extra": {},
+"help": "Prompt Title Height Ratio - (This is the ratio of the screen height that the Prompt Title will size to.  For example if default is .05 that means the prompt titles in the app will take up 5% of the height of the total screen.)",
+"id": "FASTG2_PromptTitleHeightRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_PromptTitleTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "Prompt Title Text Color",
+"env": false,
+"extra": {},
+"help": "Prompt Title Text Color (Default = #292B2C)",
+"id": "FASTG2_PromptTitleTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_PromptTitleUserScale": {
+"app": true,
+"cat": "Application Custom Sizes",
+"default": "DEFAULT",
+"desc": "Prompt Title Screen Size",
+"env": false,
+"extra": {},
+"help": "Prompt Title Screen Size (Default = Default)",
+"id": "FASTG2_PromptTitleUserScale",
+"level": "User",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_PromptUserScale": {
+"app": true,
+"cat": "Application Custom Sizes",
+"default": "DEFAULT",
+"desc": "Prompt Screen Size",
+"env": false,
+"extra": {},
+"help": "Prompt Screen Size (Default = Default)",
+"id": "FASTG2_PromptUserScale",
+"level": "User",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_ScaleDefaultValue": {
+"app": false,
+"cat": "Application Custom Sizes",
+"default": "1",
+"desc": "Sale Default Value",
+"env": false,
+"extra": {},
+"help": "Scale Default Value (Default = 1)",
+"id": "FASTG2_ScaleDefaultValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_ScaleLargeValue": {
+"app": false,
+"cat": "Application Custom Sizes",
+"default": "1.5",
+"desc": "Scale Large Value",
+"env": false,
+"extra": {},
+"help": "Scale Large Value (Default = 1.5)",
+"id": "FASTG2_ScaleLargeValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_ScaleLargestValue": {
+"app": false,
+"cat": "Application Custom Sizes",
+"default": "2",
+"desc": "Scale Largest Value",
+"env": false,
+"extra": {},
+"help": "Scale Largest Value (Default = 2)",
+"id": "FASTG2_ScaleLargestValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_ScaleSmallValue": {
+"app": false,
+"cat": "Application Custom Sizes",
+"default": ".8",
+"desc": "Scale Small Value",
+"env": false,
+"extra": {},
+"help": "Scale Small Value (Default = .8)",
+"id": "FASTG2_ScaleSmallValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_ScaleSmallestValue": {
+"app": false,
+"cat": "Application Custom Sizes",
+"default": ".5",
+"desc": "Scale Smallest Value",
+"env": false,
+"extra": {},
+"help": "Scale Smallest Value (Default = .5)",
+"id": "FASTG2_ScaleSmallestValue",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_SearchIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_SearchIcon_100_1F303C\")",
+"desc": "Search Icon",
+"env": false,
+"extra": {},
+"help": "Search Icon (Default = RepositoryFile(\"FASTG2_SearchIcon_100_1F303C\"))",
+"id": "FASTG2_SearchIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_SearchIconRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".7",
+"desc": "Search Icon Ratio",
+"env": false,
+"extra": {},
+"help": "Search Icon Ratio - (This is the ratio of the prompt that the Search Icon will size to.  For example if default is .7 that means the Search Icon in the app will take up 70% of the height of the prompt.)",
+"id": "FASTG2_SearchIconRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_ShowAppTitleOnLoad": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Show App Title on Loading",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Show Application Title on Loading (Default = 1 ON)",
+"id": "FASTG2_ShowAppTitleOnLoad",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "13"
+},
+"FASTG2_ShowDataListRecordCount": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "Show Data List Record Count",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Displays a count of the number of records above a data list. (Default = 1 On)",
+"id": "FASTG2_ShowDataListRecordCount",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "6"
+},
+"FASTG2_ShowMenuTitleDesc": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Show Menu Title Description if Available",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Show Menu Title Descriptions if Available (Default = 1 ON)",
+"id": "FASTG2_ShowMenuTitleDesc",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_SideMenuBackColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#253746",
+"desc": "Side Menu Background Color (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Side Menu Back Color (Default = #253746) - (Default Theme)",
+"id": "FASTG2_SideMenuBackColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_SideMenuBackColor_Lt": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#253746",
+"desc": "Side Menu Background Color (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Side Menu Background Color (Light Theme)",
+"id": "FASTG2_SideMenuBackColor_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_SideMenuCancelIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_CloseIcon_150_E5E5E5\")",
+"desc": "Side Menu Default Cancel Icon",
+"env": false,
+"extra": {},
+"help": "Menu Cancel Icon (Default = RepositoryFile(\"FASTG2_CloseIcon_150_E5E5E5\"))",
+"id": "FASTG2_SideMenuCancelIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_SideMenuDefaultIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_Dot_50_E5E5E5\")",
+"desc": "Side Menu Default Icon",
+"env": false,
+"extra": {},
+"help": "Menu Default Icon (Default = RepositoryFile(\"FASTG2_Dot_50_E5E5E5\"))",
+"id": "FASTG2_SideMenuDefaultIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_SideMenuExitIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_Exit_150_E5E5E5\")",
+"desc": "Side Menu Deault Exit Icon",
+"env": false,
+"extra": {},
+"help": "Menu Exit Icon (Default = RepositoryFile(\"FASTG2_ExitIcon_150_E5E5E5\"))",
+"id": "FASTG2_SideMenuExitIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_SideMenuExitToMenuIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_ExitToMenu_150_E5E5E5\")",
+"desc": "Side Menu - Exit to Menu Icon",
+"env": false,
+"extra": {},
+"help": "Side Menu - Exit to Menu Icon (Default = RepositoryFile(\"FASTG2_ExitToMenu_150_E5E5E5\"))",
+"id": "FASTG2_SideMenuExitToMenuIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "6"
+},
+"FASTG2_SideMenuIconRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".5",
+"desc": "Side Menu Icon Ratio",
+"env": false,
+"extra": {},
+"help": "Side Menu Icon Ratio - (This is the ratio of the Side Menu Option that the Side Menu Icon will size to.  For example if default is .5 that means the Side Menu Icon in the app will take up 50% of the height of the Menu Option.)",
+"id": "FASTG2_SideMenuIconRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "26"
+},
+"FASTG2_SideMenuTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#e5e5e5",
+"desc": "Side Menu Text Color (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Menu Text Color (Default = #E5E5E5) - (Default Theme)",
+"id": "FASTG2_SideMenuTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_SideMenuTextColor_Lt": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#E5E5E5",
+"desc": "Side Menu Text Color (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Side Menu Text Color (Light Theme)",
+"id": "FASTG2_SideMenuTextColor_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_SideTopScreenSpace": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "10",
+"desc": "Side and Top Screen Space",
+"env": false,
+"extra": {},
+"help": "Side and Top Screen Space (Default = 10)",
+"id": "FASTG2_SideTopScreenSpace",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "26"
+},
+"FASTG2_SolutionType": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "AI",
+"desc": "Solution Type (AI / MEP)",
+"env": false,
+"extra": {},
+"help": "Solution Type (AI / MEP)",
+"id": "FASTG2_SolutionType",
+"level": "SystemOnly",
+"opts": [
+[
+"Adv Inventory",
+"AI"
+],
+[
+"MEP",
+"MEP"
+]
+],
+"type": "Dropdown",
+"version": "15"
+},
+"FASTG2_StoreSignatureLocal": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "Store Signature Locally",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Store Signature Locally (0  = Off / 1 = On)",
+"id": "FASTG2_StoreSignatureLocal",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_SuggestButtonScale": {
+"app": false,
+"cat": "F2 Suggested Preset Screen Settings",
+"default": "LARGE",
+"desc": "Suggested Button Scale",
+"env": false,
+"extra": {},
+"help": "Suggested Button Scale",
+"id": "FASTG2_SuggestButtonScale",
+"level": "SystemOnly",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_SuggestDataScale": {
+"app": false,
+"cat": "F2 Suggested Preset Screen Settings",
+"default": "LARGE",
+"desc": "Suggested Data Scale",
+"env": false,
+"extra": {},
+"help": "Suggested Data Scale",
+"id": "FASTG2_SuggestDataScale",
+"level": "SystemOnly",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_SuggestDataTitleScale": {
+"app": false,
+"cat": "F2 Suggested Preset Screen Settings",
+"default": "DEFAULT",
+"desc": "Suggested Data Title Scale",
+"env": false,
+"extra": {},
+"help": "Suggested Data Title Scale",
+"id": "FASTG2_SuggestDataTitleScale",
+"level": "SystemOnly",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_SuggestHeaderScale": {
+"app": false,
+"cat": "F2 Suggested Preset Screen Settings",
+"default": "DEFAULT",
+"desc": "Suggested Header Scale",
+"env": false,
+"extra": {},
+"help": "Suggested Header Scale",
+"id": "FASTG2_SuggestHeaderScale",
+"level": "SystemOnly",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_SuggestMenuScale": {
+"app": false,
+"cat": "F2 Suggested Preset Screen Settings",
+"default": "DEFAULT",
+"desc": "Suggested Menu Scale",
+"env": false,
+"extra": {},
+"help": "Suggested Menu Scale",
+"id": "FASTG2_SuggestMenuScale",
+"level": "SystemOnly",
+"opts": [
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_SuggestPromptScale": {
+"app": false,
+"cat": "F2 Suggested Preset Screen Settings",
+"default": "LARGE",
+"desc": "Suggested Prompt Scale",
+"env": false,
+"extra": {},
+"help": "Suggested Prompt Scale",
+"id": "FASTG2_SuggestPromptScale",
+"level": "SystemOnly",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_SuggestPromptTitleScale": {
+"app": false,
+"cat": "F2 Suggested Preset Screen Settings",
+"default": "DEFAULT",
+"desc": "Suggested Prompt Title Scale",
+"env": false,
+"extra": {},
+"help": "Suggested Prompt Title Scale",
+"id": "FASTG2_SuggestPromptTitleScale",
+"level": "SystemOnly",
+"opts": [
+[
+"Smallest",
+"SMALLEST"
+],
+[
+"Small",
+"SMALL"
+],
+[
+"Default",
+"DEFAULT"
+],
+[
+"Large",
+"LARGE"
+],
+[
+"Largest",
+"LARGEST"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_SyncSettingsAcrossApps": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Sync User Settings Across Apps",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Sync User Settings Across Apps (Default = 1 ON)",
+"id": "FASTG2_SyncSettingsAcrossApps",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_TemplateDebugging": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "0",
+"desc": "F2 Template Debugging Flag",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "F2 Template Debugging Flag (Default = 0 Off)",
+"id": "FASTG2_TemplateDebugging",
+"level": "User",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_TextScreenScaleRatio": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": ".003",
+"desc": "Text Screen Scale Ratio",
+"env": false,
+"extra": {},
+"help": "Text Screen Scale Ratio (Percentage Default = .003 (.3% of Screen Size Scaling) - (Valid Range .001 - .009)",
+"id": "FASTG2_TextScreenScaleRatio",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"FASTG2_Theme": {
+"app": true,
+"cat": "Application Theme",
+"default": "D",
+"desc": "Application UI Theme",
+"env": false,
+"extra": {},
+"help": "Application UI Theme",
+"id": "FASTG2_Theme",
+"level": "User",
+"opts": [
+[
+"Default",
+"D"
+],
+[
+"Light",
+"L"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_TitleBackIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_LeftArrow_50_White\")",
+"desc": "Title Back Icon (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Title Back Icon (Default = RepositoryFile(\"FASTG2_LeftArrow_50_White\")) - (Default Theme)",
+"id": "FASTG2_TitleBackIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_TitleBackIcon_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_LeftArrow_50_1F303C\")",
+"desc": "Title Back Icon (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Title Back Icon (Light Theme)",
+"id": "FASTG2_TitleBackIcon_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_TitleDataJustification": {
+"app": true,
+"cat": "Application Positioning",
+"default": "Left",
+"desc": "Tile and Data Justification",
+"env": false,
+"extra": {},
+"help": "Title and Data Justification (Default = Left)",
+"id": "FASTG2_TitleDataJustification",
+"level": "User",
+"opts": [
+[
+"Left",
+"Left"
+],
+[
+"Center",
+"Center"
+],
+[
+"Right",
+"Right"
+]
+],
+"type": "Dropdown",
+"version": "26"
+},
+"FASTG2_TitleDataListSpacing": {
+"app": false,
+"cat": "F2 Application UI Sizing",
+"default": "6",
+"desc": "Title and Data List Spacing",
+"env": false,
+"extra": {},
+"help": "Title and Data List Spacing (Default = 6)",
+"id": "FASTG2_TitleDataListSpacing",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "14"
+},
+"FASTG2_TitleSectionBackColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#3A4A57",
+"desc": "Title Section Background Color (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Title Section Background Color (Default: #3A4A57) - (Default Theme)",
+"id": "FASTG2_TitleSectionBackColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_TitleSectionBackColr_Lt": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#f2f2f2",
+"desc": "Title Section Background Color (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Title Section Background Color (Light Theme)",
+"id": "FASTG2_TitleSectionBackColr_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_TitleTextColor": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#B3F0FE",
+"desc": "Title Text Color (Default Theme)",
+"env": false,
+"extra": {},
+"help": "Title Text Color (Default = #B3F0FE) - (Default Theme)",
+"id": "FASTG2_TitleTextColor",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_TitleTextColor_Lt": {
+"app": false,
+"cat": "F2 Application Colors",
+"default": "#292B2C",
+"desc": "Title Text Color (Light Theme)",
+"env": false,
+"extra": {},
+"help": "Title Text Color (Light Theme)",
+"id": "FASTG2_TitleTextColor_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "ColorPicker",
+"version": "26"
+},
+"FASTG2_UseCustomerLogo": {
+"app": false,
+"cat": "F2 Application Logo",
+"default": "0",
+"desc": "Use Customer Defined Logo",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Use Customer Defined Logo (Default = 0 Off)",
+"id": "FASTG2_UseCustomerLogo",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "15"
+},
+"FASTG2_UseListViewForData": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "1",
+"desc": "Use List View for Prompt Title and Data Information",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Use List View for Prompt Title and Data Information (Default = 1 ON - If turned off, other considerations should be considered - talk to your CI consultant for more info)",
+"id": "FASTG2_UseListViewForData",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "26"
+},
+"FASTG2_UserIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_UserIcon_150_B3F0FE\")",
+"desc": "User Icon (Default Theme)",
+"env": false,
+"extra": {},
+"help": "User Icon (Default = RepositoryFile(\"FASTG2_UserIcon_150_B3F0FE\")) - (Default Theme)",
+"id": "FASTG2_UserIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_UserIconOffline": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_UserIconOffline_150_B3F0FE\")",
+"desc": "User Icon - Offline (Default Theme)",
+"env": false,
+"extra": {},
+"help": "User Icon - Offline (Default = RepositoryFile(\"FASTG2_UserIconOffline_150_B3F0FE\")) - (Default Theme)",
+"id": "FASTG2_UserIconOffline",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_UserIconOffline_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_UserOffline_150_1F303C\")",
+"desc": "User Icon - Offline (Light Theme)",
+"env": false,
+"extra": {},
+"help": "User Icon - Offline (Light Theme)",
+"id": "FASTG2_UserIconOffline_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_UserIcon_Lt": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_UserIcon_150_1F303C\")",
+"desc": "User Icon (Light Theme)",
+"env": false,
+"extra": {},
+"help": "User Icon (Light Theme)",
+"id": "FASTG2_UserIcon_Lt",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_UserInfoClose": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_CloseIcon_150_1F303C\")",
+"desc": "User Info Close",
+"env": false,
+"extra": {},
+"help": "User Info Close (Default = RepositoryFile(\"FASTG2_CloseIcon_150_1F303C\"))",
+"id": "FASTG2_UserInfoClose",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_UserInfoIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_UserIcon_150_1F303C\")",
+"desc": "User Info Icon",
+"env": false,
+"extra": {},
+"help": "User Info Icon (Default = RepositoryFile(\"FASTG2_UserIcon_150_1F303C\"))",
+"id": "FASTG2_UserInfoIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_UserInfoIconOffline": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_UserOffline_150_1F303C\")",
+"desc": "User Info Icon - Offline",
+"env": false,
+"extra": {},
+"help": "User Info Icon - Offline (Default = RepositoryFile(\"FASTG2_UserOffline_150_1F303C\"))",
+"id": "FASTG2_UserInfoIconOffline",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_UserInfoLogoutDisabled": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_ExitIcon_150_E5E5E5\")",
+"desc": "User Info Logout - Disabled Icon",
+"env": false,
+"extra": {},
+"help": "User Info Logout - Disabled Icon (Default = \"RepositoryFile(\"FASTG2_ExitIcon_150_E5E5E5\"))",
+"id": "FASTG2_UserInfoLogoutDisabled",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_UserInfoLogoutIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_ExitIcon_150_E25353\")",
+"desc": "User Info Logout Icon",
+"env": false,
+"extra": {},
+"help": "User Info Logout Icon (Default = RepositoryFile(\"FASTG2_ExitIcon_150_E25353\"))",
+"id": "FASTG2_UserInfoLogoutIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FASTG2_UserSettingsDisabled": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_Cog2Icon_150_E5E5E5\")",
+"desc": "User Settings - Disabled Icon",
+"env": false,
+"extra": {},
+"help": "User Settings - Disabled Icon (Default = RepositoryFile(\"FASTG2_Cog2Icon_150_E5E5E5\"))",
+"id": "FASTG2_UserSettingsDisabled",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "2"
+},
+"FASTG2_UserSettingsIcon": {
+"app": false,
+"cat": "F2 Application Icons",
+"default": "RepositoryFile(\"FASTG2_Cog2Icon_150_1F303C\")",
+"desc": "User Settings Icon",
+"env": false,
+"extra": {},
+"help": "User Settings Icon (Default = RepositoryFile(\"FASTG2_Cog2Icon_150_1F303C\"))",
+"id": "FASTG2_UserSettingsIcon",
+"level": "SystemOnly",
+"opts": [],
+"type": "RepositorySelector",
+"version": "26"
+},
+"FA_PROMPT_TYPE": {
+"app": false,
+"cat": "JDE Fixed Assets Configuration",
+"default": "U",
+"desc": "Fixed Assets Prompt Type",
+"env": true,
+"extra": {},
+"help": "Prompt by Asset (A) or by Unit (U)",
+"id": "FA_PROMPT_TYPE",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"ITEM_LABEL": {
+"app": true,
+"cat": "Labels",
+"default": "ITEM",
+"desc": "Item Label Template Name",
+"env": true,
+"extra": {},
+"help": "Item Label Template Name",
+"id": "ITEM_LABEL",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_AB_NUMBER": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "1001",
+"desc": "Default AB Number",
+"env": true,
+"extra": {},
+"help": "Default AB Number",
+"id": "JDE_AB_NUMBER",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_ALLOW_OVER_PICK": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "1",
+"desc": "Allow Over Picking",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Allow Over Picking (Default = 1/ON)",
+"id": "JDE_ALLOW_OVER_PICK",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_Allow_Formatted_Locations": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "1",
+"desc": "JDE - Allow Entering/Scanning Formatted Locations",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Allow Entering/Scanning Formatted Locations in addition to unformatted locations - This will still convert all locations to their unformatted state for function calls (Default = 1/ON)",
+"id": "JDE_Allow_Formatted_Locations",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_BARCODE_PARSE": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "N",
+"desc": "Use 2D Barcode Parsing (Y or N)",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Use 2D Barcode Parsing (Y or N)",
+"id": "JDE_BARCODE_PARSE",
+"level": "User",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_BARCODE_SEP": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "@",
+"desc": "Barcode Separator Character",
+"env": true,
+"extra": {},
+"help": "Barcode Separator Character",
+"id": "JDE_BARCODE_SEP",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_BP_PROCESSING_FLAG": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "F",
+"desc": "JDE Branch Plant Processing Flag",
+"env": true,
+"extra": {},
+"help": "JDE Branch Plant Processing Flag - Allows defaulting Branch Plants from JDE_BRANCH as well as skipping or prompting for Branch Plant values.\n",
+"id": "JDE_BP_PROCESSING_FLAG",
+"level": "SystemOnly",
+"opts": [
+[
+"Do Not Prompt - Default  JDE_BRANCH",
+"D"
+],
+[
+"Only Prompt for From Branch Plant - Default JDE_BRANCH",
+"F"
+],
+[
+"Only Prompt for To Branch Plant - Default JDE_BRANCH",
+"T"
+],
+[
+"Prompt for From and To Branch Plant - Default JDE_BRANCH",
+"B"
+],
+[
+"Only Prompt for To Branch - Allow From Branch Change - Default JDE_BRANCH",
+"C"
+]
+],
+"type": "Dropdown",
+"version": "7"
+},
+"JDE_BRANCH": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "30",
+"desc": "User's Default Branch",
+"env": true,
+"extra": {},
+"help": "",
+"id": "JDE_BRANCH",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_Branch_Type_1": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": " ",
+"desc": "JDE Branch Plant Type Filter - 1",
+"env": true,
+"extra": {},
+"help": "Optional Branch Plant Type Filter - 1 ",
+"id": "JDE_Branch_Type_1",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_CC_PJCCCD": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "1",
+"desc": "JDE_CC_PJCCCD",
+"env": true,
+"extra": {},
+"help": "Additional PJCCCD code to retrieve F4141 records",
+"id": "JDE_CC_PJCCCD",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_CC_RECOUNT": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "Y",
+"desc": "JDE Prompt for Recount on Cycle Count Mismatch",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "JDE Prompt for Recount on Cycle Count Mismatch",
+"id": "JDE_CC_RECOUNT",
+"level": "User",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"JDE_CC_STATUSFROM": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "20",
+"desc": "Status From for Cycle Count",
+"env": true,
+"extra": {},
+"help": "Status From for Cycle Count",
+"id": "JDE_CC_STATUSFROM",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_CC_STATUSTO": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "30",
+"desc": "Status To for Cycle Count",
+"env": true,
+"extra": {},
+"help": "Status To for Cycle Count",
+"id": "JDE_CC_STATUSTO",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_COST_DECIMALS": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "1",
+"desc": "JDE Cost Decimal Divisor",
+"env": true,
+"extra": {},
+"help": "JDE Cost Decimal Divisor (Example 1 = no decimals | 1000 = 3 decimals, etc)",
+"id": "JDE_COST_DECIMALS",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_COST_PROMPT": {
+"app": true,
+"cat": "JDE Inventory Configuration",
+"default": "N",
+"desc": "JDE Cost Prompt",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Prompt For Cost Y/N",
+"id": "JDE_COST_PROMPT",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "5"
+},
+"JDE_DOMAIN": {
+"app": false,
+"cat": "JDE Webservices",
+"default": "Default Text",
+"desc": "JDE DOMAIN",
+"env": false,
+"extra": {},
+"help": "JDE Domain to be used in Webservice URL",
+"id": "JDE_DOMAIN",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_Display_Formatted_Location": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "0",
+"desc": "JDE - Display Formatted Locations",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "This configuration element allows displaying locations in their formatted state when turned on (Default = 0/OFF)",
+"id": "JDE_Display_Formatted_Location",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"JDE_IA_AV_CHK_TYPE": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "H",
+"desc": "JDE Adj Availability Check Type (A=AVAL, H=OH)",
+"env": true,
+"extra": {},
+"help": "JDE IA Availability Check Type (A=Available H=On Hand)",
+"id": "JDE_IA_AV_CHK_TYPE",
+"level": "User",
+"opts": [
+[
+"A = Available",
+"A"
+],
+[
+"H = On Hand",
+"H"
+]
+],
+"type": "Dropdown",
+"version": "5"
+},
+"JDE_II_AV_CHK_TYPE": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "H",
+"desc": "JDE Issue Availability Check Type (A=AVAL, H=OH)",
+"env": true,
+"extra": {},
+"help": "JDE Inventory Issue Availability Check Type (A=Available H=On Hand)",
+"id": "JDE_II_AV_CHK_TYPE",
+"level": "User",
+"opts": [
+[
+"A = Available",
+"A"
+],
+[
+"H = On Hand",
+"H"
+]
+],
+"type": "Dropdown",
+"version": "4"
+},
+"JDE_INQDISPLAY": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "H",
+"desc": "Inquiry Display OH (H) AVAL (A) BOTH (B)",
+"env": true,
+"extra": {},
+"help": "Inquiry Display OH (H) AVAL (A) BOTH (B)",
+"id": "JDE_INQDISPLAY",
+"level": "User",
+"opts": [
+[
+"OH (H)",
+"H"
+],
+[
+"AVAL (A)",
+"A"
+],
+[
+"BOTH (B)",
+"B"
+]
+],
+"type": "Dropdown",
+"version": "2"
+},
+"JDE_INVADJ_NEGATIVE_VERSION": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Inventory Adjustment Negative Version",
+"env": true,
+"extra": {},
+"help": "JDE Inventory Adjustment Negative Version",
+"id": "JDE_INVADJ_NEGATIVE_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_INV_IA_RT": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "42",
+"desc": "IA F0005 RT",
+"env": false,
+"extra": {},
+"help": "F0005 RT ",
+"id": "JDE_INV_IA_RT",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_INV_IA_SY": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "42",
+"desc": "IA F0005 SY",
+"env": false,
+"extra": {},
+"help": "F0005 SY code",
+"id": "JDE_INV_IA_SY",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_INV_ISSUE_VERSION": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Inventory Issue Version",
+"env": true,
+"extra": {},
+"help": "JDE Inventory Issue Version",
+"id": "JDE_INV_ISSUE_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_INV_RECLASS_VERSION": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "DSI0001",
+"desc": "JDE Inventory Reclassification Version",
+"env": true,
+"extra": {},
+"help": "JDE Inventory Reclassification Version",
+"id": "JDE_INV_RECLASS_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_IT_AV_CHK_TYPE": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "A",
+"desc": "JDE Trnsf Availability Check Type (A=AVAL, H=OH)",
+"env": true,
+"extra": {},
+"help": "JDE IT Availability Check Type (A=Available H=On Hand)",
+"id": "JDE_IT_AV_CHK_TYPE",
+"level": "User",
+"opts": [
+[
+"A = Available",
+"A"
+],
+[
+"H = On Hand",
+"H"
+]
+],
+"type": "Dropdown",
+"version": "5"
+},
+"JDE_IT_FROM_BP": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "N",
+"desc": "Inventory Transfer (Prompt for From Branch)",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "",
+"id": "JDE_IT_FROM_BP",
+"level": "User",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"JDE_Kanban_Consumption_Version": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Kanban Consumption Version (Check Out)",
+"env": true,
+"extra": {},
+"help": "JDE Kanban Consumption Version - Check Out (Default=ZJDE0001)",
+"id": "JDE_Kanban_Consumption_Version",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_Kanban_Supply_Version": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "ZJDE0002",
+"desc": "JDE Kanban Version",
+"env": true,
+"extra": {},
+"help": "JDE Kanban Supply Version - Check In (Default = ZJDE0002)",
+"id": "JDE_Kanban_Supply_Version",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_LINE_DECIMALS": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "1000",
+"desc": "JDE Line Decimal Divisor",
+"env": true,
+"extra": {},
+"help": "JDE Line Decimal Divisor (Example 1 = no decimals | 1000 = 3 decimals, etc)",
+"id": "JDE_LINE_DECIMALS",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_MEDIA_MOKEY_DELIMITER": {
+"app": false,
+"cat": "JDE Media Attachments",
+"default": "|",
+"desc": "JDE Media - MOKey Delimiter",
+"env": false,
+"extra": {},
+"help": "JDE Media - MOKey Delimiter",
+"id": "JDE_MEDIA_MOKEY_DELIMITER",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MEDIA_PODTL_OBJ_FORM_ID": {
+"app": false,
+"cat": "JDE Media Attachments",
+"default": "P4310_W4310A",
+"desc": "PO Detail - JDE Media Object Form ID",
+"env": true,
+"extra": {},
+"help": "PO Detail - Form ID for Media Object in JDE",
+"id": "JDE_MEDIA_PODTL_OBJ_FORM_ID",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MEDIA_PODTL_OBJ_FORM_VERS": {
+"app": false,
+"cat": "JDE Media Attachments",
+"default": "ZJDE0001",
+"desc": "PO Detail - Version of the JDE Form in JDE",
+"env": true,
+"extra": {},
+"help": "PO Detail - Version of the form in JDE for Media Object",
+"id": "JDE_MEDIA_PODTL_OBJ_FORM_VERS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MEDIA_PODTL_OBJ_STRUCTURE": {
+"app": false,
+"cat": "JDE Media Attachments",
+"default": "GT4311",
+"desc": "PO Detail - JDE Media Object Structure",
+"env": true,
+"extra": {},
+"help": "PO Detail - F00165 Object Name",
+"id": "JDE_MEDIA_PODTL_OBJ_STRUCTURE",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"JDE_MEDIA_POHDR_OBJ_FORM_ID": {
+"app": false,
+"cat": "JDE Media Attachments",
+"default": "P4310_W4310I",
+"desc": "PO Header - JDE Media Object Form ID",
+"env": true,
+"extra": {},
+"help": "PO Header - Form ID for Media Object in JDE",
+"id": "JDE_MEDIA_POHDR_OBJ_FORM_ID",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_MEDIA_POHDR_OBJ_FORM_VERS": {
+"app": false,
+"cat": "JDE Media Attachments",
+"default": "ZJDE0001",
+"desc": "PO Header - Version of the JDE Form in JDE",
+"env": true,
+"extra": {},
+"help": "PO Header - Version of the form in JDE for Media Object",
+"id": "JDE_MEDIA_POHDR_OBJ_FORM_VERS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"JDE_MEDIA_POHDR_OBJ_STRUCTURE": {
+"app": false,
+"cat": "JDE Media Attachments",
+"default": "GT4301",
+"desc": "PO Header - JDE Media Object Structure",
+"env": true,
+"extra": {},
+"help": "PO Header - F00165 Object Name",
+"id": "JDE_MEDIA_POHDR_OBJ_STRUCTURE",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_MFG_WC_STATUSMAX": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "95",
+"desc": "Work Order Completion Maximum Header Status",
+"env": true,
+"extra": {},
+"help": "Work Order Completion Maximum Header Status",
+"id": "JDE_MFG_WC_STATUSMAX",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_MFG_WC_STATUSMIN": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "40",
+"desc": "Work Order Completion Minimum Header Status",
+"env": true,
+"extra": {},
+"help": "Work Order Completion Minimum Header Status",
+"id": "JDE_MFG_WC_STATUSMIN",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_MFG_WC_VERSION": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Work Order Completions Version",
+"env": true,
+"extra": {},
+"help": "JDE Work Order Completions Version",
+"id": "JDE_MFG_WC_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MFG_WI_REVERSE_VERSION": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Work Order Issue Reversal Version",
+"env": true,
+"extra": {},
+"help": "JDE Work Order Issue Reversal Version",
+"id": "JDE_MFG_WI_REVERSE_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MFG_WI_STATUSMIN": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "40",
+"desc": "Work Order Issue Minimum Header Status",
+"env": true,
+"extra": {},
+"help": "Work Order Issue Minimum Header Status",
+"id": "JDE_MFG_WI_STATUSMIN",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MFG_WI_VERSION": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Work Order Issues Version",
+"env": true,
+"extra": {},
+"help": "JDE Work Order Issues Version",
+"id": "JDE_MFG_WI_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MFG_WO_VERSION": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Work Order Create Version",
+"env": true,
+"extra": {},
+"help": "JDE Work Order Create Version (ND3N4801)",
+"id": "JDE_MFG_WO_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MFG_WT_STATUSMAX": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "45",
+"desc": "Work Order Time Entry Maximum Header Status",
+"env": true,
+"extra": {},
+"help": "Work Order Time Entry Maximum Header Status",
+"id": "JDE_MFG_WT_STATUSMAX",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MFG_WT_STATUSMIN": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "40",
+"desc": "Work Order Time Entry Minimum Header Status",
+"env": true,
+"extra": {},
+"help": "Work Order Time Entry Minimum Header Status",
+"id": "JDE_MFG_WT_STATUSMIN",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_MFG_WT_VERSION": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Work Order Time Entry Version",
+"env": true,
+"extra": {},
+"help": "JDE Work Order Time Entry Version",
+"id": "JDE_MFG_WT_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_ND3N1201_VERS": {
+"app": false,
+"cat": "JDE Fixed Assets Configuration",
+"default": "ZJDE0001",
+"desc": "JDE ND3N1201 PO Version",
+"env": true,
+"extra": {},
+"help": "JDE Fixed Assets ND3N1201 PO Version",
+"id": "JDE_ND3N1201_VERS",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_ND3N4114DW": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Inventory Adjustment Positive Version",
+"env": true,
+"extra": {},
+"help": "JDE Inventory Adjustment Positive Version",
+"id": "JDE_ND3N4114DW",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "6"
+},
+"JDE_ND3N4141": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Cycle Count Version",
+"env": true,
+"extra": {},
+"help": "JDE Cycle Count Version",
+"id": "JDE_ND3N4141",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"JDE_ORDERTYPE_01": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "SO",
+"desc": "JDE Sales Order Type 1",
+"env": true,
+"extra": {},
+"help": "JDE Sales Order Type 1",
+"id": "JDE_ORDERTYPE_01",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"JDE_ORDERTYPE_02": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "S4",
+"desc": "JDE Sales Order Type 2",
+"env": true,
+"extra": {},
+"help": "JDE Sales Order Type 2",
+"id": "JDE_ORDERTYPE_02",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_ORDERTYPE_03": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "ST",
+"desc": "JDE Sales Order Type 3",
+"env": true,
+"extra": {},
+"help": "JDE Sales Order Type 3",
+"id": "JDE_ORDERTYPE_03",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_ORDERTYPE_04": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "  ",
+"desc": "JDE Sales Order Type 4",
+"env": true,
+"extra": {},
+"help": "JDE Sales Order Type 4",
+"id": "JDE_ORDERTYPE_04",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"JDE_ORDERTYPE_05": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "  ",
+"desc": "JDE Sales Order Type 5",
+"env": true,
+"extra": {},
+"help": "JDE Sales Order Type 5",
+"id": "JDE_ORDERTYPE_05",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_P4108_VERSION": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "DSI0001",
+"desc": "Version Lot Status Update",
+"env": false,
+"extra": {},
+"help": "Version Lot Status Update",
+"id": "JDE_P4108_VERSION",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_P4617_Pick_Version": {
+"app": false,
+"cat": "JDE Advanced Warehouse Configuration",
+"default": "ZJDE0002",
+"desc": "JDE Warehouse Movement Pick Confirmation Version",
+"env": true,
+"extra": {},
+"help": "JDE Warehouse Movement Pick Confirmation Version",
+"id": "JDE_P4617_Pick_Version",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_P4617_Putaway_Version": {
+"app": false,
+"cat": "JDE Advanced Warehouse Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Warehouse Movement Putaway Confirm Version",
+"env": true,
+"extra": {},
+"help": "JDE Warehouse Movement Putaway Confirmation Version",
+"id": "JDE_P4617_Putaway_Version",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_P4617_Replen_Version": {
+"app": false,
+"cat": "JDE Advanced Warehouse Configuration",
+"default": "ZJDE0003",
+"desc": "JDE Warehouse Movement Replenish Confirm Version",
+"env": true,
+"extra": {},
+"help": "JDE Warehouse Movement Replenish Confirm Version",
+"id": "JDE_P4617_Replen_Version",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "6"
+},
+"JDE_PACKCONFIRM_PROCESSBY": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": " ",
+"desc": "JDE Pack Confirm Process By",
+"env": true,
+"extra": {},
+"help": "Process Pack Confirm By ORDER = Sales Order Number, SLIP = Pick Slip, SHIP = Shipment Number, LOAD = Load Number. (Skips menu to specific Process By entry)",
+"id": "JDE_PACKCONFIRM_PROCESSBY",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PACK_ND3N4205_CALL": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "1",
+"desc": "PACK App call ND3N4205 Ship Confirm",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "PACK app call ND3N4205",
+"id": "JDE_PACK_ND3N4205_CALL",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"JDE_PACK_ND3N4216_CALL": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "1",
+"desc": "PACK App call ND3N4216 Interface Pack Confirm",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "PACK app call ND3N4216 (Default = 1/ON)",
+"id": "JDE_PACK_ND3N4216_CALL",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "4"
+},
+"JDE_PACK_ORDERSTATUS": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "550",
+"desc": "Next Status for SO's PACK",
+"env": true,
+"extra": {},
+"help": "Next Status for SO's PACK",
+"id": "JDE_PACK_ORDERSTATUS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PACK_PACK_SSCC_Option": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "2",
+"desc": "PACK PACK SSCC Option",
+"env": true,
+"extra": {},
+"help": "PACK PACK SSCC Option",
+"id": "JDE_PACK_PACK_SSCC_Option",
+"level": "SystemOnly",
+"opts": [
+[
+"Do Not Assign",
+"0"
+],
+[
+"Auto Generate Pack",
+"1"
+],
+[
+"Manually Input Pack",
+"2"
+]
+],
+"type": "Dropdown",
+"version": "5"
+},
+"JDE_PACK_STATUSFROM": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "555",
+"desc": "SO Status From for Pack",
+"env": true,
+"extra": {},
+"help": "SO Status From for Pack",
+"id": "JDE_PACK_STATUSFROM",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PACK_STATUSTO": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "555",
+"desc": "SO Status To for Pack",
+"env": true,
+"extra": {},
+"help": "SO Status To for Pack",
+"id": "JDE_PACK_STATUSTO",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PACK_TARE_SSCC_Option": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "2",
+"desc": "PACK TARE SSCC Option",
+"env": true,
+"extra": {},
+"help": "PACK TARE SSCC Option",
+"id": "JDE_PACK_TARE_SSCC_Option",
+"level": "SystemOnly",
+"opts": [
+[
+"Do Not Assign",
+"0"
+],
+[
+"Auto Generate Tare",
+"1"
+],
+[
+"Manually Input Tare",
+"2"
+]
+],
+"type": "Dropdown",
+"version": "4"
+},
+"JDE_PACK_VERSION": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "DSI0005",
+"desc": "JDE Pack Confirmation 4205 Version",
+"env": true,
+"extra": {},
+"help": "JDE Pack Confirmation 4205 Version",
+"id": "JDE_PACK_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PACK_VER_ND3N4216": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "DSI0002",
+"desc": "JDE Pack Confirmation 4216 Version",
+"env": true,
+"extra": {},
+"help": "JDE Pack Confirmation 4216 Version (No SSCC)",
+"id": "JDE_PACK_VER_ND3N4216",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PICKCONFIRM_PROCESSBY": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": " ",
+"desc": "JDE Pick Confirm Process By",
+"env": true,
+"extra": {},
+"help": "Process Pick Confirm By ORDER = Sales Order Number, SLIP = Pick Slip, SHIP = Shipment Number, LOAD = Load Number. (Skips menu to specific Process By entry)",
+"id": "JDE_PICKCONFIRM_PROCESSBY",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PICK_LOADSTATUSFROM": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "30",
+"desc": "Load Status From for Picking",
+"env": true,
+"extra": {},
+"help": "Load Status From for Picking",
+"id": "JDE_PICK_LOADSTATUSFROM",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PICK_LOADSTATUSTO": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "50",
+"desc": "Load Status To for Picking",
+"env": true,
+"extra": {},
+"help": "Load Status To for Picking",
+"id": "JDE_PICK_LOADSTATUSTO",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PICK_ORDERSTATUS": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "545",
+"desc": "Next Status for SOs (PICK)",
+"env": true,
+"extra": {},
+"help": "Next Status for SO's PICK",
+"id": "JDE_PICK_ORDERSTATUS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "7"
+},
+"JDE_PICK_SELECT_LIST": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "N",
+"desc": "JDE Picking Show Selection List (Y or N)",
+"env": true,
+"extra": {},
+"help": "JDE Picking Show Selection List (Y or N)",
+"id": "JDE_PICK_SELECT_LIST",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PICK_VERSION": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "DSI0003",
+"desc": "JDE Pick Confirmation Version",
+"env": true,
+"extra": {},
+"help": "JDE Pick Confirmation Version",
+"id": "JDE_PICK_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_POA_APPROVAL_STATUS": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "2N",
+"desc": "JDE PO Approval - Approval Status",
+"env": false,
+"extra": {},
+"help": "JDE PO Approval - Approval Status (Default = 2N)",
+"id": "JDE_POA_APPROVAL_STATUS",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "5"
+},
+"JDE_POA_NUM_FRMT": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "#0.00",
+"desc": "JDE PO Approval - Numeric Format - Non Windows",
+"env": false,
+"extra": {},
+"help": "JDE PO Approval - Numeric Format - Non Windows (Default = #0.00)",
+"id": "JDE_POA_NUM_FRMT",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_POA_NUM_FRMT_WIN": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "#,##0.00",
+"desc": "JDE PO Approval - Numeric Format - Windows",
+"env": false,
+"extra": {},
+"help": "JDE PO Approval - Numeric Format - Windows (Default = #,##0.00)",
+"id": "JDE_POA_NUM_FRMT_WIN",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_POA_PO_TYPE": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "OP",
+"desc": "JDE PO Approval - PO Type",
+"env": false,
+"extra": {},
+"help": "JDE PO Approval - PO Type (Default = OP)",
+"id": "JDE_POA_PO_TYPE",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PO_01_VERSION": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "ZJDE0001",
+"desc": "JDE Purchase Order Receipt Version",
+"env": true,
+"extra": {},
+"help": "JDE Purchase Order Receipt Version",
+"id": "JDE_PO_01_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PO_02_VERSION": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "KRB0006",
+"desc": "JDE Purchase Order Receipt Version",
+"env": true,
+"extra": {},
+"help": "JDE Purchase Order Receipt Version - Warehousing",
+"id": "JDE_PO_02_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PO_ALLOW_OVER_RECV": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "Y",
+"desc": "PO Allow Over Receive",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "PO Allow Over Receiving Flag",
+"id": "JDE_PO_ALLOW_OVER_RECV",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_PO_COMPANY": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "00001",
+"desc": "JDE Purchase Order Company Number",
+"env": true,
+"extra": {},
+"help": "JDE Purchase Order Company Number",
+"id": "JDE_PO_COMPANY",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"JDE_PO_DCTO_01": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "OP",
+"desc": "JDE PO Order Type 1",
+"env": true,
+"extra": {},
+"help": "1st Allowed PDDCTO to Process",
+"id": "JDE_PO_DCTO_01",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PO_DCTO_02": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "OM",
+"desc": "JDE PO Order Type 2",
+"env": true,
+"extra": {},
+"help": "2nd Allowed PDDCTO to Process",
+"id": "JDE_PO_DCTO_02",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PO_DCTO_03": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "OT",
+"desc": "JDE PO Order Type 3",
+"env": true,
+"extra": {},
+"help": "3rd Allowed PDDCTO to Process",
+"id": "JDE_PO_DCTO_03",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PO_NXTR_1": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "280",
+"desc": "JDE PO Receiving Status 1",
+"env": true,
+"extra": {},
+"help": "1st Allowed PDNXTR ",
+"id": "JDE_PO_NXTR_1",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PO_NXTR_2": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "400",
+"desc": "JDE PO Receiving Status 2",
+"env": true,
+"extra": {},
+"help": "2nd Allowed PDNXTR ",
+"id": "JDE_PO_NXTR_2",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PO_NXTR_3": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "400",
+"desc": "JDE PO Receiving Status 3",
+"env": true,
+"extra": {},
+"help": "3rd Allowed PDNXTR",
+"id": "JDE_PO_NXTR_3",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PO_PROMPT_RECV_LOCN": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "Y",
+"desc": "Prompt for receiving location (Y/N)",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Prompt for receiving location (Y/N)",
+"id": "JDE_PO_PROMPT_RECV_LOCN",
+"level": "User",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_PO_RECV_LOCN": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "RECV",
+"desc": "User's default receiving location",
+"env": true,
+"extra": {},
+"help": "User's default receiving location",
+"id": "JDE_PO_RECV_LOCN",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PO_REC_ROUTE_CHANGE_LOCN": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "1",
+"desc": "JDE Receipt Routing Allow Change Location",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Allow change location in receipt routing - activates MLS",
+"id": "JDE_PO_REC_ROUTE_CHANGE_LOCN",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_PO_REC_ROUTE_MOV_VERSION": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "DSI0001",
+"desc": "JDE Receipt Routing Version",
+"env": true,
+"extra": {},
+"help": "JDE Receipt Routing Version",
+"id": "JDE_PO_REC_ROUTE_MOV_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_PO_RT_CODE": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "43",
+"desc": "JDE Receipt Routing Product Code",
+"env": true,
+"extra": {},
+"help": "JDE Receipt Routing Product Code",
+"id": "JDE_PO_RT_CODE",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_PO_RT_TYPE": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "OC",
+"desc": "JDE Receipt Routing Order Type",
+"env": true,
+"extra": {},
+"help": "JDE Receipt Routing Order Type",
+"id": "JDE_PO_RT_TYPE",
+"level": "User",
+"opts": [
+[
+"OC",
+"OC"
+]
+],
+"type": "Dropdown",
+"version": "2"
+},
+"JDE_PO_UNDER_RECV_OPTION": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "1",
+"desc": "PO under receive (1=open; 7=close; P=prompt)",
+"env": true,
+"extra": {},
+"help": "PO under receive (1=open; 7=close; P=prompt)",
+"id": "JDE_PO_UNDER_RECV_OPTION",
+"level": "User",
+"opts": [
+[
+"1 = open",
+"1"
+],
+[
+"7 = close",
+"7"
+],
+[
+"P = prompt",
+"P"
+]
+],
+"type": "Dropdown",
+"version": "2"
+},
+"JDE_PRICE_DECIMALS": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "1",
+"desc": "JDE Price Decimal Divisor",
+"env": true,
+"extra": {},
+"help": "JDE Price Decimal Divisor (Example 1 = no decimals | 100 = 2 decimals, etc)",
+"id": "JDE_PRICE_DECIMALS",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_Print_Label": {
+"app": true,
+"cat": "PRINTING",
+"default": "Y",
+"desc": "JDE - App Print Label Option",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "JDE - App Print Label Option",
+"id": "JDE_Print_Label",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_QTY_DECIMALS": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "1",
+"desc": "JDE Qty Decimal Divisor",
+"env": true,
+"extra": {},
+"help": "JDE Qty Decimal Divisor (Example 1 = no decimals | 1000 = 3 decimals, etc)",
+"id": "JDE_QTY_DECIMALS",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_REASONCODE_PROMPT": {
+"app": true,
+"cat": "JDE Inventory Configuration",
+"default": "Y",
+"desc": "JDE Reason Code Prompt",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Prompt For Reason Code Y/N",
+"id": "JDE_REASONCODE_PROMPT",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_RECLASS_CHG_ITEM": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "1",
+"desc": "Allow change of item number during reclassification",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Allow Item change in reclassification\n\n1 - Allow change and prompt TO Item\n0 - Do not allow change and do not prompt for TO Item",
+"id": "JDE_RECLASS_CHG_ITEM",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_RMAORDERTYPE_01": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "CO",
+"desc": "JDE Sales Order Type 1",
+"env": true,
+"extra": {},
+"help": "JDE Return Order Type 1",
+"id": "JDE_RMAORDERTYPE_01",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_RMAORDERTYPE_02": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "C1",
+"desc": "JDE Sales Order Type 1",
+"env": true,
+"extra": {},
+"help": "JDE Return Order Type 2",
+"id": "JDE_RMAORDERTYPE_02",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_RMAORDERTYPE_03": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "C2",
+"desc": "JDE Sales Order Type 1",
+"env": true,
+"extra": {},
+"help": "JDE Return Order Type 3",
+"id": "JDE_RMAORDERTYPE_03",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_RMATYPE_01": {
+"app": false,
+"cat": "JDE Returns Configuration",
+"default": "CO",
+"desc": "JDE Order Type 1",
+"env": true,
+"extra": {},
+"help": "RMA order type",
+"id": "JDE_RMATYPE_01",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_RMA_NXTR": {
+"app": false,
+"cat": "JDE Returns Configuration",
+"default": "580",
+"desc": "Valid Next Status for RMA Returns",
+"env": false,
+"extra": {},
+"help": "Valid F4211 NXTR line status for RMA Return",
+"id": "JDE_RMA_NXTR",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_RMA_ORDERSTATUS": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "560",
+"desc": "Next Status for SO's",
+"env": true,
+"extra": {},
+"help": "Next Status for RMA Orders",
+"id": "JDE_RMA_ORDERSTATUS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_SHIPCONFIRM_PROCESSBY": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": " ",
+"desc": "JDE Ship Confirm Process By",
+"env": true,
+"extra": {},
+"help": "Process Ship Confirm By ORDER = Sales Order Number, SLIP = Pick Slip, SHIP = Shipment Number, LOAD = Load Number. (Skips menu to specific Process By entry)",
+"id": "JDE_SHIPCONFIRM_PROCESSBY",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_SHIP_CONFIRM_VERSION": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "DSI0007",
+"desc": "JDE Ship Confirmation Version",
+"env": true,
+"extra": {},
+"help": "JDE Ship Confirmation Version",
+"id": "JDE_SHIP_CONFIRM_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_SHIP_ORDERSTATUS": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "560",
+"desc": "Next Status for SO's",
+"env": true,
+"extra": {},
+"help": "Next Status for SO's",
+"id": "JDE_SHIP_ORDERSTATUS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"JDE_SHOW_TRANSACTION_SUCCESS": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "1",
+"desc": "Show Transaction Success Message",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Show Transaction Success Message when processing transactions.",
+"id": "JDE_SHOW_TRANSACTION_SUCCESS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_TREX_PROMPT": {
+"app": true,
+"cat": "JDE Inventory Configuration",
+"default": "N",
+"desc": "JDE Transaction Explanation Prompt",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Prompt For Transaction Explanation Y/N",
+"id": "JDE_TREX_PROMPT",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "4"
+},
+"JDE_Transaction_UserID": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": " ",
+"desc": "JDE Transaction User ID",
+"env": false,
+"extra": {},
+"help": "JDE Transaction User ID (User ID used in JDE Transactions - If this is left blank, User ID will default to users platform User ID)",
+"id": "JDE_Transaction_UserID",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"JDE_VERS_P4113_IT": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "DSI0001",
+"desc": "JDE Inventory Transfer Version",
+"env": true,
+"extra": {},
+"help": "JDE Inventory Transfer Version",
+"id": "JDE_VERS_P4113_IT",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "7"
+},
+"JDE_VERS_P4205_RMA": {
+"app": false,
+"cat": "JDE Returns Configuration",
+"default": "DSI0010",
+"desc": "Version of P4205 for RMA Receipts",
+"env": false,
+"extra": {},
+"help": "RMA ND3N4205 version",
+"id": "JDE_VERS_P4205_RMA",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_WHS_PICK_LIST_ALL": {
+"app": false,
+"cat": "JDE Advanced Warehouse Configuration",
+"default": "0",
+"desc": "JDE Warehouse Picking - List All Open Suggestions",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Switch between list all pick suggestions or display menu to select by Order / Shipment / Load \n\n1 - Display all open pick suggestions\n0 - Display menu to select by Order / Shipment / Load",
+"id": "JDE_WHS_PICK_LIST_ALL",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_WHS_SELECTBY_LPN": {
+"app": false,
+"cat": "JDE Advanced Warehouse Configuration",
+"default": "0",
+"desc": "JDE Warehouse Picking - Select Suggestions by LP",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Switch between list all pick suggestions or display menu to select by Order / Shipment / Load \n\n1 - Display all open pick suggestions\n0 - Display menu to select by Order / Shipment / Load",
+"id": "JDE_WHS_SELECTBY_LPN",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"JDE_WI_AV_CHK_TYPE": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "A",
+"desc": "JDE Trnsf Availability Check Type (A=AVAL, H=OH)",
+"env": true,
+"extra": {},
+"help": "JDE WO Issue Availability Check Type (A=Available H=On Hand)",
+"id": "JDE_WI_AV_CHK_TYPE",
+"level": "User",
+"opts": [
+[
+"A = Available",
+"A"
+],
+[
+"H = On Hand",
+"H"
+]
+],
+"type": "Dropdown",
+"version": "2"
+},
+"JDE_WO_Completion_Allow_Scrap": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "1",
+"desc": "JDE WO Completion - Allow Scrap",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "JDE WO Completion - Allow and Prompt for Scrap Quantity (Default = 1/ON)",
+"id": "JDE_WO_Completion_Allow_Scrap",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_WO_Completion_Scrap_Reason": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "1",
+"desc": "JDE WO Completion - Prompt for Scrap Reason",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "JDE WO Completion - Prompt for Scrap Reason when Allow Scrap is enabled for WO Completion (Default = 1/ON)",
+"id": "JDE_WO_Completion_Scrap_Reason",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"JDE_WO_UnplannedIssueFlag": {
+"app": false,
+"cat": "JDE Work Order Configuration",
+"default": "Y",
+"desc": "WO Unplanned Issue Flag",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "WO Unplanned Issues Flag",
+"id": "JDE_WO_UnplannedIssueFlag",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"JDE_WS_PW": {
+"app": false,
+"cat": "JDE Webservices",
+"default": "Default Text",
+"desc": "JDE Webservice Password",
+"env": true,
+"extra": {},
+"help": "",
+"id": "JDE_WS_PW",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_WS_USERID": {
+"app": false,
+"cat": "JDE Webservices",
+"default": "Default Text",
+"desc": "JDE Webservice User ID",
+"env": true,
+"extra": {},
+"help": "",
+"id": "JDE_WS_USERID",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"JDE_WS_VERSION": {
+"app": false,
+"cat": "JDE Webservices",
+"default": "Default Text",
+"desc": "JDE Webservice Version",
+"env": false,
+"extra": {},
+"help": "",
+"id": "JDE_WS_VERSION",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "1"
+},
+"JDE_XREF_LOOKUP": {
+"app": false,
+"cat": "JDE Inventory Configuration",
+"default": "Y",
+"desc": "Look at Item Cross Reference",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Look at Item Cross Reference",
+"id": "JDE_XREF_LOOKUP",
+"level": "User",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"LPN_AllowFullLPNProcessing": {
+"app": false,
+"cat": "LPN Management",
+"default": "1",
+"desc": "Allow Full Processing of LPN Contents",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Will allow processing of full LPN contents. e.g. Cycle Count all lot numbers tied to a single LPN.",
+"id": "LPN_AllowFullLPNProcessing",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "8"
+},
+"LPN_AllowLooseStock": {
+"app": false,
+"cat": "LPN Management",
+"default": "0",
+"desc": "Allow inventory to be associated to a LP and/or Loose Inventory",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "1 = Allow both LP and Loose inventory\n0 = All inventory must be assigned to a license plate ",
+"id": "LPN_AllowLooseStock",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"LPN_AllowParentChildLPN": {
+"app": false,
+"cat": "LPN Management",
+"default": "0",
+"desc": "LPN - Allow Parent Child LPN",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "LPN - Allow Parent and Child LPN's. By default this configuration is off. This should only be turned on if parent child relationship of LPN's is required.",
+"id": "LPN_AllowParentChildLPN",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "4"
+},
+"LPN_AllowPartialProcessing": {
+"app": false,
+"cat": "LPN Management",
+"default": "0",
+"desc": "Allow partial processing of LP quantity",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Allow process of a partial License Plate quantity\n\n1 - Allow partial processing\n0 - Do not allow partial processing",
+"id": "LPN_AllowPartialProcessing",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"LPN_AllowRemoveItemDetail": {
+"app": false,
+"cat": "LPN Management",
+"default": "0",
+"desc": "Allow LPN Item Details to be Removed",
+"env": true,
+"extra": {
+"offvalue": "\"1\"",
+"onvalue": "\"0\""
+},
+"help": "Setting to show menu button to allow Remove from LPN functionality. ",
+"id": "LPN_AllowRemoveItemDetail",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"LPN_AutoGenLPN": {
+"app": false,
+"cat": "LPN Management",
+"default": "0",
+"desc": "Auto Generate Next License Plate Number",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Auto generate the next LPN to skip prompt.",
+"id": "LPN_AutoGenLPN",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "5"
+},
+"LPN_ChildLPNFormat": {
+"app": false,
+"cat": "LPN Management",
+"default": "PREFIXDATENUM",
+"desc": "LPN - Child LPN Format",
+"env": true,
+"extra": {},
+"help": "LPN - Child LPN Format. Default is Prefix + Date + Number. Custom formats can be added but will require application changes.",
+"id": "LPN_ChildLPNFormat",
+"level": "SystemOnly",
+"opts": [
+[
+"Prefix + Date + Next Number",
+"PREFIXDATENUM"
+],
+[
+"Prefix + Next Number",
+"PREFIXNUM"
+]
+],
+"type": "Dropdown",
+"version": "2"
+},
+"LPN_ChildLPNPrefix": {
+"app": false,
+"cat": "LPN Management",
+"default": "CILPN",
+"desc": "LPN - Child LPN Prefix",
+"env": true,
+"extra": {},
+"help": "LPN Child LPN Prefix",
+"id": "LPN_ChildLPNPrefix",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"LPN_ConfirmCreateParent": {
+"app": false,
+"cat": "LPN Management",
+"default": "1",
+"desc": "Confirm Create Parent Screen",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Show Create Parent LPN screen.",
+"id": "LPN_ConfirmCreateParent",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "5"
+},
+"LPN_CycleCountByParentLPN": {
+"app": false,
+"cat": "LPN Management",
+"default": "1",
+"desc": "Count LPN by Parent LPN",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "On-1 - Count by Parent LPN only. Off-0 - Count by Child LPN",
+"id": "LPN_CycleCountByParentLPN",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "7"
+},
+"LPN_ForceLPNDetailsCC": {
+"app": true,
+"cat": "LPN Management",
+"default": "0",
+"desc": "Force LPN Details Cycle Count",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Force user to enter LPN details during cycle counting.",
+"id": "LPN_ForceLPNDetailsCC",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"LPN_JDEProcess": {
+"app": false,
+"cat": "LPN Management",
+"default": "1",
+"desc": "LPN Processing via JDE Tables and Functions",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "LPN Processing via standard JDE Process or custom solution\n1 - On\n0 - Off",
+"id": "LPN_JDEProcess",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "5"
+},
+"LPN_LABEL": {
+"app": true,
+"cat": "Labels",
+"default": "CIBASE_LPN_LABEL_6X4",
+"desc": "Item Label Template Name",
+"env": true,
+"extra": {},
+"help": "Item Label Template Name",
+"id": "LPN_LABEL",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"LPN_LPPrefix": {
+"app": false,
+"cat": "LPN Management",
+"default": "CILPN",
+"desc": "LPN - Child LPN Prefix",
+"env": true,
+"extra": {},
+"help": "LPN Prefix",
+"id": "LPN_LPPrefix",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"LPN_LocationScanRequired": {
+"app": false,
+"cat": "LPN Management",
+"default": "1",
+"desc": "Location scanning required Y/N",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Determines if location scanning is required in addition to LPN scan.\nIf Y - Location must be scanned \nIf N - No location scan, location is retrieved from LP tables",
+"id": "LPN_LocationScanRequired",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "3"
+},
+"LPN_ParentLPNFlag": {
+"app": false,
+"cat": "LPN Management",
+"default": "0",
+"desc": "LPN - Parent LPN Processing Flag",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "On - 1/Off - 0 flag to allowing processing of parent LPNs only",
+"id": "LPN_ParentLPNFlag",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "20"
+},
+"LPN_ParentLPNFormat": {
+"app": false,
+"cat": "LPN Management",
+"default": "PREFIXDATENUM",
+"desc": "LPN - Parent LPN Format",
+"env": true,
+"extra": {},
+"help": "LPN - Parent LPN Format. Default is Prefix + Date + Number. Custom formats can be added but will require application changes.",
+"id": "LPN_ParentLPNFormat",
+"level": "SystemOnly",
+"opts": [
+[
+"Prefix + Date + Next Number",
+"PREFIXDATENUM"
+],
+[
+"Prefix + Next Number",
+"PREFIXNUM"
+]
+],
+"type": "Dropdown",
+"version": "2"
+},
+"LPN_ParentLPNPrefix": {
+"app": false,
+"cat": "LPN Management",
+"default": "CILPN",
+"desc": "LPN - Parent LPN Prefix",
+"env": true,
+"extra": {},
+"help": "LPN Parent LPN Prefix",
+"id": "LPN_ParentLPNPrefix",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"LPN_ProcessRoutingByLP": {
+"app": false,
+"cat": "LPN Management",
+"default": "1",
+"desc": "Process Receipt Routiing by LPN",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Allow Receipt Routing to process by LPN\n\n1 - Process by LPN\n0 - Process by PO",
+"id": "LPN_ProcessRoutingByLP",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"LPN_ProcessingFlag": {
+"app": false,
+"cat": "LPN Management",
+"default": "0",
+"desc": "LPN - Processing Flag",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Ability to have LPN processing on - 1/off - 0",
+"id": "LPN_ProcessingFlag",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "6"
+},
+"LPN_PromptFromLocation": {
+"app": true,
+"cat": "LPN Management",
+"default": "0",
+"desc": "LPN - Prompt From Location",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Prompt LPN From Location On -1/Off - 0",
+"id": "LPN_PromptFromLocation",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "19"
+},
+"LPN_PromptToLPN": {
+"app": true,
+"cat": "LPN Management",
+"default": "0",
+"desc": "LPN - Prompt To LPN",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Ability to turn on-1 / off-0  prompt for To LPN.",
+"id": "LPN_PromptToLPN",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "15"
+},
+"LPN_PromptToLocation": {
+"app": true,
+"cat": "LPN Management",
+"default": "0",
+"desc": "LPN_PromptToLocation",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "LPN Prompt To Location On -1/Off - 0",
+"id": "LPN_PromptToLocation",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "14"
+},
+"LPN_RMA_LOCN": {
+"app": false,
+"cat": "LPN Management",
+"default": "RETURN",
+"desc": "LPN RMA Return Location",
+"env": true,
+"extra": {},
+"help": "Default RMA Returns Location ",
+"id": "LPN_RMA_LOCN",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "7"
+},
+"LPN_ShowAddToLPNMessage": {
+"app": false,
+"cat": "LPN Management",
+"default": "0",
+"desc": "Show Add to LPN Message",
+"env": true,
+"extra": {
+"offvalue": "\"1\"",
+"onvalue": "\"0\""
+},
+"help": "Show message prompt to add loose inventory to a LPN.",
+"id": "LPN_ShowAddToLPNMessage",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "9"
+},
+"LPN_ShowHistoryErrors": {
+"app": false,
+"cat": "LPN Management",
+"default": "1",
+"desc": "LPN - Show Errors for creating and updating history",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "LPN - Show Errors for creating and updating history",
+"id": "LPN_ShowHistoryErrors",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"LPN_ShowLPNMenu": {
+"app": false,
+"cat": "LPN Management",
+"default": "1",
+"desc": "Show LPN Menu Option",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "On -1 / Off -0 to show the LPN Menu buttons.",
+"id": "LPN_ShowLPNMenu",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "8"
+},
+"MISC_DECIMALS": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "4",
+"desc": "Permitted Decimal places for numeric field entry",
+"env": false,
+"extra": {},
+"help": "Permitted Decimal places for numeric field entry CI_Base_Val_Numeric",
+"id": "MISC_DECIMALS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "3"
+},
+"MISC_WHOLE": {
+"app": false,
+"cat": "JDE Standard Configuration",
+"default": "6",
+"desc": "Configuration Whole digit positions",
+"env": false,
+"extra": {},
+"help": "Permitted Whole digit places for numeric field entry",
+"id": "MISC_WHOLE",
+"level": "SystemOnly",
+"opts": [],
+"type": "Slider",
+"version": "2"
+},
+"ND3N4381PO": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "ZJDE0002",
+"desc": "JDE PO Approval - ND3N4381 Approval Version",
+"env": false,
+"extra": {},
+"help": "JDE PO Approval - ND3N4381 Approval Version (Default = ZJDE0002)",
+"id": "ND3N4381PO",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "3"
+},
+"ND3N4381RQ": {
+"app": false,
+"cat": "JDE Purchasing Configuration",
+"default": "ZJDE0001",
+"desc": "JDE PO Approval - ND3N4381 Requisition Version",
+"env": false,
+"extra": {},
+"help": "JDE PO Approval - ND3N4381 Requisition Version (Default = ZJDE0001)",
+"id": "ND3N4381RQ",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"PO_RECEIPT_LABEL": {
+"app": true,
+"cat": "Labels",
+"default": "POLABEL",
+"desc": "Purchase Order Receipt Label Template Name",
+"env": true,
+"extra": {},
+"help": "Purchase Order Receipt Label Template Name",
+"id": "PO_RECEIPT_LABEL",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"PRINTER_NUMBER": {
+"app": false,
+"cat": "PRINTING",
+"default": "1",
+"desc": "Printer Number",
+"env": true,
+"extra": {},
+"help": "Printer Number",
+"id": "PRINTER_NUMBER",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"PRINT_Default_NumOfPrints": {
+"app": true,
+"cat": "PRINTING",
+"default": "1",
+"desc": "Default Number of Prints",
+"env": true,
+"extra": {},
+"help": "Default Number of Prints",
+"id": "PRINT_Default_NumOfPrints",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"PRINT_Default_Printer": {
+"app": true,
+"cat": "PRINTING",
+"default": "1",
+"desc": "Default Printer",
+"env": true,
+"extra": {},
+"help": "Default Printer",
+"id": "PRINT_Default_Printer",
+"level": "User",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"PRINT_Reprint_Adhoc_CompLabels": {
+"app": false,
+"cat": "PRINTING",
+"default": "0",
+"desc": "Allow Adhoc WO Comp Labels (Cust Required)",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Reprint - Allow Adhoc WO Completion Labels (Customization Required) - This option when on will allow entry of adhoc WO Completion labels within the reprint application, but this will require customizations for the WO Completion label info prompts.",
+"id": "PRINT_Reprint_Adhoc_CompLabels",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"PRINT_Reprint_Adhoc_ItemLabels": {
+"app": false,
+"cat": "PRINTING",
+"default": "0",
+"desc": "Allow Adhoc Item Labels (Cust Required)",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Reprint - Allow Adhoc Item Labels (Customization Required) - This option when on will allow entry of adhoc item labels within the reprint application, but this will require customizations for the item label info prompts.",
+"id": "PRINT_Reprint_Adhoc_ItemLabels",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "7"
+},
+"PRINT_Reprint_Adhoc_RecLabels": {
+"app": false,
+"cat": "PRINTING",
+"default": "0",
+"desc": "Allow Adhoc Receipt Labels (Cust Required)",
+"env": true,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Reprint - Allow Adhoc Receipt Labels (Customization Required) - This option when on will allow entry of adhoc receipt labels within the reprint application, but this will require customizations for the receipt label info prompts.",
+"id": "PRINT_Reprint_Adhoc_RecLabels",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "4"
+},
+"PRINT_Reprint_Save_Days": {
+"app": false,
+"cat": "PRINTING",
+"default": "7",
+"desc": "Days to Save Reprints",
+"env": false,
+"extra": {},
+"help": "Number of Days to Save Reprints",
+"id": "PRINT_Reprint_Save_Days",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"PRINT_Save_for_Reprint": {
+"app": true,
+"cat": "PRINTING",
+"default": "N",
+"desc": "Save Label Prints for Reprint",
+"env": true,
+"extra": {
+"offvalue": "\"N\"",
+"onvalue": "\"Y\""
+},
+"help": "Save Label Prints for Reprint",
+"id": "PRINT_Save_for_Reprint",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"PRINT_Table_Insert_Wait_Time": {
+"app": false,
+"cat": "PRINTING",
+"default": "1",
+"desc": "Printing Table Insert Wait Time",
+"env": false,
+"extra": {},
+"help": "Printing Table Insert Wait Time",
+"id": "PRINT_Table_Insert_Wait_Time",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+},
+"USER_DATE_MASK": {
+"app": false,
+"cat": "F2 Application Admin Options",
+"default": "MM/DD/YYYY",
+"desc": "Date mask to use for local date formatting",
+"env": true,
+"extra": {},
+"help": "Date mask to use for local date formatting",
+"id": "USER_DATE_MASK",
+"level": "OrganizationalUnit",
+"opts": [],
+"type": "Text",
+"version": "4"
+},
+"VAL_BEST_BEFORE_DATE": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "0",
+"desc": "Validate Best Before Date",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Flag to determine if best before date requires validation (Default = 0/Off)",
+"id": "VAL_BEST_BEFORE_DATE",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"VAL_SELL_BY_DATE": {
+"app": false,
+"cat": "JDE Pick Pack Ship Configuration",
+"default": "0",
+"desc": "Validate Sell By Date",
+"env": false,
+"extra": {
+"offvalue": "\"0\"",
+"onvalue": "\"1\""
+},
+"help": "Flag to determine if sell by date requires validation (Default = 0/Off)",
+"id": "VAL_SELL_BY_DATE",
+"level": "SystemOnly",
+"opts": [],
+"type": "Switch",
+"version": "2"
+},
+"_JDE_WHS_STATUS": {
+"app": false,
+"cat": "JDE Advanced Warehouse Configuration",
+"default": "340",
+"desc": "Warehouse status",
+"env": true,
+"extra": {},
+"help": "PSTB - Warehouse status",
+"id": "_JDE_WHS_STATUS",
+"level": "SystemOnly",
+"opts": [],
+"type": "Text",
+"version": "2"
+}
+}
